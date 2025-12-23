@@ -44,10 +44,15 @@ This section outlines the individual contributions and specific roles assigned t
 
 ---
 
-### [Member Name 5]
+### Benjamín Morales Pizarro (Business Informatics)
 **Key Contributions:**
-1. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.
-2. Sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
-3. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur.
+1. Predominant participation in problem definition and solution design, including the prototype.
+2. Participation in decision-making related to product presentations and functionalities.
+3. Development of the landing page (https://watchalerta.netlify.app/).
+4. Development of the application prototype using React Native.
+5. Creation and limited use of a Kanban system for project management (Trello).
+6. Participation in interviews and validation processes, together with the entire team.
+7. Creation and design of the Wiki page.
+8. Github repository organization.
 
-**Project Role:** `Research & Quality Assurance`
+**Project Role:** `Code (Full-Stack) & Design`
