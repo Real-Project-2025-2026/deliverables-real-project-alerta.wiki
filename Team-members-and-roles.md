@@ -52,7 +52,6 @@ This section outlines the individual contributions and specific roles assigned t
 4. Development of the application prototype using React Native.
 5. Creation and limited use of a Kanban system for project management (Trello).
 6. Participation in interviews and validation processes, together with the entire team.
-7. Creation and design of the Wiki page.
-8. Github repository organization.
+7. Github repository organization.
 
 **Project Role:** `Code (Full-Stack) & Design`
