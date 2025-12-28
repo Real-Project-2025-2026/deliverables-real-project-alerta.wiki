@@ -2,13 +2,19 @@
 
 **Version 7.0**
 
+![alerta-device-collage](https://github.com/user-attachments/assets/a03e9ae3-b9ba-47ba-a390-b7123d725586)
+
 ## 1. Executive Summary
 
 ### 1.1 Vision and Mission
 
-* **Core Goal:** Establishing Alerta as the first smartphone-independent safety jewelry to combat "Panic Paralysis."
+**Vision: Establishing the First Smartphone-Independent Solution to Combat "Panic Paralysis"**
 
-* **Mission:** Empowering women with technology that ensures safety without dependency on phone batteries or app navigation.
+Alerta aims to redefine the landscape of personal security by addressing the critical reality of "Panic Paralysis," which renders smartphone-based emergency apps useless in acute danger. By establishing a truly autonomous safety wearable, we strive to eliminate the dependency on mobile phone batteries and complex user interfaces. Our vision is to create a standard of safety where women no longer need to restrict their mobility or rely on a secondary device to feel secure in public spaces.
+
+**Mission: Empowering Women through 100% Autonomous and Stigma-Free Technology**
+
+Our operational mission is to engineer a safety net that works independently via integrated IoT/eSIM technology, ensuring protection even when a phone is dead or out of reach. We are committed to removing the social stigma associated with traditional medical panic buttons by merging validated hardware with desirable, high-end jewelry aesthetics. Alerta provides a reliable, one-touch solution that empowers women to move freely, backed by technology that functions without the operational constraints of a smartphone.
 
 ### 1.2 Problem and Solution Overview
 
