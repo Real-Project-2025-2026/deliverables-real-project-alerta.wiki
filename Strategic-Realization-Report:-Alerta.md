@@ -66,9 +66,8 @@ We have divided the responsibilities so that every founder has a clear C-Level r
 
 This canvas summarizes our values, strengths, team strategies and risks.
 
-<img width="1565" height="968" alt="Screenshot 2025-12-29 164559" src="https://github.com/user-attachments/assets/41186ad5-0b7c-46de-bd72-6ea5aeb0cf44" />
-
-<img width="2752" height="1568" alt="Gemini_Generated_Image_b17qejb17qejb17q" src="https://github.com/user-attachments/assets/b7f3d0b7-e937-4f8d-9bbf-0a3401decadc" />
+![Founding Team](https://github.com/user-attachments/assets/41186ad5-0b7c-46de-bd72-6ea5aeb0cf44)
+![Team Canvas](https://github.com/user-attachments/assets/b7f3d0b7-e937-4f8d-9bbf-0a3401decadc)
 
 
 
