@@ -119,7 +119,7 @@ We didn't want to rely on guesses before investing in expensive manufacturing. T
 
 To make the testing realistic without physical hardware, we developed a "Virtual Prototype" consisting of two connected digital components:
 
-**The Virtual Hardware:** We created an interactive web interface (device.html) that functions exactly like the physical Alerta button. It mimics the device's logic, including the button press mechanics and LED status lights (e.g., switching from "Ready" to "Alarm Sent"). Test users could "press" the button on a touchscreen to simulate an emergency call.
+**The Virtual Hardware:** We created an interactive web interface (device.html) that functions exactly like the physical Alerta button. It mimics the device's logic, including the button press mechanics and LED status lights (e.g., switching from "Ready" to "Alarm Sent"). Test users could "press" the button on a touchscreen to simulate an emergency SMS.
 
 **The Companion App & Dashboard:** Simultaneously, we built a functional dashboard (dashboard.html) to act as the receiver. When a user triggers the alarm, this dashboard updates instantly to show the alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API. This feature allows the prototype to send a real SMS to a designated phone number, simulating the exact communication path of an actual emergency.
 
