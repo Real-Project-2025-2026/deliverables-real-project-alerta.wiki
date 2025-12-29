@@ -30,11 +30,15 @@ Alerta bridges this safety gap by introducing a discreet wearable that functions
 
 [^1]: https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/SKiD2020_Ergebnisse_V1.4.pdf?__blob=publicationFile&v=24
 
-### 1.3 Financial Snapshot
+## 1.3 Financial Snapshot
 
-* **Status Quo:** Project requires €120k in Non-Recurring Engineering (NRE) costs.
+### Status Quo: Upfront Investment & Engineering Costs
 
-* **Outlook:** Strategy relies on a hybrid funding model (Grants + Crowdfunding) with a projected break-even in 2029.
+Moving Alerta from a design concept to a mass-manufactured product requires significant upfront capital. We currently face €120,000 in Non-Recurring Engineering (NRE) costs to hit our pre-production targets. This budget is strictly allocated to essential technical milestones: developing deep-sleep firmware, manufacturing high-precision industrial tooling, and securing mandatory regulatory certifications.
+
+### Outlook: Funding Strategy & Path to Profitability
+
+To bridge this gap without diluting equity prematurely, we have structured a "Smart Funding Mix". By combining non-dilutive government grants, low-interest bank loans, and a validation-focused crowdfunding campaign, we secure the necessary liquidity for launch. This hybrid model covers our initial personnel and development costs, projecting an operational break-even point in 2029 and full cash-flow positivity—including debt repayment—by 2030.
 
 ## 2. The Founding Team
 
