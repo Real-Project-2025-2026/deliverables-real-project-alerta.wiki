@@ -1,12 +1,10 @@
 # Strategic Realization Report: Alerta
 
-**Version 7.0**
-
 ![alerta-logo](https://github.com/user-attachments/assets/7632d7cf-2740-4302-861f-aaa6c7bc66ca)
 
 ![alerta-device-collage](https://github.com/user-attachments/assets/a03e9ae3-b9ba-47ba-a390-b7123d725586)
 
-## 1. Executive Summary
+## 1. Executive Summary (Author: Team Alerta)
 
 ### 1.1 Vision and Mission
 
@@ -42,9 +40,7 @@ Moving Alerta from a design concept to a mass-manufactured product requires sign
 
 To bridge this gap without diluting equity prematurely, we have structured a "Smart Funding Mix". By combining non-dilutive government grants, low-interest bank loans, and a validation-focused crowdfunding campaign, we secure the necessary liquidity for launch. This hybrid model covers our initial personnel and development costs, projecting an operational break-even point in 2029 and full cash-flow positivity—including debt repayment—by 2030.
 
-## 2. The Founding Team
-
-## 2. The Founding Team
+## 2. The Founding Team (Author: Team Alerta)
 
 Alerta was started by a team that combines technical skills with business knowledge. Our five founders have backgrounds in Informatics, Business Informatics, and Business Administration. Because we have this diverse expertise in-house, we can handle the entire project ourselves—from the first hardware designs to the financial planning. This helps us keep our costs low and allows us to work fast without needing expensive outside agencies.
 
@@ -62,7 +58,7 @@ We have divided the responsibilities so that every founder has a clear C-Level r
 
 * **Loni Müller – Chief Marketing Officer (CMO)** Loni ensures that our message reaches the market. She is in charge of building the brand and the community. She runs public relations campaigns to build trust and credibility with the women we want to help.
 
-### 2.2 Our Team Canvas
+### 2.2 Our Team Canvas (Author: Team Alerta)
 
 This canvas summarizes our values, strengths, team strategies and risks.
 
@@ -109,17 +105,17 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 * **Connectivity:** Integrated eSIM (NB-IoT/LTE-M) ensures signal transmission independent of the user's mobile phone.
 
-### 4.2 Key Features & USP
+### 4.2 Design & Logo
 
-* **Autonomy:** Works with a dead phone.
+### 4.3 Target Group & Persona
 
-* **Maintenance:** Runs on a standard coin cell battery (CR2032) for years.
+### 4.4 Key Features & USP
 
-* **Feedback:** Haptic vibration confirms alarm transmission without visual checks.
+### 4.6 Prototype Validation
 
-### 4.3 Differentiation
+#### 4.6.1 Prototype Development (App & Virtual)
 
-* **Positioning:** Bridging the gap between cheap apps and expensive medical alert systems.
+#### 4.6.2 Prototype Testing Interviews
 
 ## 5. Market and Competitive Analysis
 
@@ -131,11 +127,13 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 * **SOM (Serviceable Obtainable Market):** €19.7M (Early adopters, e.g., shift workers/nurses).
 
-### 5.2 Competitive Landscape
+### 5.2 Competitive Landscape & Differentiation
 
 * **Direct Competitors:** Læmon (high price/subscription), Invisawear (Bluetooth dependency).
 
 * **Indirect Competitors:** SafeNow (App only).
+
+* Differentation from competitors
 
 ### 5.3 Strategic Positioning
 
@@ -146,7 +144,6 @@ This canvas summarizes our values, strengths, team strategies and risks.
 ### 6.1 Business Model Canvas (BMC)
 
 ![Alerta Business Model Canvas](https://github.com/user-attachments/assets/1d61916f-3cd6-4750-8f1f-90080ae00c45)
-
 
 ### 6.2 Pricing Strategy
 
