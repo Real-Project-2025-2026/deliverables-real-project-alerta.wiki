@@ -111,11 +111,52 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 ### 4.4 Key Features & USP
 
-### 4.6 Prototype Validation
+## 4.6 Prototype Validation (Author: Team Alerta)
 
-#### 4.6.1 Prototype Development (App & Virtual)
+We didn't want to rely on guesses before investing in expensive manufacturing. To prove our concept actually works for our users, we followed a structured validation process based on the "Test Card" methodology. This allowed us to test the user experience (UX) in real-time and identify critical usability issues before the final hardware design.
 
-#### 4.6.2 Prototype Testing Interviews
+### 4.6.1 Prototype Development (App & Virtual) (Author: Kaner Etem / Benjamin Morales)
+
+To make the testing realistic without physical hardware, we developed a "Virtual Prototype" consisting of two connected digital components:
+
+**The Virtual Hardware:** We created an interactive web interface (device.html) that functions exactly like the physical Alerta button. It mimics the device's logic, including the button press mechanics and LED status lights (e.g., switching from "Ready" to "Alarm Sent"). Test users could "press" the button on a touchscreen to simulate an emergency call.
+
+**The Companion App & Dashboard:** Simultaneously, we built a functional dashboard (dashboard.html) to act as the receiver. When a user triggers the alarm, this dashboard updates instantly to show the alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API. This feature allows the prototype to send a real SMS to a designated phone number, simulating the exact communication path of an actual emergency.
+
+### 4.6.2 Prototype Testing Interviews (Author: Team Alerta)
+
+We conducted thorough testing sessions with 13 women from our primary target group.
+
+**Hypothesis & Methodology:**
+
+- **We believe that:** An independent, discreet device enables women to feel safer and act faster in emergencies than smartphone-based solutions.
+- **To verify that, we will:** Present our virtual prototype to women in our target demographic and gather qualitative feedback on usability and trust.
+- **And measure:** The probability of purchasing Alerta and the specific willingness to pay for this added safety.
+- **We are right if:** The buying probability is rated 4 or higher (on a 5-point scale) and the willingness to pay supports a viable business model.
+
+**Qualitative Insights:**
+
+The testing revealed critical insights that directly shaped the final product features:
+
+- **Design is the Driver:** Participants made it clear they would not wear a "medical" looking device. The jewelry-like aesthetic was rated as the number one reason to buy.
+- **Speed is Critical:** Originally, the button required a 5-second hold. Users felt this was far too long for a panic situation. Based on this, we reduced the trigger time to 3 seconds.
+- **Need for Confirmation:** Users reported they would not look for an LED light during an attack. We learned that haptic feedback (vibration) is mandatory to confirm the alarm was sent.
+- **Independence Validated:** The smartphone-independent technology was confirmed as the "Killer Feature," eliminating the fear of a dead phone battery.
+
+**Purchase Intent & Willingness to Pay**
+
+We also gathered quantitative data to validate the business potential. The results show a high intent to buy, though the price point requires strategic communication.
+
+| Metric | Results | Key Insight |
+|--------|---------|-------------|
+| Buying Probability (1-5) | Avg: 4.46 / Median: 4.0 | Very high acceptance. The solution effectively solves the user's problem and meets our success criteria (>4). |
+| Willingness to Pay | €68.46 (Average) / €60.00 (Median) | While lower than our €149 MSRP, this confirms a solid baseline. The premium price must be justified by the superior independent technology. Marketing must be particularly compelling to bridge the gap between perceived value and production reality. |
+| Subscription Acceptance | Mixed | While some users rejected subscriptions entirely, others indicated a willingness to pay up to €10/month if the hardware is a one-time purchase. This validates our strategy to keep the subscription optional. |
+| Gifting Potential | High | Feedback indicated Alerta is seen as an ideal gift. The combination of care and high-quality design makes it highly attractive for parents and partners who want to ensure the safety of their loved ones. |
+
+**Conclusion on Pricing:**
+
+Initial research aimed for a €99 price point, but comprehensive analysis of the Bill of Materials (BOM) proved this was not feasible for a high-quality IoT device. Despite the gap between the median willingness to pay (€60) and our necessary retail price (€149), we are confident that the confirmed "Killer Feature" of independence, combined with premium jewelry aesthetics, will convince users to pay the premium for genuine safety.
 
 ## 5. Market and Competitive Analysis
 
