@@ -145,7 +145,7 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 ### 6.1 Business Model Canvas (BMC)
 
-![Alerta Business Model Canvas](https://github.com/user-attachments/assets/eeee2a41-16d3-412b-b1ec-a1e860e40e0c)
+![Alerta Business Model Canvas]https://github.com/user-attachments/assets/1d61916f-3cd6-4750-8f1f-90080ae00c45)
 
 
 ### 6.2 Pricing Strategy
