@@ -145,15 +145,8 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 ### 6.1 Business Model Canvas (BMC)
 
-* **Value Propositions:** Independence, Design, Reliability.
+![Alerta Business Model Canvas](https://github.com/user-attachments/assets/eeee2a41-16d3-412b-b1ec-a1e860e40e0c)
 
-* **Key Partners:** 1NCE (Connectivity), Stadtritter (Emergency Services), Manufacturers.
-
-* **Customer Segments:** Primary (Urban women), Secondary (Gifting market).
-
-* **Cost Structure:** R&D, COGS, Marketing (CAC).
-
-* **Revenue Streams:** Hardware Sales & Subscriptions.
 
 ### 6.2 Pricing Strategy
 
