@@ -42,11 +42,33 @@ To bridge this gap without diluting equity prematurely, we have structured a "Sm
 
 ## 2. The Founding Team
 
+## 2. The Founding Team
+
+Alerta was started by a team that combines technical skills with business knowledge. Our five founders have backgrounds in Informatics, Business Informatics, and Business Administration. Because we have this diverse expertise in-house, we can handle the entire project ourselves—from the first hardware designs to the financial planning. This helps us keep our costs low and allows us to work fast without needing expensive outside agencies.
+
 ### 2.1 Team Competencies
 
-* **Profiles:** Introduction of the interdisciplinary team (Informatics, Business Informatics, Business Administration).
+We have divided the responsibilities so that every founder has a clear C-Level role that matches their strengths:
 
-* **Key Competencies:** Full-stack development, strategy, financial planning, financials, and marketing.
+* **Kaner Etem – Chief Executive Officer (CEO)** Kaner is the strategic head of the venture. He connects the technology with what the users actually need and manages the product from start to finish. His main focus is on the User Experience (UX) and app design, making sure the device solves the "Panic Paralysis" problem. Besides the product, he plans the overall strategy for the company.
+
+* **Benjamín Morales Pizarro – Chief Technology Officer (CTO)** Benjamín is responsible for our digital systems. As CTO, he manages all the software. This includes programming the device firmware, running the backend infrastructure, and making sure that wireless (OTA) updates work reliably.
+
+* **Siu Fung Tsang – Chief Operating Officer (COO)** Siu turns the concept into a real product. He focuses entirely on the hardware and operations. His job is to manage the supply chain and strictly control the quality (QC) to ensure our manufacturing meets industrial safety standards.
+
+* **Anna Graf – Chief Financial Officer (CFO)** Anna is the backbone of our daily operations. As CFO, she keeps the company financially healthy by handling the budget and financial planning. She also takes care of legal matters and Human Resources (HR).
+
+* **Loni Müller – Chief Marketing Officer (CMO)** Loni ensures that our message reaches the market. She is in charge of building the brand and the community. She runs public relations campaigns to build trust and credibility with the women we want to help.
+
+### 2.2 Our Team Canvas
+
+This canvas summarizes our values, strengths, team strategies and risks.
+
+<img width="1565" height="968" alt="Screenshot 2025-12-29 164559" src="https://github.com/user-attachments/assets/41186ad5-0b7c-46de-bd72-6ea5aeb0cf44" />
+
+<img width="2752" height="1568" alt="Gemini_Generated_Image_b17qejb17qejb17q" src="https://github.com/user-attachments/assets/b7f3d0b7-e937-4f8d-9bbf-0a3401decadc" />
+
+
 
 ## 3. Problem Validation and Market Research (The Why)
 
