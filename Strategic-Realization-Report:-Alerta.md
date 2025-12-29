@@ -18,9 +18,17 @@ Our operational mission is to engineer a safety net that works independently via
 
 ### 1.2 Problem and Solution Overview
 
-* **The Gap:** Current solutions rely on smartphones, which fail when dead, out of reach, or too slow to access in emergencies.
+## 1.2 Problem and Solution Overview
 
-* **The Innovation:** A discreet wearable with integrated IoT/eSIM technology that works autonomously.
+### The Gap: Vulnerability Created by Smartphone Dependency and Panic Paralysis
+
+The current market for personal safety is heavily reliant on smartphone-dependent applications and Bluetooth accessories, creating a critical vulnerability during actual emergencies. While research indicates that 66% of women feel unsafe in public spaces at night[^1], existing digital solutions often fail when they are needed most—specifically when a smartphone battery is dead, the device is out of reach, or the connection is lost. Furthermore, the psychological reality of "Panic Paralysis" often renders the complex fine motor skills required to unlock a phone and navigate an app impossible during an acute threat. Traditional hardware alternatives that function independently, such as medical panic buttons, are frequently rejected by the target demographic due to their stigmatizing aesthetic.
+
+### The Innovation: Autonomous IoT Technology Disguised as Premium Jewelry
+
+Alerta bridges this safety gap by introducing a discreet wearable that functions autonomously through integrated IoT and eSIM technology. Unlike competitors that act merely as remote controls for a paired mobile device, Alerta is a standalone communication unit disguised as high-quality jewelry. By leveraging NB-IoT standards (LTE-M), the device ensures signal transmission completely independent of the user's smartphone, guaranteeing that a location alarm can be triggered even if the phone is lost or uncharged. This innovation resolves the critical dependency issue while addressing the aesthetic demands of the user, ensuring that professional-grade safety is both reliable and wearable.
+
+[^1]: https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/SKiD2020_Ergebnisse_V1.4.pdf?__blob=publicationFile&v=24
 
 ### 1.3 Financial Snapshot
 
