@@ -2,7 +2,7 @@
 
 **Version 7.0**
 
-<img width="1370" height="553" alt="Screenshot 2025-12-29 164748" src="https://github.com/user-attachments/assets/7632d7cf-2740-4302-861f-aaa6c7bc66ca" />
+![alerta-logo](https://github.com/user-attachments/assets/7632d7cf-2740-4302-861f-aaa6c7bc66ca)
 
 ![alerta-device-collage](https://github.com/user-attachments/assets/a03e9ae3-b9ba-47ba-a390-b7123d725586)
 
