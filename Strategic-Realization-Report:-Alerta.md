@@ -200,13 +200,43 @@ Initial research aimed for a €99 price point, but comprehensive analysis of th
 
 ### 6.1 Business Model Canvas (BMC)
 
-![Alerta Business Model Canvas](https://github.com/user-attachments/assets/1d61916f-3cd6-4750-8f1f-90080ae00c45)
+![Alerta Business Model Canvas](https://github.com/user-attachments/assets/7b6fe0a6-2b26-4d90-9bfd-e11c780086c0)
 
-### 6.2 Pricing Strategy
+### 6.2 Pricing Strategy (Author: Kaner)
 
-* **Hardware:** One-time purchase model (MSRP €149) to lower entry barriers and build trust ("No forced subscription").
+#### Alerta's Philosophy: Trust-First, No Hidden Costs
 
-* **Tiers:** "Super Early Bird" (€99) for Kickstarter momentum vs. Retail pricing.
+We decided early on to do things differently than many of our competitors. While other safety devices lock users into mandatory monthly subscriptions, we chose a "One-Time Purchase" model instead.
+
+Our device sells for €149 (MSRP). Once you buy it, you own it completely - no monthly fees, no surprise charges, no strings attached. We think this honest approach makes it easier for people to try Alerta. Many potential customers told us they avoid products with subscription requirements because they feel trapped or tricked later on.
+
+#### Pricing Evolution & Feasibility
+
+Originally, we wanted to sell Alerta for €99. Breaking that €100 barrier would have been great from a marketing perspective. But when we calculated our actual production costs (Bill of Materials), we realized this wouldn't work. Even with large-scale manufacturing in Asia, our costs per unit come to around €65. In Europe, where we start production, each unit costs us €83. At €99, we simply couldn't cover our expenses and grow the business. That's why we settled on €149 instead. Yes, it's higher than we first hoped, but we're confident the quality and independent technology justify this price.
+
+#### Unit Economics & Contribution Margins
+
+The €149 price point gives us room to operate and grow without constantly needing investor money. Here's how it breaks down:
+
+* **Phase 1 (Launch & EU Production):** Starting out, we manufacture in Europe to keep quality high and delivery fast. This costs us €83 per unit in production. After fulfillment costs, we make roughly €42 profit per device. It's not huge, but it's enough to keep the lights on while we prove the concept works.
+
+* **Phase 2 (Growth & Asian Production):** By Year 3, when orders increase, we move assembly to Asia. This brings our costs down to €65 per unit. The extra margin lets us spend more on marketing and use services like Amazon FBA to reach customers faster. This shift makes the business truly profitable long-term.
+
+#### Launch Strategy: Kickstarter Tiers
+
+For our crowdfunding launch, we created several price tiers. The strategy uses limited quantities to push people toward quick decisions:
+
+* **Super Early Bird (€99):** Only 100 units available. At this price, we barely break even - it's essentially a "Loss Leader." But it serves an important purpose: rewarding our earliest supporters and creating initial buzz on the platform. Breaking that €100 barrier gets people excited.
+
+* **Early Bird (€119):** Limited to 400 units. This is our main volume tier. Most backers will buy here because it still feels like a great deal compared to the future €149 price.
+
+* **Kickstarter Special (€129):** Once the early tiers sell out, this becomes the standard campaign price. It gives us a healthier margin while still offering backers a discount.
+
+* **"Bestie Pack" (€219 for 2 Devices):** This bundle targets gift-buyers. Our research showed that many people want to buy Alerta for friends or family members. By offering two devices at this price, we increase how much each customer spends while helping them protect the people they care about.
+
+#### Post-Campaign Outlook
+
+After Kickstarter ends, we'll sell Alerta at the full €149 price through our website and retail partners. This margin is necessary to keep the business running, pay for marketing, and develop improved versions of the product in the future.
 
 ### 6.3 Premium Service Model
 
