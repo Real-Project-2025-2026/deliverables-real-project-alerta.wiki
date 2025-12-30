@@ -247,10 +247,31 @@ For our crowdfunding launch, we created several price tiers. The strategy uses l
 After Kickstarter ends, we'll sell Alerta at the full €149 price through our website and retail partners. This margin is necessary to keep the business running, pay for marketing, and develop improved versions of the product in the future.
 
 ### 6.3 Premium Service Model
+_(Author: Kaner Etem)_
 
-* **Add-on:** Optional subscription (€9.99/month) starting in Year 3.
+#### Concept: Optional Excellence, Not Mandatory Access
 
-* **Value:** 24/7 professional emergency hotline (VdS certified) as a backup to private contacts.
+Alerta stands out in the personal safety market with a clear difference: we're the only smart safety jewelry that works completely without requiring a subscription. Many competitors force users to pay monthly fees just to access basic safety features. We don't do that. Alerta provides full protection with just the one-time purchase.
+
+However, starting in Year 3 (2028), we'll offer an optional Premium Subscription for users who want an extra layer of security. This isn't about locking features away - it's about offering professional-grade protection for those who want it.
+
+#### The Service: 24/7 Professional Emergency Hotline
+
+The main benefit of this premium tier is direct access to a VdS-certified professional emergency call center (NSL). When you trigger an alarm, it doesn't just notify your personal contacts - it also connects immediately to a control center staffed around the clock. This matters especially in situations where your friends or family might not be available, like during an emergency at 2:00 AM. Trained operators can evaluate your situation right away and contact police or rescue services if needed.
+
+We're partnering with [Stadtritter GmbH](https://stadtritter.de/notruf-und-serviceleitstelle/) to provide this service. They hold VdS 3138 certification, which is considered the highest security standard in Germany. [VdS (Vertrauen durch Sicherheit)](https://vds.de/ueber-vds/unternehmen) is Germany's leading independent security certification body. This certification means our partner meets strict requirements for technical backup systems, response times, and staff training.
+
+#### Pricing Strategy: The €9.99 Sweet Spot
+
+After testing different price options, we chose €9.99 per month. This sits just below the €10 mark, which makes it feel more affordable psychologically - an easy decision for "peace of mind." It also gives us a significant advantage over competitors. For example, invisaWear in the US charges around €18.50 monthly. When you calculate the Total Cost of Ownership over three years, Alerta (device + optional subscription) costs far less than competitor products that force you into expensive hardware and mandatory monthly payments.
+
+#### Unit Economics & Profitability
+
+From a business standpoint, the premium model helps us build long-term stability. Through our partnership, each subscription costs us about €3.00 per user to maintain. At €9.99, after covering partner costs and transaction fees, we keep roughly €6.68 per subscriber - a 67% profit margin.
+
+Setting up the service requires a one-time investment of €5,000-€10,000 for technical integration and training. With our strong margins, we recover this cost quickly - we only need 125 yearly subscriptions to break even. To run profitably, we need at least 150 active subscribers, which we expect to reach immediately after launch.
+
+Even if only 5-8% of our users choose premium (a conservative estimate), this recurring revenue will significantly improve our profitability and increase the company's overall value. This strategy lets us serve two different types of customers: those who want affordable basic protection, and those willing to pay extra for professional monitoring.
 
 ## 7. Technology and Manufacturing
 
