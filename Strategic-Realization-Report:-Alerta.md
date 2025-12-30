@@ -271,7 +271,19 @@ From a business standpoint, the premium model helps us build long-term stability
 
 Setting up the service requires a one-time investment of €5,000-€10,000 for technical integration and training. With our strong margins, we recover this cost quickly - we only need 125 yearly subscriptions to break even. To run profitably, we need at least 150 active subscribers, which we expect to reach immediately after launch.
 
-Even if only 5-8% of our users choose premium (a conservative estimate), this recurring revenue will significantly improve our profitability and increase the company's overall value. This strategy lets us serve two different types of customers: those who want affordable basic protection, and those willing to pay extra for professional monitoring.
+#### Projected Revenue Impact (Validation of Financial Plan)
+
+Our financial planning uses a careful, conservative conversion rate of 5%. The numbers below show the difference between our "Gross Annual Run Rate" (the theoretical maximum) and the "Net Revenue Targets" we actually budgeted in our financial plan:
+
+* **Year 3 Target (10,000 Active Units):**
+   * Potential (Gross ARR): With 500 active subscribers (5%), the model generates a Gross Annual Recurring Revenue of roughly €60,000.
+   * Financial Plan (Net Budget): Our official budget plans for €47,952 (Net Revenue). This matches the gross potential after accounting for VAT (19%) and including a conservative safety buffer.
+
+* **Year 4 Outlook (25,000 Active Units - Scaling Phase):**
+   * Potential (Gross ARR): With 1,250 active subscribers (5%), the potential Gross ARR grows to roughly €150,000.
+   * Financial Plan (Net Budget): The financial plan budgets for €109,930 (Net Revenue). This conservative number accounts for VAT and the gradual increase of new users throughout the year (rather than assuming everyone is active from Day 1).
+
+This revenue stream is particularly valuable because it doesn't depend on manufacturing costs. It creates a reliable profit layer that stabilizes our cash flow and significantly increases the company's overall value.
 
 ## 7. Technology and Manufacturing
 
