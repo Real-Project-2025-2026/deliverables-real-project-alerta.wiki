@@ -4,7 +4,8 @@
 
 ![alerta-device-collage](https://github.com/user-attachments/assets/a03e9ae3-b9ba-47ba-a390-b7123d725586)
 
-## 1. Executive Summary (Author: Team Alerta)
+## 1. Executive Summary
+_(Author: Team Alerta)_
 
 ### 1.1 Vision and Mission
 
@@ -40,7 +41,8 @@ Moving Alerta from a design concept to a mass-manufactured product requires sign
 
 To bridge this gap without diluting equity prematurely, we have structured a "Smart Funding Mix". By combining non-dilutive government grants, low-interest bank loans, and a validation-focused crowdfunding campaign, we secure the necessary liquidity for launch. This hybrid model covers our initial personnel and development costs, projecting an operational break-even point in 2029 and full cash-flow positivity—including debt repayment—by 2030.
 
-## 2. The Founding Team (Author: Team Alerta)
+## 2. The Founding Team
+_(Author: Team Alerta)_
 
 Alerta was started by a team that combines technical skills with business knowledge. Our five founders have backgrounds in Informatics, Business Informatics, and Business Administration. Because we have this diverse expertise in-house, we can handle the entire project ourselves—from the first hardware designs to the financial planning. This helps us keep our costs low and allows us to work fast without needing expensive outside agencies.
 
@@ -58,7 +60,8 @@ We have divided the responsibilities so that every founder has a clear C-Level r
 
 * **Loni Müller – Chief Marketing Officer (CMO)** Loni ensures that our message reaches the market. She is in charge of building the brand and the community. She runs public relations campaigns to build trust and credibility with the women we want to help.
 
-### 2.2 Our Team Canvas (Author: Team Alerta)
+### 2.2 Our Team Canvas
+_(Author: Team Alerta)_
 
 This canvas summarizes our values, strengths, team strategies and risks.
 
@@ -105,7 +108,8 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 * **Connectivity:** Integrated eSIM (NB-IoT/LTE-M) ensures signal transmission independent of the user's mobile phone.
 
-### 4.2 Design & Logo (Authors: Loni & Kaner)
+### 4.2 Design & Logo
+_(Authors: Loni Müller, Kaner Etem)_
 
 (Design: Placeholder for Loni)
 
@@ -127,11 +131,13 @@ Just as the canary once protected miners by detecting invisible dangers early, A
 
 ### 4.4 Key Features & USP
 
-## 4.6 Prototype Validation (Author: Team Alerta)
+## 4.6 Prototype Validation
+_(Author: Team Alerta)_
 
 We didn't want to rely on guesses before investing in expensive manufacturing. To prove our concept actually works for our users, we followed a structured validation process based on the "Test Card" methodology. This allowed us to test the user experience (UX) in real-time and identify critical usability issues before the final hardware design.
 
-### 4.6.1 Prototype Development (App & Virtual) (Author: Kaner Etem / Benjamin Morales)
+### 4.6.1 Prototype Development (App & Virtual)
+_(Authors: Kaner Etem, Benjamin Morales)_
 
 To make the testing realistic without physical hardware, we developed a "Virtual Prototype" consisting of two connected digital components:
 
@@ -139,7 +145,8 @@ To make the testing realistic without physical hardware, we developed a "Virtual
 
 **The Companion App & Dashboard:** Simultaneously, we built a functional dashboard (dashboard.html) to act as the receiver. When a user triggers the alarm, this dashboard updates instantly to show the alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API. This feature allows the prototype to send a real SMS to a designated phone number, simulating the exact communication path of an actual emergency.
 
-### 4.6.2 Prototype Testing Interviews (Author: Team Alerta)
+### 4.6.2 Prototype Testing Interviews
+_(Author: Team Alerta)_
 
 We conducted thorough testing sessions with 13 women from our primary target group.
 
@@ -202,7 +209,8 @@ Initial research aimed for a €99 price point, but comprehensive analysis of th
 
 ![Alerta Business Model Canvas](https://github.com/user-attachments/assets/7b6fe0a6-2b26-4d90-9bfd-e11c780086c0)
 
-### 6.2 Pricing Strategy (Author: Kaner)
+### 6.2 Pricing Strategy
+_(Author: Kaner Etem)_
 
 #### Alerta's Philosophy: Trust-First, No Hidden Costs
 
