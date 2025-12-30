@@ -259,7 +259,7 @@ However, starting in Year 3 (2028), we'll offer an optional Premium Subscription
 
 The main benefit of this premium tier is direct access to a VdS-certified professional emergency call center (NSL). When you trigger an alarm, it doesn't just notify your personal contacts - it also connects immediately to a control center staffed around the clock. This matters especially in situations where your friends or family might not be available, like during an emergency at 2:00 AM. Trained operators can evaluate your situation right away and contact police or rescue services if needed.
 
-We're partnering with [Stadtritter GmbH](https://stadtritter.de/notruf-und-serviceleitstelle/) to provide this service. They hold VdS 3138 certification, which is considered the highest security standard in Germany. [VdS (Vertrauen durch Sicherheit)](https://vds.de/ueber-vds/unternehmen) is Germany's leading independent security certification body. This certification means our partner meets strict requirements for technical backup systems, response times, and staff training.
+We're partnering with [Stadtritter GmbH](https://stadtritter.de/notruf-und-serviceleitstelle/) to provide this service. They hold VdS 3138 certification, which is considered the highest security standard in Germany. [VdS (Vertrauen durch Sicherheit)](https://vds.de/ueber-vds) is Germany's leading independent security certification body. This certification means our partner meets strict requirements for technical backup systems, response times, and staff training.
 
 #### Pricing Strategy: The €9.99 Sweet Spot
 
