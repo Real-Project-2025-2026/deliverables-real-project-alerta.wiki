@@ -115,7 +115,7 @@ Our logo features a stylized canary. This choice is not merely about looks but r
 
 #### Historical Origin: The "Canary in the Coal Mine"
 
-The phrase "canary in a coal mine" is not only a well-known metaphor in anglo-saxon regions, but was for miners in the 19th and early 20th centuries also a vital survival mechanism. In underground, workers faced invisible dangers from odorless, deadly gases like carbon monoxide (CO) and explosive methane. Before digital sensors were widely available, miners needed a biological indicator.[^2]
+The phrase "canary in a coal mine" is not only a well-known metaphor in anglo-saxon regions, but was for miners in the 19th and early 20th centuries also a vital survival mechanism. In underground, workers faced invisible dangers from odorless, deadly gases like carbon monoxide (CO) and explosive methane. Before digital sensors were widely available, miners needed a biological indicator. Canaries were ideal because of their rapid metabolism. They inhale a large amount of air relative to their body size, which makes them react to toxic fumes much faster than humans do. If a canary stopped singing or appeared distressed, the miners knew instantly that the air was unsafe. This early warning gave them the precious time they needed to evacuate before the gas could overcome them.[^2]
 
 #### Symbolism for Alerta
 
