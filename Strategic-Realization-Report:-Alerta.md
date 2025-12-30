@@ -297,7 +297,7 @@ Alerta's electronic design centers around key components chosen specifically for
 
 Managing these components is the STM32 microcontroller, a widely used industry standard known for extremely low power consumption. This specific combination lets Alerta run on a standard CR2032 coin cell battery for several years, greatly reducing maintenance needs for users. By strictly choosing standardized industrial components, we ensure both technical stability and minimize supply chain risks. This careful selection results in an Electronic Bill of Materials (eBOM) of roughly €49.31 per unit in the initial production run.
 
-### Electronic Bill of Materials (eBOM) – Validated
+#### Electronic Bill of Materials (eBOM) – Validated
 
 | Component | Model | Price (1k units) | Source & URL |
 |-----------|-------|------------------|--------------|
