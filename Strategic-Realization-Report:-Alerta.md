@@ -109,15 +109,15 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 (Design: Placeholder for Loni)
 
-## The Logo: The Canary as a Guardian
+#### The Logo: The Canary as a Guardian
 
 Our logo features a stylized canary. This choice is not merely about looks but rooted in a historical symbol of safety and early warning.
 
-### Historical Origin: The "Canary in the Coal Mine"
+#### Historical Origin: The "Canary in the Coal Mine"
 
 The phrase "canary in a coal mine" is not only a well-known metaphor in anglo-saxon regions, but was for miners in the 19th and early 20th centuries also a vital survival mechanism. In underground, workers faced invisible dangers from odorless, deadly gases like carbon monoxide (CO) and explosive methane. Before digital sensors were widely available, miners needed a biological indicator.[^2]
 
-### Symbolism for Alerta
+#### Symbolism for Alerta
 
 Just as the canary once protected miners by detecting invisible dangers early, Alerta acts as a modern guardian for women. It provides a way to signal for help, serving as a silent but powerful protector in everyday life. The canary represents protection and safety without being intrusive — exactly what Alerta stands for.
 
