@@ -286,12 +286,31 @@ Our financial planning uses a careful, conservative conversion rate of 5%. The n
 This revenue stream is particularly valuable because it doesn't depend on manufacturing costs. It creates a reliable profit layer that stabilizes our cash flow and significantly increases the company's overall value.
 
 ## 7. Technology and Manufacturing
+_(Authors: Kaner Etem, Benjamin Morales Pizarro, Siu Fung Tsang)_
+
+To create a truly independent safety device, Alerta uses a solid hardware design that focuses on reliability. Unlike simple Bluetooth trackers that need constant connection to a smartphone, our technology works as a standalone IoT device. The manufacturing approach deliberately uses proven, industrial-grade components instead of custom-built parts. This ensures the device can run for years on a single coin cell battery while maintaining a steady connection to cellular networks. Our main goal right now is moving from a working prototype to a mass-production unit that passes strict safety certifications (CE/FCC) and delivers real independence.
 
 ### 7.1 Bill of Materials (BOM)
+_(Authors: Kaner Etem, Benjamin Morales Pizarro, Siu Fung Tsang)_
 
-* **Core Components:** Quectel BG95-M3 (Modem), u-blox MIA-M10Q (GNSS), STM32 (MCU).
+Alerta's electronic design centers around key components chosen specifically for energy efficiency, worldwide availability, and industrial reliability. The heart of our connectivity is the Quectel BG95-M3 modem. We picked this module because it supports the latest LTE-M and NB-IoT standards, letting the device send emergency signals through cellular networks completely independently from a smartphone. For accurate location tracking even in difficult urban areas, we integrated the u-blox MIA-M10Q GNSS module, which offers excellent sensitivity and quick signal acquisition.
 
-* **Cost Efficiency:** Selection of standardized industrial components to minimize risks.
+Managing these components is the STM32 microcontroller, a widely used industry standard known for extremely low power consumption. This specific combination lets Alerta run on a standard CR2032 coin cell battery for several years, greatly reducing maintenance needs for users. By strictly choosing standardized industrial components, we ensure both technical stability and minimize supply chain risks. This careful selection results in an Electronic Bill of Materials (eBOM) of roughly €49.31 per unit in the initial production run.
+
+### Electronic Bill of Materials (eBOM) – Validated
+
+| Component | Model | Price (1k units) | Source & URL |
+|-----------|-------|------------------|--------------|
+| Connectivity | Quectel BG95-M3 | ~€18.78 | [TOP-electronics](https://www.top-electronics.com/en/lte-cat-m1-cat-nb1-egprs-gnss-module-3) |
+| GNSS (Location) | u-blox MIA-M10Q | ~€6.77 | [Spezial Electronic](https://www.spezial.com/en/mia-m10q-00b-p54/) |
+| Mobile Data | 1NCE IoT Flat (eSIM) (10 Years Connectivity / 500MB) | €12.00 | [1NCE Shop](https://shop.1nce.com/) |
+| Micro-Controller | STM32L071 | ~€1.74 | [Farnell](https://de.farnell.com/stmicroelectronics/stm32l071czu6/mcu-32-bit-32mhz-ufqfpn-48/dp/3364891) |
+| Haptic Feedback | XHL 1030 (Vibration) | ~€0.50 | [Alibaba](https://www.alibaba.com/product-detail/Mini-Vibration-1030-Coin-Type-Dc_60764092014.html) |
+| Power | CR2032 (Varta) | ~€0.22 | [SellerMAX](https://www.sellermax.de/knopfzellen/varta-cr2032-lithium-knopfzelle-3v-batterie-1er-bulk-v2032-1b.html) |
+| PCB & Passives | 4-Layer + ~60 SMD | ~€6.50 | Calculated ([PCBWay](https://www.pcbway.com/) / [JLCPCB](https://jlcpcb.com/)) |
+| **TOTAL eBOM** | | **~€49.31** | **Pure Electronic Material Costs** |
+
+_**Disclaimer:** All prices and availability listed above are based on market rates as of December 30, 2025. Costs for electronic components are subject to daily fluctuations and may vary at the time of procurement._
 
 ### 7.2 Manufacturing Strategy
 
