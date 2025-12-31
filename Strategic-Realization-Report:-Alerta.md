@@ -19,25 +19,23 @@ Our operational mission is to engineer a safety net that works independently via
 
 ### 1.2 Problem and Solution Overview
 
-## 1.2 Problem and Solution Overview
-
-### The Gap: Vulnerability Created by Smartphone Dependency and Panic Paralysis
+#### The Gap: Vulnerability Created by Smartphone Dependency and Panic Paralysis
 
 The current market for personal safety is heavily reliant on smartphone-dependent applications and Bluetooth accessories, creating a critical vulnerability during actual emergencies. While research indicates that 66% of women feel unsafe in public spaces at night[^1], existing digital solutions often fail when they are needed most—specifically when a smartphone battery is dead, the device is out of reach, or the connection is lost. Furthermore, the psychological reality of "Panic Paralysis" often renders the complex fine motor skills required to unlock a phone and navigate an app impossible during an acute threat. Traditional hardware alternatives that function independently, such as medical panic buttons, are frequently rejected by the target demographic due to their stigmatizing aesthetic.
 
-### The Innovation: Autonomous IoT Technology Disguised as Premium Jewelry
+#### The Innovation: Autonomous IoT Technology Disguised as Premium Jewelry
 
 Alerta bridges this safety gap by introducing a discreet wearable that functions autonomously through integrated IoT and eSIM technology. Unlike competitors that act merely as remote controls for a paired mobile device, Alerta is a standalone communication unit disguised as high-quality jewelry. By leveraging NB-IoT standards (LTE-M), the device ensures signal transmission completely independent of the user's smartphone, guaranteeing that a location alarm can be triggered even if the phone is lost or uncharged. This innovation resolves the critical dependency issue while addressing the aesthetic demands of the user, ensuring that professional-grade safety is both reliable and wearable.
 
 [^1]: https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/SKiD2020_Ergebnisse_V1.4.pdf?__blob=publicationFile&v=24
 
-## 1.3 Financial Snapshot
+### 1.3 Financial Snapshot
 
-### Status Quo: Upfront Investment & Engineering Costs
+#### Status Quo: Upfront Investment & Engineering Costs
 
 Moving Alerta from a design concept to a mass-manufactured product requires significant upfront capital. We currently face €120,000 in Non-Recurring Engineering (NRE) costs to hit our pre-production targets. This budget is strictly allocated to essential technical milestones: developing deep-sleep firmware, manufacturing high-precision industrial tooling, and securing mandatory regulatory certifications.
 
-### Outlook: Funding Strategy & Path to Profitability
+#### Outlook: Funding Strategy & Path to Profitability
 
 To bridge this gap without diluting equity prematurely, we have structured a "Smart Funding Mix". By combining non-dilutive government grants, low-interest bank loans, and a validation-focused crowdfunding campaign, we secure the necessary liquidity for launch. This hybrid model covers our initial personnel and development costs, projecting an operational break-even point in 2029 and full cash-flow positivity—including debt repayment—by 2030.
 
@@ -319,7 +317,7 @@ To ensure product quality while managing the risks that come with hardware produ
 
 #### Phase 1: Prototyping and Small Series (Years 1-2)
 
-In the initial phase, including fulfillment of Kickstarter orders, production stays within Europe. We're in discussions with established EMS (Electronic Manufacturing Services) providers such as RayPCB and Assel (Poland) to handle assembly of the first batches. Although this results in higher assembly costs, the proximity to our headquarters in Munich is strategic. It ensures shorter lead times, easier protection of Intellectual Property (IP), and the ability for our engineering team to physically oversee the "First Article Inspection" and troubleshoot issues in real-time. This focus on quality assurance is vital to building trust with our early adopters and avoiding the costly recalls that often plague hardware startups launching directly in Asia.
+In the initial phase, including fulfillment of Kickstarter orders, production stays within Europe. Therefore we will task highly esteemed EMS (Electronic Manufacturing Services) providers such as RayPCB and Assel (Poland) to handle assembly of the first batches. Although this results in higher assembly costs, the proximity to our headquarters in Munich is strategic. It ensures shorter lead times and the ability for our engineering team to physically oversee the "First Article Inspection" and troubleshoot issues in real-time. This focus on quality assurance is vital to building trust with our early adopters and avoiding the costly recalls that often plague hardware startups launching directly in Asia.
 
 ##### Phase 2: Global Scaling (Year 3 onwards)
 
