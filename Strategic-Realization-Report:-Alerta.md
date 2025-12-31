@@ -446,16 +446,101 @@ To demonstrate commitment and ensure solvency even in worst-case scenarios, such
 - [Start?Zuschuss!: Gründerland Bayern / Bavarian Ministry of Economic Affairs.](https://www.gruenderland.bayern/finanzierung-foerderung/startzuschuss/)
 - [KfW StartGeld (ERP-Gründerkredit - StartGeld 067): KfW Development Bank.](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/)
 
-### 9.3 Personnel & Organizational Strategy (Year 1 & 2)
+### 9.3 Personnel & Organizational Strategy
 
-* **Year 1 (EXIST Phase):** Focus on R&D/Prototyping. Three founders work full-time, financed by the grant.
+The personnel strategy is carefully designed to balance the company's financial limitations with the need for high-quality execution. Instead of relying on unpaid labor or risky "Sweat Equity" models that often lead to team burnout, Alerta implements a phased approach. This ensures key competencies are retained within the company while keeping fixed costs manageable during the pre-revenue and early-revenue stages.
 
-* **Year 2 (Lean Transition):** Strategy to bridge the liquidity gap after the grant expires. Transition to a "Lean Model" where founders switch to part-time/freelance work while maintaining one full-time developer to ensure survival without early VC dependence.
+#### Year 1 (2026): The EXIST Phase (100% Grant Funded)
 
-### 9.4 Risk Assessment
+In the first operational year, the personnel structure is fully financed by the EXIST Business Start-up Grant. This allows the three founding members to dedicate their full capacity (40h/week) to R&D and prototyping without draining the company's liquidity for salaries. The primary organizational goal in this phase is technical validation. The team operates with a flat hierarchy focused purely on product realization:
 
-* **Technical:** Integration risks of antenna/modem (Mitigation: Expert partners).
+* **Tech Lead (Benjamin / CTO):** Focus on firmware architecture and component selection.
+* **Product Lead (Siu / COO):** Focus on securing the supply chain, design validation and user testing.
+* **Business Lead (Kaner / CEO):** Focus on overall business strategy, product design and preparing the crowdfunding campaign.
 
-* **Regulatory:** GDPR compliance for location data (Mitigation: Data minimization, EU servers).
+#### Year 2 (2027): The Professional Hybrid Model
 
-* **Supply Chain:** Delays in components (Mitigation: Buffer stock and multi-sourcing).
+Following the expiration of the EXIST grant, the company faces a critical liquidity gap before hardware revenues fully ramp up. To bridge this period without seeking premature Venture Capital—which would dilute ownership at an unfavorable valuation—Alerta transitions to a "Professional Hybrid Model" financed by the KfW StartGeld loan.
+
+In this model, the team structure splits to prioritize technical stability:
+
+* **Full-Time Tech Stability:** The EXIST founders remain in a 100% full-time position. This is non-negotiable to ensure that the complex hardware and backend infrastructure are maintained, certified, and ready for mass production. A part-time commitment here would endanger the product's reliability.
+
+* **Part-Time Commercial Execution:** Anna (CFO) and Loni (CMO) will support the team in part-time during the pre-phase (Y1 & Y2). This reduces the monthly burn rate significantly while ensuring they remain professionally committed to the company. Unlike a "freelance model" where founders might be distracted by external client work or "Sweat Equity", where founders are expected to work for free, this approach guarantees that their primary focus remains on Alerta's market entry and sales growth. The KfW loan explicitly covers these salaries, providing a stable runway through the launch year.
+
+### 9.4 Risk Assessment and Mitigation
+
+To ensure the long-term stability of the venture, a comprehensive risk assessment has been conducted. This analysis identifies and evaluates critical threats across technical, financial, and operational domains. The following section categorizes these risks—ranging from hardware production challenges to financial obligations—and outlines precise mitigation strategies to minimize their impact and ensure business continuity.
+
+#### 9.4.1 Core Risks: Hardware Business (Financing & Operations)
+
+| Risk | Likelihood | Impact | Mitigation Strategy |
+|------|------------|--------|---------------------|
+| Financing Gap (Personnel) | Certain (100%) | High | **KfW StartGeld Strategy:** Targeted use of the loan (€125,000) specifically to cover salaries for key support roles in Years 1 & 2, ensuring professional execution. |
+| Debt Service (KfW) | Medium (30%) | Medium | **Revenue Focus:** From Year 3 onwards, >4,000 units/year must be sold to service the debt. Fallback: Apply for a term extension with the bank. |
+| Tooling Delay (China) | Medium (40%) | Medium | **Contractual Security:** Secure prepayments with penalty clauses for delay. Backup: Qualify a backup supplier in Europe (more expensive, but faster turnaround). |
+| Production Shift Delay (EU → Asia) | Medium (30%) | Medium | **Parallel Production:** Keep the EU production line active as a backup until the Asian partner passes the PVT (Production Validation Test). Vetting: On-site audits before signing. |
+| Certification (CE/FCC) | Low (10%) | High | **Pre-Compliance:** Conduct early EMC/RED tests in the DVT Phase (Q2 2026). Maintain a budget reserve of €5,000 for necessary adjustments. |
+| GDPR Violation (Data) | Low (10%) | Critical | **Legal Compliance:** Conduct DPIA and implement strict Privacy-by-Design. Transmit only necessary data (GPS coordinates + Name) during active emergencies. |
+
+#### 9.4.2 Risks: Crowdfunding Campaign
+
+| Risk | Likelihood | Impact | Mitigation Strategy |
+|------|------------|--------|---------------------|
+| Crowdfunding < €100k | Medium (30%) | High | **Pre-Launch Community:** 6 months of community building to secure 5,000 warm leads. Backup: Use "Indiegogo Flexible Funding" to retain 100% of raised funds even if the full goal isn't met. |
+| Campaign Momentum Stalls | Medium (30%) | High | **Agile Marketing:** Allocate emergency budget for paid ads boost (Meta/TikTok) if Day-1 funding is <30%. Engage backup influencers. |
+
+#### 9.4.3 Risks: Premium Subscription Model
+
+| Risk | Likelihood | Impact | Mitigation Strategy |
+|------|------------|--------|---------------------|
+| Partner Rejection / Cost | Medium (40%) | Medium | **Multi-Sourcing:** Parallel negotiations with 3 providers (Stadtritter, Securitas, Verisure). Fallback: Implement "Night-Watch" model (service only 20:00-08:00) with a cheaper provider. |
+| ARC Costs Higher than Expected | Medium (30%) | Medium | **Price Adjustment:** Adjust the subscription price accordingly. Alt: Focus marketing on achieving a 10-12% conversion rate to maintain the same EBITDA. |
+| Conversion Rate < 3% | Medium (35%) | Low | **Limited Impact:** While EBITDA drops, the risk is manageable as the one-off hardware sales remain the core business. |
+| High Churn Rate (>5%/mo) | Medium (25%) | Medium | **QA & Incentives:** Quarterly satisfaction surveys. Offer 12-month subscription bundles with discounts to improve retention. |
+| Technical Integration Fails | Low (15%) | High | **Proof-of-Concept (Q1 2028):** Test integration with 10 Beta users BEFORE signing the main contract. Reserve €15,000 for integration costs. |
+| Poor ARC Quality | Medium (20%) | High | **SLA Enforcement:** Contractually fix <60s response time. Include an exit clause for repeated failures (3-month notice). |
+| Liability (Service Failure) | Low (5%) | Critical | **Terms & Conditions:** Explicit disclaimer that Alerta is not liable for ARC availability. Insurance: Business liability insurance with a Cyber module. |
+| Cannibalization / Backlash | Low (15%) | Low | **Framing:** Communicate clearly that "Subscription is optional". Be transparent about the external costs of the emergency call center. |
+
+#### 9.4.4 Escalation Plan for Worst-Case Scenarios
+
+**Scenario A: Alarm Receiving Centre (ARC) Partner Failure**
+
+- **Trigger:** No partner signs at acceptable conditions (<€6/month) by Q1 2028.
+- **Reaction:** Postpone the subscription launch to 2029. Focus entirely on scaling hardware sales (target increase from 15k to 25k units).
+- **Impact:** Reduced EBITDA in 2029, but no existential risk to the company.
+
+**Scenario B: Crowdfunding Reaches Only 50% (€77k)**
+
+- **Trigger:** 6 weeks before the campaign end, funding stands at only 50%.
+- **Reaction:** Activate the Founder Equity Backup (€50,000). Reduce the initial production batch size. Cancel the subscription launch for the immediate future.
+- **Impact:** Break-even point shifts, but production is secured.
+
+**Scenario C: EXIST Grant Rejection**
+
+- **Trigger:** Grant authority rejects the application.
+- **Reaction:** Critical Stop (Go/No-Go Decision). The EXIST grant is defined as a mandatory prerequisite. Without this funding to secure the founders' livelihood, the necessary full-time commitment for hardware development cannot be sustained.
+- **Impact:** Project Termination. The venture will be paused or terminated immediately. Bootstrapping is not a viable alternative for this capital-intensive R&D phase.
+
+#### 9.4.5 Continuous Risk Management Strategy
+
+**Monitoring Rhythm:**
+
+- **Monthly:** Cashflow Review (Maintain Liquidity >€20k Buffer).
+- **Quarterly:** Risk Assessment (Identify and evaluate new risks).
+- **Bi-annually:** Contingency Plan Update (Adjust scenarios based on market data).
+
+**Responsibilities:**
+
+- **Kaner / CEO (Business):** Financial risks (Loan repayment, Crowdfunding, Cashflow).
+- **Benjamin / CTO (Dev):** Technical risks (Integration, Certification, Server Uptime).
+- **Siu / COO (Ops):** Operational risks (ARC Partner Management, Quality Assurance).
+
+#### 9.4.6 Conclusion of Risk Assessment
+
+The introduction of the Premium Subscription and debt financing increases complexity, but not the existential risk. The project remains robust through three distinct safety nets:
+
+- **Hardware-First:** The core business (€149 one-off purchase) functions profitably without the subscription.
+- **KfW + Equity:** Liquidity is secured during the initial loss-making phase (Years 1 & 2).
+- **Flexible Scaling:** The subscription service can be postponed or cancelled without endangering the hardware product line.
