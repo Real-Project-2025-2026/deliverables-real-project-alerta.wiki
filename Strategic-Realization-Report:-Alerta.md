@@ -369,14 +369,25 @@ A critical factor for Alerta's long-term profitability is the strategic reductio
 * **Growth:** D2C Webshop and expansion to Amazon FBA once production scales.
 
 ### 8.3 Operational Roadmap
+_(Author: Kaner Etem)_
 
-* **2026:** EXIST Grant, Prototyping, Kickstarter.
+The strategic execution of Alerta is divided into four distinct phases, designed to minimize financial risk while progressively validating the product and business model. This roadmap outlines the critical milestones from the initial funding phase to long-term profitability.
 
-* **2027:** Market Entry, Lean Transition Phase.
+#### 2026: Foundation and Validation (The "EXIST" Phase)
 
-* **2028:** Introduction of Premium Subscription Service.
+The initial year is dedicated to establishing the technological and community groundwork, underpinned by the EXIST Business Start-up Grant. The first two quarters focus on securing this funding and formally incorporating the UG, alongside a "Trust-First" campaign to generate 5,000 active email leads. By the third quarter, the engineering team will finalize the "Design Verification Test" (DVT) prototypes to guarantee hardware functionality. The year concludes with a Kickstarter campaign in Q4, serving the dual purpose of validating market demand through actual sales and pre-financing the capital-intensive tooling required for mass production.
 
-* **2029:** Break-even and profitability.
+#### 2027: Market Entry and Professionalization
+
+Following the crowdfunding campaign, strategic priorities shift towards order fulfillment and ensuring corporate survival. To guarantee quality for early adopters, the manufacturing of the initial 1,500 units will take place within Europe. As the EXIST grant expires, the organizational structure transitions to a professional hybrid model funded by the KfW StartGeld loan. This strategic financing bridges the liquidity gap, allowing the core technical founders to remain in full-time positions while supporting roles operate on paid part-time contracts. Concurrently, sales channels will evolve from the Kickstarter platform to a dedicated Direct-to-Consumer (D2C) webshop.
+
+#### 2028: Service Expansion (The "Premium" Phase)
+
+With a stable hardware base established, Alerta will evolve from a pure hardware manufacturer into a service-oriented provider. A key milestone is the rollout of the optional Premium Subscription Service at €9.99 per month, offering a VdS-certified 24/7 emergency hotline that generates recurring revenue. Operationally, the company will migrate logistics to Amazon FBA to handle scaling volumes efficiently, while simultaneously shifting production to Asia to significantly optimize unit economics.
+
+#### 2029: Profitability and Growth
+
+The fourth year represents the financial turning point for the venture. Driven by the substantial reduction in Cost of Goods Sold (COGS) achieved through Asian manufacturing and the compounding effect of recurring subscription revenue, Alerta is projected to reach its operational break-even point. This positive cash flow will enable the consolidation of the team, allowing founders to return to full-time positions funded entirely by company revenue, thereby securing the long-term sustainability of the business.
 
 ## 9. Financial Plan and Risk Management
 
