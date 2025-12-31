@@ -390,10 +390,35 @@ With a stable hardware base established, Alerta will evolve from a pure hardware
 The fourth year represents the financial turning point for the venture. Driven by the substantial reduction in Cost of Goods Sold (COGS) achieved through Asian manufacturing and the compounding effect of recurring subscription revenue, Alerta is projected to reach its operational break-even point. This positive cash flow will enable the consolidation of the team, allowing founders to return to full-time positions funded entirely by company revenue, thereby securing the long-term sustainability of the business.
 
 ## 9. Financial Plan and Risk Management
+_(Author: Kaner Etem)_
 
-### 9.1 Funding Requirements
+### 9.1 Funding Requirements: Non-Recurring Engineering (NRE)
 
-* **NRE Costs:** €120k needed for firmware development, tooling, and certifications (CE/FCC).
+To successfully launch Alerta, a significant one-time development budget is required to bridge the gap between the current prototype and a mass-market-ready device. This Non-Recurring Engineering (NRE) capital must be fully secured before production begins to mitigate technical liabilities. Based on industry benchmarks for IoT hardware, the total NRE requirement is calculated at €120,000.
+
+#### Breakdown of NRE Costs
+
+| Category | Amount | Details | Market Validation & Sources |
+|----------|--------|---------|----------------------------|
+| Firmware Development | €35,000 | Deep-Sleep Optimization & Modem Integration - Custom driver development for the STM32 and Quectel modem to ensure multi-year battery life. | Basic IoT firmware typically costs $10k-$30k, while complex industrial embedded systems range from $40k-$120k [AppWrk, 2025](https://appwrk.com/insights/embedded-software-development-cost). Our cost estimation aligns with mid-tier pricing for RTOS integration [ToxSL, 2025](https://toxsl.com/blog/583/iot-software-development-cost-a-complete-guide). |
+| Mechanical Tooling | €25,000 | High-Precision Zinc Die-Cast Molds - Production of durable, jewelry-grade housing molds. | Tooling for Metal Injection Molding ranges from $30k-$70k depending on complexity (MikeShoppingRoom, 2025). Simple molds start at $2k, but high-volume, precision molds often reach $25k-$50k [Formlabs](https://formlabs.com/blog/injection-molding-cost/). |
+| Prototyping | €25,000 | PCB Iterations (EVT/DVT) & Antenna Tuning - Iterative testing cycles (Engineering/Design Verification Tests). | EVT builds require 20-50 units with failure rates up to 40% [EW Manufacturing](https://news.ewmfg.com/blog/evt-dvt-pvt-explained). DVT requires 50-200 units for stress testing [Titoma, 2025](https://titoma.com/blog/evt-dvt-pvt-testing/). PCB prototyping costs $10-$100+ per board per iteration [PCBasic](https://www.pcbasic.com/blog/electronics_prototyping.html). |
+| Certifications | €15,000 | CE (Mandatory: RED/EMC/LVD) + Reserve - Compliance testing for the European market. | Wireless products require RED certification ($680-$2,000) and standard CE testing (EMC/LVD starting at $750) [JJR Lab, 2024](https://www.jjrlab.com/news/how-much-does-it-cost-to-get-ce-certification.html). This budget covers the mandatory tests plus a safety reserve for re-testing. |
+| Design & Validation | €20,000 | Industrial Design, DFM & IP Tests - Design-for-Manufacturing analysis, drop tests, and IP54 validation. | EVT/DVT phases include mandatory environmental stress testing (temperature, vibration) and structural validation to ensure consumer-grade durability [Encata](https://www.encata.net/blog/overview-of-the-hardware-product-development-stages-explained-poc-evt-dvt-pvt); [IDSTCH, 2023](https://idstch.com/technology/electronics/demystifying-electronics-product-manufacturing-exploring-evt-dvt-pvt-engineering-validation-processes/). |
+| **TOTAL NRE** | **€120,000** | **Fully covered by Smart Funding Mix** | |
+
+#### References (NRE Cost Validation)
+
+- [ToxSL (2025). "IoT Software Development Cost: A Complete Guide."](https://toxsl.com/blog/583/iot-software-development-cost-a-complete-guide)
+- [AppWrk (2025). "Embedded Software Development: Key Cost Factors & Compliance."](https://appwrk.com/insights/embedded-software-development-cost)
+- [Formlabs. "How to Estimate Injection Molding Cost?"](https://formlabs.com/blog/injection-molding-cost/)
+- [EW Manufacturing. "EVT v. DVT v. PVT Explained."](https://news.ewmfg.com/blog/evt-dvt-pvt-explained)
+- [Titoma (2025). "EVT vs DVT vs PVT Testing: Meaning in Manufacturing."](https://titoma.com/blog/evt-dvt-pvt-testing/)
+- [PCBasic. "The Complete Guide to Electronics Prototyping."](https://www.pcbasic.com/blog/electronics_prototyping.html)
+- [JJR Lab (2024). "How Much Does It Cost to Get CE Certification."](https://www.jjrlab.com/news/how-much-does-it-cost-to-get-ce-certification.html)
+- [JJR Lab. "EU CE Certification: LVD, EMC, and RED Directives."](https://www.jjrlab.com/news/eu-ce-certification-lvd-emc-and-red-directives.html)
+- [Encata. "Hardware product development stages: POC – EVT – DVT – PVT explained."](https://www.encata.net/blog/overview-of-the-hardware-product-development-stages-explained-poc-evt-dvt-pvt)
+- [IDSTCH (2023). "Demystifying Electronics Product Manufacturing."](https://idstch.com/technology/electronics/demystifying-electronics-product-manufacturing-exploring-evt-dvt-pvt-engineering-validation-processes/)
 
 ### 9.2 Smart Funding Mix
 
