@@ -422,11 +422,29 @@ To successfully launch Alerta, a significant one-time development budget is requ
 
 ### 9.2 Smart Funding Mix
 
-* **Grants:** EXIST Business Start-up Grant (€135k) & Start?Zuschuss! (€36k).
+To cover the NRE costs and the personnel gap of the hybrid model (approx. €120,000 in the first 24 months), Alerta employs a multi-pillared financing strategy. This "Smart Funding Mix" combines non-dilutive public grants, low-interest debt capital, and market-validated crowdfunding to secure over €450,000 in total liquidity without surrendering company equity to investors in the seed phase.
 
-* **Crowdfunding:** Kickstarter goal of €155k (net).
+#### 1. Public Grants (Non-Dilutive Capital)
 
-* **Safety Net:** €50k equity backup from founders to ensure liquidity.
+The cornerstone of our Phase 1 financing in Q1 2026 is the [EXIST Business Start-up Grant](https://www.exist.de/programm/exist-gruendungsstipendium/) (~€135,000). This federal grant secures the personal livelihood of the three founding members for 12 months, allowing them to work full-time on the project without drawing a salary from the company's cash flow. Additionally, it provides a €30,000 budget for initial material expenses and coaching. Complementing this is the [Start?Zuschuss! Bavaria](https://www.gruenderland.bayern/finanzierung-foerderung/startzuschuss/) (€36,000), a technology-focused subsidy from the State of Bavaria specifically allocated to cover R&D expenses. We will utilize these funds in Q3 2026 to finance the external costs of firmware development and the initial tooling for the device housing.
+
+#### 2. Debt Financing (Professionalization)
+
+To execute the "Professional Hybrid Model," we will secure a low-interest [KfW StartGeld Loan](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/) (€125,000, Credit 067). Unlike venture capital, this debt financing allows us to retain full ownership of the company. The funds are strictly earmarked to close the personnel gap in Years 1 and 2, ensuring that our key support roles (Product & Marketing) receive competitive part-time salaries rather than relying on unstable freelance arrangements. The loan structure includes two redemption-free years to protect liquidity during the development phase.
+
+#### 3. Market Validation (Crowdfunding)
+
+The market launch in Q4 2026 serves as both a sales channel and a financing instrument through our Kickstarter Campaign, which targets €155,000 in net revenue. This capital is directly linked to the production and fulfillment of the first batch of devices. By collecting funds from customers before manufacturing begins, we effectively eliminate the inventory risk typically associated with hardware startups.
+
+#### 4. Safety Net (Risk Mitigation)
+
+To demonstrate commitment and ensure solvency even in worst-case scenarios, such as delays in grant disbursement, the founding team has contractually agreed to provide a Founder Equity Backup of €50,000. This private equity reserve acts as an immediate liquidity buffer, signaling financial stability to our bank partners for the KfW loan application.
+
+### References (Funding Sources)
+
+- [EXIST Business Start-up Grant: Federal Ministry for Economic Affairs and Climate Action (BMWK).](https://www.exist.de/programm/exist-gruendungsstipendium/)
+- [Start?Zuschuss!: Gründerland Bayern / Bavarian Ministry of Economic Affairs.](https://www.gruenderland.bayern/finanzierung-foerderung/startzuschuss/)
+- [KfW StartGeld (ERP-Gründerkredit - StartGeld 067): KfW Development Bank.](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/)
 
 ### 9.3 Personnel & Organizational Strategy (Year 1 & 2)
 
