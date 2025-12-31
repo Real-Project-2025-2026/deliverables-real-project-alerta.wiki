@@ -313,14 +313,48 @@ Managing these components is the STM32 microcontroller, a widely used industry s
 _**Disclaimer:** All prices and availability listed above are based on market rates as of December 30, 2025. Costs for electronic components are subject to daily fluctuations and may vary at the time of procurement._
 
 ### 7.2 Manufacturing Strategy
+_(Author: Kaner Etem)_
 
-* **Phase 1 (Prototype/Small Series):** Production in Europe (e.g., RayPCB/Assel) to ensure quality and fast iteration.
+To ensure product quality while managing the risks that come with hardware production, Alerta uses a two-phase manufacturing strategy. This approach lets us focus on engineering flexibility during the launch phase and cost efficiency during the scaling phase.
 
-* **Phase 2 (Scaling):** Shifting assembly to Asia in Year 3 to reduce COGS.
+#### Phase 1: Prototyping and Small Series (Years 1-2)
 
-### 7.3 Unit Economics
+In the initial phase, including fulfillment of Kickstarter orders, production stays within Europe. We're in discussions with established EMS (Electronic Manufacturing Services) providers such as RayPCB and Assel (Poland) to handle assembly of the first batches. Although this results in higher assembly costs, the proximity to our headquarters in Munich is strategic. It ensures shorter lead times, easier protection of Intellectual Property (IP), and the ability for our engineering team to physically oversee the "First Article Inspection" and troubleshoot issues in real-time. This focus on quality assurance is vital to building trust with our early adopters and avoiding the costly recalls that often plague hardware startups launching directly in Asia.
 
-* **COGS Evolution:** Reduction from €83 (EU production) to €65 (Asia production) per unit.
+##### Phase 2: Global Scaling (Year 3 onwards)
+
+As production volumes increase and the hardware design matures, the priority shifts to cost optimization. Starting in Year 3, we plan to transition final assembly to manufacturing partners in Asia. This move is projected to lower the Cost of Goods Sold (COGS) significantly, driven by reduced labor costs and geographic proximity to component suppliers in Shenzhen. This transition will only happen after the product's reliability has been proven in the field, ensuring that scaling doesn't compromise the safety-critical nature of the device.
+
+### 7.3 Unit Economics: COGS Evolution
+_(Author: Kaner Etem)_
+
+A critical factor for Alerta's long-term profitability is the strategic reduction of manufacturing costs from €83.00 in the launch phase to €65.00 during the scaling phase. The following breakdown validates these savings based on current market data.
+
+| Position | Pre-Phase (Year 1+2) | Scale-Phase (Year 3+4) | Saving / Rationale | Source / Evidence |
+|----------|---------------------|------------------------|-------------------|-------------------|
+| eBOM | €49.31 | €38.00 | -€11.31 (Volume Discounts) | Cost reduction due to volume purchasing (10k+ units). Passive components (resistors/capacitors) drop by 60-75% and semiconductors by 25-40% at volumes of 10k+ [Hexabitz/LinkedIn, 2023](https://www.linkedin.com/pulse/electronics-cost-vs-volume-asaad-kaadan). Manufacturers use "debit systems" for high-volume pricing [Altium Resources, 2024](https://resources.altium.com/p/how-manufacturers-and-distributors-set-electronic-component-prices). |
+| Assembly | €16.86 | €12.00 | -€4.86 (EU → Asia Shift) | Labor cost arbitrage by moving assembly to China. PCB Assembly in China is typically 30-50% cheaper than in the EU/USA [Medium/Caidengfeng, 2024](https://medium.com/@caidengfeng05/pcb-assembly-pricing-in-2023-a-complete-guide). Chinese manufacturers charge $0.05-$0.50 per component vs. 2-5x higher rates in the West [RayPCB, 2025](https://www.raypcb.com/what-affect-pcb-assembly-cost/). |
+| Mechanics | €7.00 | €6.50 | -€0.50 (Tooling Amortization) | Initial mold costs are distributed over a larger number of units. Injection molding costs drop significantly with volume; mid-volume parts cost ~$3 vs. ~$1.75 for high-volume (100k+) as tooling amortizes [Protolabs, 2025](https://www.protolabs.com/resources/design-tips/11-tips-to-reduce-injection-molding-costs/); [SWCPU, 2025](https://www.swcpu.com/blog/injection-molding-cost/). |
+| Packaging | €2.80 | €2.50 | -€0.30 (Bulk Orders) | Economies of scale in printing and material procurement. Packaging unit costs decrease by 10-30% for orders over 10k-15k units due to the distribution of setup costs [PackMojo, 2025](https://packmojo.com/blog/understanding-packaging-pricing-economies-of-scale/); [GentlePK, 2025](https://www.gentlepk.com/packaging-cost/). |
+| Logistics | €1.50 | €3.50 | +€2.00 (Freight & Customs) | Increased costs due to sea freight from Asia and import duties. Sea freight (China-EU) takes 30-45 days ($1k-$4k/container) [AirSupply, 2024](https://www.airsupplycn.com/ship-from-china-to-europe/). Costs rise due to EU import duties (0-17%) and VAT handling [Winsky Freight, 2020](https://www.winskyfreight.com/shipping-from-china-to-europe/). |
+| Subtotal | €77.47 | €62.50 | | |
+| Buffer | €5.53 | €2.50 | Reduced Risk | Stabilized processes require less financial cushioning. |
+| **TOTAL COGS** | **€83.00** | **€65.00** | **-€18.00 per Unit** | |
+
+##### References (COGS Validation)
+
+- [Kaadan, A. (2023). "Electronics Cost vs. Volume." LinkedIn.](https://www.linkedin.com/pulse/electronics-cost-vs-volume-asaad-kaadan)
+- [Altium Resources (2024). "How Manufacturers and Distributors Set Electronic Component Prices."](https://resources.altium.com/p/how-manufacturers-and-distributors-set-electronic-component-prices)
+- [Caidengfeng (2024). "PCB Assembly Pricing in 2023: A Complete Guide for Electronics Manufacturers." Medium.](https://medium.com/@caidengfeng05/pcb-assembly-pricing-in-2023-a-complete-guide)
+- [Titoma (2024). "PCB Assembly Cost – 10 Ways to Save Money Long Term."](https://titoma.com/blog/pcb-assembly-cost/)
+- [RayPCB (2025). "PCB Assembly Cost Guide 2025: Price per Component & How to Save."](https://www.raypcb.com/what-affect-pcb-assembly-cost/)
+- [Protolabs (2025). "Understanding Injection Mold Cost for Parts and Tooling."](https://www.protolabs.com/resources/design-tips/11-tips-to-reduce-injection-molding-costs/)
+- [SWCPU (2025). "Efficient Injection Molding Cost Breakdown and Optimization."](https://www.swcpu.com/blog/injection-molding-cost/)
+- [PackMojo (2025). "Cost of Packaging | Packaging Pricing Models."](https://packmojo.com/blog/understanding-packaging-pricing-economies-of-scale/)
+- [GentlePK (2025). "Understanding Packaging Cost: A Complete Guide for Businesses."](https://www.gentlepk.com/packaging-cost/)
+- [AirSupply (2024). "Ship from China to Europe: Cost, Time, Route & Clearance."](https://www.airsupplycn.com/ship-from-china-to-europe/)
+- [Manufacturing & Logistics IT Magazine (2024). "Air vs. Sea Freight from China: Pros, Cons, and Cost Comparison."](https://www.logisticsit.com/articles/2025/07/18/air-vs.-sea-freight-from-china-pros,-cons,-and-cost-comparison)
+- [Winsky Freight (2020). "Fast & Reliable Shipping From China To Europe | Door to Door."](https://www.winskyfreight.com/shipping-from-china-to-europe/)
 
 ## 8. Go-to-Market and Roadmap
 
