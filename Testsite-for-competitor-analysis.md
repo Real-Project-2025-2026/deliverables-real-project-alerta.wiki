@@ -20,9 +20,9 @@ Alerta is positioned **between classical safety apps and full home emergency sys
 
 ---
 
-### 5.2 Market Segmentation & Competitive Landscape
+### 5.3 Market Segmentation & Competitive Landscape
 
-#### 5.2.1 Safety Apps (No Hardware)
+#### 5.3.1 Safety Apps (No Hardware)
 
 **Examples:** WayGuard, bSafe, Noonlight, SafeNow
 
@@ -30,7 +30,7 @@ These solutions are **purely smartphone-based**, relying on GPS, internet access
 
 ---
 
-#### 5.2.2 Safety Wearables & Smart Jewelry
+#### 5.3.2 Safety Wearables & Smart Jewelry
 
 ##### ***LÆMON (EU)***
 
@@ -44,7 +44,7 @@ Invisawear provides safety jewelry such as rings and necklaces, operating via **
 
 ---
 
-#### 5.2.3 Generic Safety Products
+#### 5.3.3 Generic Safety Products
 
 ##### ***Keychain Alarms***
 
@@ -52,7 +52,7 @@ Keychain alarms produce loud acoustic signals (typically 120–140 dB) and are a
 
 ---
 
-#### 5.2.4 Indirect Alternatives
+#### 5.3.4 Indirect Alternatives
 
 ##### ***Smartphone Emergency Functions (iOS / Android)***
 
@@ -66,10 +66,10 @@ These systems are primarily designed for seniors and medical use cases. They typ
 
 ---
 
-### 5.3 Competitive Comparison
+### 5.4 Competitive Comparison
 _(Author: Siu Fung Tsang)_
 
-#### 5.3.1 Alerta vs. Key Market Alternatives
+#### 5.4.1 Alerta vs. Key Market Alternatives
 
 | Criterion                                | Alerta                | LÆMON               | Invisawear      | Safety Apps              |
 |-----------------------------------------|-----------------------|---------------------|-----------------|--------------------------|
@@ -87,22 +87,22 @@ _(Author: Siu Fung Tsang)_
 
 ---
 
-### 5.4 Strategic Assessment
+### 5.5 Strategic Assessment
 _(Author: Siu Fung Tsang)_
 
-#### 5.4.1 Is Invisawear a Real Threat in the DACH Market?
+#### 5.5.1 Is Invisawear a Real Threat in the DACH Market?
 
 Invisawear does not represent a significant competitive threat due to its smartphone dependency, lack of localized infrastructure, limited GDPR alignment, and low brand presence in the DACH region. Invisawear should be viewed as a **reference point**, not as a market-displacing competitor.
 
 ---
 
-#### 5.4.2 Why “No Mandatory Subscription + IoT Independence” Is a Valid USP
+#### 5.5.2 Why “No Mandatory Subscription + IoT Independence” Is a Valid USP
 
 Consumer markets show increasing resistance to mandatory subscriptions, particularly for safety-related products. The need for personal safety does not inherently require long-term service contracts. A one-time purchase lowers psychological and financial entry barriers, while optional premium services enable flexibility without coercion. Alerta combines professional-grade reliability with user autonomy and cost control, strengthening long-term adoption potential.
 
 ---
 
-### 5.5 Overall Conclusion for the analysis
+### 5.6 Overall Conclusion for the analysis
 _(Author: Siu Fung Tsang)_
 
 Alerta addresses a **clearly defined market gap** between free but unreliable app-based safety solutions and expensive, subscription-driven safety wearables.
