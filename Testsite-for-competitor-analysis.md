@@ -21,6 +21,7 @@ Alerta is positioned **between classical safety apps and full home emergency sys
 ---
 
 ### 5.3 Market Segmentation & Competitive Landscape
+_(Author: Siu Fung Tsang)_
 
 #### 5.3.1 Safety Apps (No Hardware)
 
