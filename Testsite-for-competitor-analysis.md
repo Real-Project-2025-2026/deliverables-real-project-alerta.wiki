@@ -1,7 +1,10 @@
 ## 5. Market and Competitive Analysis
 _(Author: Team Alerta)_
 
-### 5.1 Product Positioning (Reference Framework)
+### 5.1 Market Size
+
+### 5.2 Product Positioning (Reference Framework)
+_(Author: Siu Fung Tsang)_
 
 Alerta is a **smartphone-independent IoT safety device** in a **keychain form factor (AirTag-sized)**.
 
@@ -64,6 +67,7 @@ These systems are primarily designed for seniors and medical use cases. They typ
 ---
 
 ### 5.3 Competitive Comparison
+_(Author: Siu Fung Tsang)_
 
 #### 5.3.1 Alerta vs. Key Market Alternatives
 
@@ -84,6 +88,7 @@ These systems are primarily designed for seniors and medical use cases. They typ
 ---
 
 ### 5.4 Strategic Assessment
+_(Author: Siu Fung Tsang)_
 
 #### 5.4.1 Is Invisawear a Real Threat in the DACH Market?
 
@@ -98,6 +103,7 @@ Consumer markets show increasing resistance to mandatory subscriptions, particul
 ---
 
 ### 5.5 Overall Conclusion for the analysis
+_(Author: Siu Fung Tsang)_
 
 Alerta addresses a **clearly defined market gap** between free but unreliable app-based safety solutions and expensive, subscription-driven safety wearables.
 
