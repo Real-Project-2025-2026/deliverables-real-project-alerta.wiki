@@ -16,7 +16,7 @@ Alerta is a **smartphone-independent IoT safety device** in a **keychain form fa
 * No mandatory subscription for core functionality  
 * Optional premium add-on (24/7 professional emergency contact)
 
-Alerta is positioned **between classical safety apps and full home emergency systems**, targeting **young, urban women in the DACH region**.
+Alerta is combining high urban usability with complete smart phone independency, targeting **young, urban women in the DACH region**.
 
 ---
 
