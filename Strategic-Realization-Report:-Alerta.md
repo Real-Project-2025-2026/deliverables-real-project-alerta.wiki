@@ -102,9 +102,88 @@ This canvas summarizes our values, strengths, team strategies and risks.
 
 ### 4.1 Product Concept
 
-* **Hardware:** A standalone IoT device disguised as high-end jewelry.
+## 4.1 Product Concept
+_(Author: Loni Müller)_
 
-* **Connectivity:** Integrated eSIM (NB-IoT/LTE-M) ensures signal transmission independent of the user's mobile phone.
+**Alerta** is a personal emergency safety device designed as a **stylish keychain** that functions **independently of smartphones**. It combines modern security technology with a premium, jewelry-like design and primarily targets **women who feel less secure in urban environments, especially at night**.
+
+Alerta is built as a **standalone IoT device disguised as high-end jewelry**, allowing it to be worn daily without drawing attention to its safety functionality. Unlike app-based solutions, it remains fully operational even when a smartphone is unavailable, out of battery, or damaged.
+
+---
+
+### Hardware & Connectivity
+
+- **Hardware**  
+  A compact, standalone IoT device integrated into a keychain form factor, designed to resemble high-end jewelry rather than a traditional safety device.
+
+- **Connectivity**  
+  An **integrated eSIM (NB-IoT / LTE-M)** ensures reliable signal transmission **independent of the user’s mobile phone**, enabling emergency communication even in situations where the smartphone cannot be used.
+
+---
+
+### Problem Statement and Market Validation
+
+#### Identified Problem
+
+Most existing personal safety solutions depend on smartphones. These solutions often fail when:
+- the smartphone battery is depleted,
+- mobile reception is unavailable,
+- the display is damaged,
+- or the user cannot unlock and operate the phone under stress.
+
+This dependency significantly reduces reliability in high-risk or time-critical situations.
+
+#### Product Solution
+
+Alerta eliminates smartphone dependency by offering a **dedicated, always-ready emergency device**. A single, intentional user action is sufficient to trigger an emergency alert, making the product reliable and easy to use even in stressful situations.
+
+---
+
+### Core Features
+
+#### Design Philosophy
+
+- Stylish keychain with **cloisonné / enamel-inspired design**
+- Multiple design options (e.g. heart, flower, minimalist, nature motifs)
+- Not recognizable as an emergency button
+- **Fashion meets Function**: personal safety without visual compromise
+
+#### Emergency Functionality (High-Level)
+
+- Simple physical activation triggers an emergency alert
+- The device determines the user’s location
+- Emergency contacts are notified automatically with location information
+- No smartphone interaction required during an emergency
+
+#### Configuration & Maintenance
+
+- Optional smartphone connection for initial setup and contact management
+- Clear visual indication of battery status
+- Automatic low-battery warnings during everyday use
+- Optimized for long standby time and minimal power consumption
+
+---
+
+### Standalone Operation Concept
+
+In its default state, Alerta operates in an **ultra-low-power standby mode**. Only essential connectivity remains active to ensure:
+- long battery life,
+- constant readiness,
+- and immediate activation in an emergency.
+
+All other components are activated only when required.
+
+---
+
+### Value Proposition
+
+- **Independent:** functions without a smartphone in emergencies  
+- **Discreet:** safety technology hidden in a premium design  
+- **Reliable:** eSIM-based connectivity ensures dependable communication  
+- **Intuitive:** minimal interaction required in critical situations  
+
+Alerta combines **reliable emergency technology, elegant design, and true independence from smartphones** to redefine personal safety.
+
 
 ### 4.2 Design & Logo
 _(Authors: Loni Müller, Kaner Etem)_
