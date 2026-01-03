@@ -512,10 +512,152 @@ A critical factor for Alerta's long-term profitability is the strategic reductio
 ## 8. Go-to-Market and Roadmap
 
 ### 8.1 Marketing Strategy
+_(Author: Loni Müller)_
 
-* **"Trust-First" Approach:** Building social proof before sales via community engagement.
+#### Strategic Approach: Trust First
 
-* **Channels:** Focus on organic growth, micro-influencers, and PR in the DACH region.
+Alerta follows a **“Trust First” marketing approach**, prioritizing credibility, emotional connection, and social proof **before direct sales activation**. Personal safety is a highly sensitive topic; therefore, trust, authenticity, and community validation are essential for adoption.
+
+Instead of fear-based messaging, Alerta focuses on **empowerment, elegance, and autonomy**, positioning the product as a natural part of everyday life rather than a reaction to danger.
+
+---
+
+### Brand Identity
+
+- **Core Values**  
+  - Safety  
+  - Elegance  
+  - Autonomy  
+  - Discretion  
+
+- **Visual Identity**  
+  - Color palette: *Midnight Blue, Rose Gold, Soft White*  
+  - Clean, premium, and feminine aesthetic  
+
+- **Tonality**  
+  - Warm and empowering  
+  - Clear and confident  
+  - Never fear-inducing or alarmist  
+
+- **Brand Motto**  
+  - *“Fashion meets Function.”*
+
+---
+
+### Core Messages
+
+- **“Safety without a smartphone.”**  
+- **“Looks like an accessory. Works like a lifesaving device.”**  
+- **“3–4 years of battery life – no dependency on your phone.”**
+
+These messages are consistently applied across all channels and content formats to reinforce clarity and trust.
+
+---
+
+### Channels & Reach Strategy (DACH Focus)
+
+- **Primary Focus:** Organic growth and community-driven reach  
+- **Key Channels:**  
+  - Social media (TikTok, Instagram Reels, Instagram Stories)  
+  - Micro-influencers with high credibility and authentic audiences  
+  - PR and earned media in the DACH region  
+
+---
+
+### Content Strategy
+
+#### Short-Form Video Content
+
+- POV scenarios:  
+  - *“Going home alone with 1% phone battery…”*  
+  - *“Why safety apps are not enough.”*  
+- Unboxing and design showcases  
+- User stories and testimonials from beta testers  
+- Trend-based content:  
+  - *“Things in my bag that keep me safe”*  
+
+The content emphasizes relatability, real-life use cases, and emotional reassurance rather than fear.
+
+---
+
+### Community & Partner Marketing
+
+- **Institutional & Local Collaborations**  
+  - City of Munich  
+  - Munich public transport (MVG)  
+  - Police and public safety initiatives (exploratory)  
+  - Munich universities (test groups, student events)  
+  - Women’s organizations and advocacy groups  
+
+- **Offline Presence & Pop-Ups**  
+  - Universities  
+  - Munich Central Station (HBF)  
+  - Marienplatz  
+  - Festivals and urban events  
+
+- **Referral Program**  
+  - *“Invite a friend – both get 10% off”*  
+  - Designed to leverage peer trust and social proof  
+
+---
+
+### Target Group Campaigns
+
+- **Students**  
+  - Campaign: *“Home Safe”*  
+  - Channels: TikTok, Instagram Reels  
+  - Tactics: University collaborations, student ambassadors  
+
+- **Night Shift Workers (Healthcare, Gastronomy, Service Industry)**  
+  - Campaign: *“Night Shift Defender”*  
+  - Focus on reliability during late and early hours  
+
+- **Partners & Family as Buyers**  
+  - Campaign: *“Give her peace of mind.”*  
+  - Emotional framing around care, protection, and reassurance  
+
+---
+
+### Pricing & Sales Strategy
+
+- **Base Price:** €39–59  
+
+- **Two Monetization Models:**  
+  - **Subscription:** €3–5 / month  
+    - Includes SMS delivery and network connectivity  
+  - **Lifetime Plan:** €99–129  
+    - No recurring costs  
+
+- **Limited Editions**  
+  - Seasonal collections  
+  - City-specific editions (e.g. *Munich Edition*)  
+  - Used to drive urgency and collectability  
+
+---
+
+### Launch Strategy (Compact Overview)
+
+- **Pre-Launch (30 days)**  
+  - Teaser content and countdown  
+  - Early-access waiting list  
+  - 50 beta testers generating testimonials and UGC  
+
+- **Launch Phase (30 days)**  
+  - Launch event: *“Safe Munich Nights”*  
+  - PR outreach and media coverage  
+  - Influencer collaborations  
+  - On-campus activations  
+
+- **Scale Phase (30 days)**  
+  - Release of limited editions  
+  - Retail pilots (e.g. DM, Rossmann)  
+  - Strong referral program push  
+
+---
+
+### Strategic Summary
+
+Alerta’s marketing strategy builds **trust before transactions**, community before conversion, and emotional reassurance before urgency. By combining strong brand identity, authentic content, and local partnerships, Alerta positions itself as a **credible, desirable, and empowering safety brand** in the DACH region
 
 ### 8.2 Sales Channels
 
