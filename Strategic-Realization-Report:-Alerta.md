@@ -188,9 +188,85 @@ Alerta combines **reliable emergency technology, elegant design, and true indepe
 ### 4.2 Design & Logo
 _(Authors: Loni Müller, Kaner Etem)_
 
-(Design: Placeholder for Loni)
+**Design inspiration:**
+![IMG_0083](https://github.com/user-attachments/assets/be4eb4cd-0ab3-4141-afe1-905727685400)
+
+The design of **Alerta** follows a clear principle:  
+**maximum safety with minimal visual signaling**.  
+Alerta is intentionally designed to look like **high-end jewelry**, not like a technical device or emergency button. This ensures that users feel comfortable carrying it daily and that it does not attract unwanted attention in public spaces.
+
+By combining aesthetics, discretion, and intuitive usability, the design supports both emotional acceptance and functional reliability.
+
+---
+
+### Jewelry-Inspired Form Factor
+
+- Medallion-style keychain with a refined, jewelry-like appearance  
+- No visual resemblance to traditional emergency or safety devices  
+- Designed to integrate seamlessly into everyday accessories  
+
+**Size frame:**  
+- Diameter: approximately **35–42 mm**  
+- Slim, lightweight, and comfortable for daily carry  
+
+---
+
+### Design Lines
+
+To address different personal styles and preferences, Alerta is offered in **three to four distinct design lines**:
+
+- **Minimalist**  
+  - Clean, reduced shapes  
+  - Color palette: black, pearl white  
+
+- **Nature**  
+  - Organic motifs inspired by nature  
+  - Designs such as leaf, wave, or moon  
+
+- **Playful**  
+  - Soft shapes and emotional symbols  
+  - Designs such as heart or star  
+  - Pastel color palette  
+
+- **Premium**  
+  - Elegant finishes and refined materials  
+  - Rose gold tones, gold accents, and high-end detailing  
+
+---
+
+### Subtle Functional Elements
+
+- **Discreet LED indicator**  
+  - Integrated invisibly into the design (e.g. as a small “flower dot” or decorative detail)  
+  - Provides visual feedback without disrupting the aesthetic  
+
+- **Hidden SOS Button**  
+  - Tactile and clearly distinguishable by touch  
+  - Visually unobtrusive and seamlessly integrated  
+  - Designed for intuitive activation without visual confirmation  
+
+---
+
+### Modularity & Personalization
+
+- **Optional interchangeable front designs**  
+  - Allows users to customize the look without replacing the device  
+  - Supports seasonal styles, fashion trends, or personal preferences  
+
+---
+
+### Design Value Proposition
+
+- Jewelry-first appearance increases daily adoption  
+- Discreet functionality enhances personal safety without stigma  
+- Multiple design lines ensure broad emotional appeal  
+- Thoughtful integration of functional elements preserves elegance  
+
+The design of Alerta transforms a safety device into a **desirable personal accessory**, making protection feel natural, personal, and stylish.
+
 
 #### The Logo: The Canary as a Guardian
+
 
 Our logo features a stylized canary. This choice is not merely about looks but rooted in a historical symbol of safety and early warning.
 
