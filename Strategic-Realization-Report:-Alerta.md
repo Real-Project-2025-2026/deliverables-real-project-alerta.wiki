@@ -393,7 +393,7 @@ For our crowdfunding launch, we created several price tiers. The strategy uses l
 
 * **Kickstarter Special (€129):** Once the early tiers sell out, this becomes the standard campaign price. It gives us a healthier margin while still offering backers a discount.
 
-* **"Bestie Pack" (€219 for 2 Devices):** This bundle targets gift-buyers. Our research showed that many people want to buy Alerta for friends or family members. By offering two devices at this price, we increase how much each customer spends while helping them protect the people they care about.
+* **"Bestie Pack" (€219 for 2 Devices):** Limited to 100 purchases / 200 units. This bundle targets gift-buyers. Our research showed that many people want to buy Alerta for friends or family members. By offering two devices at this price, we increase how much each customer spends while helping them protect the people they care about.
 
 #### Post-Campaign Outlook
 
@@ -428,13 +428,18 @@ Setting up the service requires a one-time investment of €5,000-€10,000 for 
 
 Our financial planning uses a careful, conservative conversion rate of 5%. The numbers below show the difference between our "Gross Annual Run Rate" (the theoretical maximum) and the "Net Revenue Targets" we actually budgeted in our financial plan:
 
-* **Year 3 Target (10,000 Active Units):**
-   * Potential (Gross ARR): With 500 active subscribers (5%), the model generates a Gross Annual Recurring Revenue of roughly €60,000.
-   * Financial Plan (Net Budget): Our official budget plans for €47,952 (Net Revenue). This matches the gross potential after accounting for VAT (19%) and including a conservative safety buffer.
+**Year 3 Target (10,000 New Sales):**
+- Potential (Gross ARR): With 500 active subscribers (5% conversion), 
+  the model generates a Gross Annual Recurring Revenue of roughly €60,000.
+- Financial Plan (Net Budget): Our official budget plans for €50,370 (Net Revenue).
 
-* **Year 4 Outlook (25,000 Active Units - Scaling Phase):**
-   * Potential (Gross ARR): With 1,250 active subscribers (5%), the potential Gross ARR grows to roughly €150,000.
-   * Financial Plan (Net Budget): The financial plan budgets for €109,930 (Net Revenue). This conservative number accounts for VAT and the gradual increase of new users throughout the year (rather than assuming everyone is active from Day 1).
+**Year 4 Outlook (15,000 New Sales / ~26,600 Cumulative Units):**
+- Churn Adjustment: We apply a conservative 15% annual churn rate, 
+  resulting in 425 retained subscribers from Year 3.
+- New Acquisitions: 900 new subscribers (6% conversion on 15,000 sales).
+- Total Active Subscribers: 1,325
+- Potential (Gross ARR): The subscription base generates roughly €159,000 gross.
+- Financial Plan (Net Budget): The financial plan budgets for €133,400 (Net Revenue).
 
 This revenue stream is particularly valuable because it doesn't depend on manufacturing costs. It creates a reliable profit layer that stabilizes our cash flow and significantly increases the company's overall value.
 
@@ -687,7 +692,7 @@ With a stable hardware base established, Alerta will evolve from a pure hardware
 The fourth year represents the financial turning point for the venture. Driven by the substantial reduction in Cost of Goods Sold (COGS) achieved through Asian manufacturing and the compounding effect of recurring subscription revenue, Alerta is projected to reach its operational break-even point. This positive cash flow will enable the consolidation of the team, allowing founders to return to full-time positions funded entirely by company revenue, thereby securing the long-term sustainability of the business.
 
 ## 9. Financial Plan and Risk Management
-_(Author: Kaner Etem)_
+_(Author of full chapter: Kaner Etem)_
 
 ### 9.1 Funding Requirements: Non-Recurring Engineering (NRE)
 
@@ -731,7 +736,7 @@ To execute the "Professional Hybrid Model," we will secure a low-interest [KfW S
 
 #### 3. Market Validation (Crowdfunding)
 
-The market launch in Q4 2026 serves as both a sales channel and a financing instrument through our Kickstarter Campaign, which targets €155,000 in net revenue. This capital is directly linked to the production and fulfillment of the first batch of devices. By collecting funds from customers before manufacturing begins, we effectively eliminate the inventory risk typically associated with hardware startups.
+The market launch in Q4 2026 serves as both a sales channel and a financing instrument through our Kickstarter Campaign, which targets €155,000 in revenue. This capital is directly linked to the production and fulfillment of the first batch of devices. By collecting funds from customers before manufacturing begins, we effectively eliminate the inventory risk typically associated with hardware startups.
 
 #### 4. Safety Net (Risk Mitigation)
 
@@ -841,3 +846,37 @@ The introduction of the Premium Subscription and debt financing increases comple
 - **Hardware-First:** The core business (€149 one-off purchase) functions profitably without the subscription.
 - **KfW + Equity:** Liquidity is secured during the initial loss-making phase (Years 1 & 2).
 - **Flexible Scaling:** The subscription service can be postponed or cancelled without endangering the hardware product line.
+
+### 9.5 EBITDA Forecast (2026-2029)
+
+Our financial planning prioritizes professional execution and high-quality product development. Therefore, the figures for the first two years reflect a deliberate "investment mode." We accept initial operating losses to build a high-performance team and ensure the product meets strict safety certifications. These planned deficits are bridged by the KfW StartGeld loan and our equity backup, ensuring liquidity remains secure throughout the launch phase.
+
+The following table outlines the projected Earnings Before Interest, Taxes, Depreciation, and Amortization (EBITDA). It accounts for the net revenue (excluding VAT) from hardware sales and the cumulative premium subscription service, factoring in a realistic retention rate.
+
+| Position | Year 1 (2026) Development | Year 2 (2027) Market Entry | Year 3 (2028) Scale | Year 4 (2029) Growth |
+|----------|---------------------------|---------------------------|---------------------|---------------------|
+| Sales Volume (Units) | 0 | 1,600 | 10,000 | 15,000 |
+| Active Premium Subscribers | 0 | 0 | 500 | 1,325 |
+| Revenue (Hardware) | €0 | €200,336 | €1,252,100 | €1,878,150 |
+| Revenue (Subscription) | €0 | €0 | +€50,370 | +€133,400 |
+| **TOTAL REVENUE** | **€0** | **€200,336** | **€1,302,470** | **€2,011,550** |
+| COGS | €0 | -€132,800 | -€650,000 | -€975,000 |
+| Marketing & Sales (Var.) | -€2,000 | -€39,000 | -€299,250 | -€435,000 |
+| **Gross Profit** | **-€2,000** | **€28,536** | **€353,220** | **€601,550** |
+| Personnel (HR Fix) | -€36,000 | -€144,000 | -€302,400 | -€400,000 |
+| Overhead/NRE | -€5,000 | -€10,000 | -€45,000 | -€60,000 |
+| **EBITDA** | **-€43,000** | **-€125,464** | **+€5,820** | **+€141,550** |
+
+![alerta-ebitda-forecast](https://github.com/user-attachments/assets/85284e48-83af-4aa9-bcc1-78d0a6b828c6)
+
+
+### Interpretation of Financial Trajectory
+
+The forecast demonstrates the scalability of our business model based on conservative net revenue calculations. In Year 1 and Year 2, the cumulative operative losses amount to approximately €168,000. This deficit is primarily driven by the necessary personnel costs to secure key competencies and operational readiness after the expiration of the EXIST grant.
+
+Year 3 (2028) marks the strategic turning point. By scaling sales to 10,000 units and simultaneously shifting production to Asia, we significantly lower our Cost of Goods Sold (COGS). Additionally, we launch the premium subscription with an initial conversion rate of 5% (500 active subscribers). This efficiency enables us to reach operational break-even with a positive EBITDA of €5,820.
+
+In Year 4 (2029), the recurring revenue model stabilizes the business. We account for a realistic annual churn rate of 15% on our existing user base, resulting in 425 retained users. Combined with 900 new subscribers from the current year's sales (6% conversion), our cumulative base grows to 1,325 active users. Driven by this high-margin revenue stream and 15,000 hardware sales, the EBITDA rises to over €140,000. This trajectory confirms that the unit economics of Alerta are robust enough to support long-term profitability even when factoring in customer churn.
+
+> **Note on Financial Projections:**
+> The financial figures presented in this report reflect updated assumptions based on further market research and validation conducted after the final presentation in December 2025. Key revisions include refined personnel cost allocation, updated COGS calculations based on manufacturer quotes, and adjusted subscription conversion assumptions.
