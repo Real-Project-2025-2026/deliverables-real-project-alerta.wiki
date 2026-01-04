@@ -37,7 +37,15 @@ Moving Alerta from a design concept to a mass-manufactured product requires sign
 
 #### Outlook: Funding Strategy & Path to Profitability
 
-To bridge this gap without diluting equity prematurely, we have structured a "Smart Funding Mix". By combining non-dilutive government grants, low-interest bank loans, and a validation-focused crowdfunding campaign, we secure the necessary liquidity for launch. This hybrid model covers our initial personnel and development costs, projecting an operational break-even point in 2029 and full cash-flow positivity—including debt repayment—by 2030.
+To bridge this gap without diluting equity prematurely, we have structured 
+a "Smart Funding Mix". By combining non-dilutive government grants (EXIST: 
+€135k, Start?Zuschuss!: €36k), low-interest bank loans (KfW StartGeld: €125k), 
+and a validation-focused crowdfunding campaign (target: €155k), we secure 
+the necessary liquidity for launch. 
+
+This hybrid model covers our initial personnel and development costs, 
+projecting operational break-even (positive EBITDA) in 2028 and full 
+cash-flow positivity—including debt repayment—in 2029.
 
 ## 2. The Founding Team
 _(Author: Team Alerta)_
