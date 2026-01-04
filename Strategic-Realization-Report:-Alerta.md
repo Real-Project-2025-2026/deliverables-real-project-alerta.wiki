@@ -869,8 +869,26 @@ The following table outlines the projected Earnings Before Interest, Taxes, Depr
 
 ![alerta-ebitda-forecast](https://github.com/user-attachments/assets/85284e48-83af-4aa9-bcc1-78d0a6b828c6)
 
+#### 9.5.1 Overhead Cost Structure
 
-### Interpretation of Financial Trajectory
+Our overhead budget follows a lean startup approach, scaling with revenue:
+
+**Year 1-2 (Pre-Revenue):**
+- No dedicated office space (€0)
+- Essential SaaS tools: €100-250/month
+- Mandatory accounting/tax advisory: €100-250/month
+- Business liability insurance: €50-150/month
+
+**Year 3-4 (Post-Launch):**
+- Shared office space in Munich: €2,000-3,000/month
+- Expanded software stack: €400-600/month
+- Full-service accounting: €400-500/month
+- Product liability insurance: €250-300/month
+
+This conservative approach minimizes fixed costs during the validation 
+phase while ensuring compliance and professional operations.
+
+#### 9.5.2 Interpretation of Financial Trajectory
 
 The forecast demonstrates the scalability of our business model based on conservative net revenue calculations. In Year 1 and Year 2, the cumulative operative losses amount to approximately €168,000. This deficit is primarily driven by the necessary personnel costs to secure key competencies and operational readiness after the expiration of the EXIST grant.
 
