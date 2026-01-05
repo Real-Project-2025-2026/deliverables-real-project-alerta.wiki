@@ -109,8 +109,6 @@ This canvas summarizes our values, strengths, team strategies and risks.
 ## 4. The Solution: Alerta (The What)
 
 ### 4.1 Product Concept
-
-## 4.1 Product Concept
 _(Author: Loni Müller)_
 
 **Alerta** is a personal emergency safety device designed as a **stylish keychain** that functions **independently of smartphones**. It combines modern security technology with a premium, jewelry-like design and primarily targets **women who feel less secure in urban environments, especially at night**.
@@ -194,7 +192,9 @@ Alerta combines **reliable emergency technology, elegant design, and true indepe
 
 
 ### 4.2 Design & Logo
-_(Authors: Loni Müller, Kaner Etem)_
+
+#### 4.2.1 Design
+_(Author: Loni Müller)_
 
 **Design inspiration:**
 ![IMG_0083](https://github.com/user-attachments/assets/be4eb4cd-0ab3-4141-afe1-905727685400)
@@ -207,7 +207,7 @@ By combining aesthetics, discretion, and intuitive usability, the design support
 
 ---
 
-### Jewelry-Inspired Form Factor
+##### Jewelry-Inspired Form Factor
 
 - Medallion-style keychain with a refined, jewelry-like appearance  
 - No visual resemblance to traditional emergency or safety devices  
@@ -219,7 +219,7 @@ By combining aesthetics, discretion, and intuitive usability, the design support
 
 ---
 
-### Design Lines
+##### Design Lines
 
 To address different personal styles and preferences, Alerta is offered in **three to four distinct design lines**:
 
@@ -242,7 +242,7 @@ To address different personal styles and preferences, Alerta is offered in **thr
 
 ---
 
-### Subtle Functional Elements
+##### Subtle Functional Elements
 
 - **Discreet LED indicator**  
   - Integrated invisibly into the design (e.g. as a small “flower dot” or decorative detail)  
@@ -255,7 +255,7 @@ To address different personal styles and preferences, Alerta is offered in **thr
 
 ---
 
-### Modularity & Personalization
+##### Modularity & Personalization
 
 - **Optional interchangeable front designs**  
   - Allows users to customize the look without replacing the device  
@@ -263,7 +263,7 @@ To address different personal styles and preferences, Alerta is offered in **thr
 
 ---
 
-### Design Value Proposition
+##### Design Value Proposition
 
 - Jewelry-first appearance increases daily adoption  
 - Discreet functionality enhances personal safety without stigma  
@@ -273,16 +273,16 @@ To address different personal styles and preferences, Alerta is offered in **thr
 The design of Alerta transforms a safety device into a **desirable personal accessory**, making protection feel natural, personal, and stylish.
 
 
-#### The Logo: The Canary as a Guardian
-
+#### 4.2.2 The Logo: The Canary as a Guardian
+_(Author: Kaner Etem)_
 
 Our logo features a stylized canary. This choice is not merely about looks but rooted in a historical symbol of safety and early warning.
 
-#### Historical Origin: The "Canary in the Coal Mine"
+##### Historical Origin: The "Canary in the Coal Mine"
 
 The phrase "canary in a coal mine" is not only a well-known metaphor in anglo-saxon regions, but was for miners in the 19th and early 20th centuries also a vital survival mechanism. In underground, workers faced invisible dangers from odorless, deadly gases like carbon monoxide (CO) and explosive methane. Before digital sensors were widely available, miners needed a biological indicator. Canaries were ideal because of their rapid metabolism. They inhale a large amount of air relative to their body size, which makes them react to toxic fumes much faster than humans do. If a canary stopped singing or appeared distressed, the miners knew instantly that the air was unsafe. This early warning gave them the precious time they needed to evacuate before the gas could overcome them.[^2]
 
-#### Symbolism for Alerta
+##### Symbolism for Alerta
 
 Just as the canary once protected miners by detecting invisible dangers early, Alerta acts as a modern guardian for women. It provides a way to signal for help, serving as a silent but powerful protector in everyday life. The canary represents protection and safety without being intrusive — exactly what Alerta stands for.
 
@@ -382,6 +382,7 @@ Initial research aimed for a €99 price point, but comprehensive analysis of th
 ## 6. Business Model & Strategy (The How)
 
 ### 6.1 Business Model Canvas (BMC)
+_(Authors: Kaner Etem & Anna Graf)
 
 ![Alerta Business Model Canvas](https://github.com/user-attachments/assets/7b6fe0a6-2b26-4d90-9bfd-e11c780086c0)
 
