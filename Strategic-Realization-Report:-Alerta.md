@@ -303,6 +303,7 @@ Just as the canary once protected miners by detecting invisible dangers early, A
 [^2]: https://www.smithsonianmag.com/smart-news/what-happened-canary-coal-mine-story-how-real-life-animal-helper-became-just-metaphor-180961570/
 
 ### 4.3 Target Group
+_(Author: Anna Graf)_
 
 Alerta's target group theoretically consists of women between the ages of **16 and 67**.
 
@@ -318,7 +319,7 @@ In practice, Alerta will mainly target women **up to the age of 45**, focusing o
 ### Persona
 
 
-**Persona**
+
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/aad335bf-159a-4a05-bd3a-45fdd2c4a980" />
 
 #### Bio
