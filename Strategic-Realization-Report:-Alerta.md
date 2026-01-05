@@ -302,13 +302,56 @@ Just as the canary once protected miners by detecting invisible dangers early, A
 
 [^2]: https://www.smithsonianmag.com/smart-news/what-happened-canary-coal-mine-story-how-real-life-animal-helper-became-just-metaphor-180961570/
 
-### 4.3 Target Group & Persona
+### 4.3 Target Group
 
-**Target Group**
-Alerta's target group theoratically consits of women between the ages 16 up until 67. The age 16 because at this age teenagers are legally allowed to stay at parties till 24 o'clock and it is the usual age when adolesences begin their apprenticeship. In practice, Alerta will target mostly women up to the age 45 as the focus lyes on women who are tech-savvy, sporty and live in urban areas.
+Alerta's target group theoretically consists of women between the ages of **16 and 67**.
+
+The age of 16 is chosen because at this age teenagers are legally allowed to stay at parties until midnight and it is typically the age when adolescents begin their apprenticeship.
+
+In practice, Alerta will mainly target women **up to the age of 45**, focusing on those who are:
+- tech-savvy  
+- sporty  
+- living in urban areas  
+
+---
+
+### Persona
+
 
 **Persona**
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/aad335bf-159a-4a05-bd3a-45fdd2c4a980" />
+
+#### Bio
+
+- **Name:** Maja Brandt  
+- **Age:** 24  
+- **Residence:** Laim, Munich (studio apartment)  
+- **Education:** High school diploma and completed apprenticeship in nursing at LMU  
+- **Workplace:** LMU University Hospital, Emergency Room (shift work)
+
+#### Personality
+
+Maja is a positive and overall happy person. She enjoys her job as a nurse and is an encouraging and supportive person for her family, friends, and patients. Sometimes she can be stubborn and a bit naïve.
+
+#### Goals
+
+- Getting advanced training in intensive care  
+- Working more night shifts for extra payment  
+- Moving in together with her boyfriend into a bigger flat  
+
+#### Frustrations
+
+- A **40-minute commute** using public transportation (bus, subway, walking), which can cause unease, especially at night and in the early morning  
+- Occasional **cancellation of public transport** when returning home from work or after partying, leading to Maja sometimes walking home  
+- Calling her boyfriend when walking home at night makes her feel safer, but she finds it disruptive and prefers more independence  
+
+#### Needs
+
+- A tool that makes her feel safer at night  
+- Greater autonomy when being out alone in public spaces  
+
+---
+
 
 ### 4.4 Key Features & USP
 
@@ -376,6 +419,8 @@ We also gathered quantitative data to validate the business potential. The resul
 **Conclusion on Pricing:**
 
 Initial research aimed for a €99 price point, but comprehensive analysis of the Bill of Materials (BOM) proved this was not feasible for a high-quality IoT device. Despite the gap between the median willingness to pay (€60) and our necessary retail price (€149), we are confident that the confirmed "Killer Feature" of independence, combined with premium jewelry aesthetics, will convince users to pay the premium for genuine safety.
+
+
 
 ## 5. Market and Competitive Analysis
 
