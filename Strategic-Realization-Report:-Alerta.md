@@ -382,7 +382,7 @@ Initial research aimed for a €99 price point, but comprehensive analysis of th
 ## 6. Business Model & Strategy (The How)
 
 ### 6.1 Business Model Canvas (BMC)
-_(Authors: Kaner Etem & Anna Graf)
+_(Authors: Kaner Etem & Anna Graf)_
 
 ![Alerta Business Model Canvas](https://github.com/user-attachments/assets/7b6fe0a6-2b26-4d90-9bfd-e11c780086c0)
 
