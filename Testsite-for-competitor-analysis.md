@@ -119,4 +119,4 @@ _(Author: Siu Fung Tsang)_
 
 Alerta addresses a **clearly defined market gap** between free but unreliable app-based safety solutions and expensive, subscription-driven safety wearables.
 
-By combining **smartphone-independent IoT connectivity**, a **physical SOS button**, and a **non-mandatory business model**, Alerta offers a **structurally differentiated solution** for the DACH market. Existing competitors validate the demand for personal safety solutions, but none neutralize Alerta’s value proposition or strategic positioning.
+By combining **smartphone-independent IoT connectivity**, a **physical SOS button**, and a **non-mandatory premium subscription**, Alerta offers a **structurally differentiated solution** for the DACH market. Existing competitors validate the demand for personal safety solutions, but none neutralize Alerta’s value proposition or strategic positioning.
