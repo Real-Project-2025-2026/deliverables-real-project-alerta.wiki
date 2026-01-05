@@ -644,17 +644,7 @@ The content emphasizes relatability, real-life use cases, and emotional reassura
   - Campaign: *“Give her peace of mind.”*  
   - Emotional framing around care, protection, and reassurance  
 
----
-
-### Pricing & Sales Strategy
-
-- **Base Price:** €39–59  
-
-- **Two Monetization Models:**  
-  - **Subscription:** €3–5 / month  
-    - Includes SMS delivery and network connectivity  
-  - **Lifetime Plan:** €99–129  
-    - No recurring costs  
+--- 
 
 - **Limited Editions**  
   - Seasonal collections  
@@ -689,9 +679,38 @@ Alerta’s marketing strategy builds **trust before transactions**, community be
 
 ### 8.2 Sales Channels
 
-* **Launch:** Kickstarter campaign (Q4 2026) to validate demand and pre-finance production.
+_(Author: Loni Müller)_
 
-* **Growth:** D2C Webshop and expansion to Amazon FBA once production scales.
+### Launch Phase (Demand Validation & Pre-Sales)
+- **Kickstarter Campaign (Q4 2026)**  
+  - Primary launch and sales channel  
+  - Used to validate market demand and pre-finance initial production  
+  - Revenue generated through tiered *Early Bird* and bundle offers  
+  - Strong reliance on community-driven traffic, influencer reach, and PR  
+
+### Growth Phase (Direct-to-Consumer)
+- **D2C Webshop (Post-Kickstarter)**  
+  - Main ongoing sales channel after campaign completion  
+  - Full margin control and direct customer relationship  
+  - Supported by owned channels (email list, social media community)  
+  - Retail price: €149 MSRP  
+
+### Scale Phase (Marketplace Expansion)
+- **Amazon FBA (from Year 3)**  
+  - Secondary sales channel once production scales and COGS decrease  
+  - Focus on reach, volume growth, and international scalability  
+  - Activated after initial margin-optimized phase with own fulfillment  
+
+### Supporting Acquisition Channels (Sales-Enabling)
+- **Social Media (TikTok, Instagram Reels)** – organic traffic and trust-building  
+- **Email Marketing** – conversion of pre-launch community and Kickstarter backers  
+- **Influencer Partnerships** – traffic and social proof during launch  
+- **PR & Media Outreach** – credibility and awareness beyond tech audiences  
+
+**Channel Strategy Summary:**  
+Kickstarter → D2C Webshop → Amazon FBA  
+(from validation → margin focus → scale & reach)
+
 
 ### 8.3 Operational Roadmap
 _(Author: Kaner Etem)_
