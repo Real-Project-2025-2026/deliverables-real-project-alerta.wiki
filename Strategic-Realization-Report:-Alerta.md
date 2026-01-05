@@ -425,13 +425,79 @@ Initial research aimed for a €99 price point, but comprehensive analysis of th
 
 ## 5. Market and Competitive Analysis
 
-### 5.1 Market Sizing
+### 5.1 Market Size
+_(Author: Anna Graf)_
 
-* **TAM (Total Addressable Market):** €3.5B (All women in Germany).
+#### TAM (Total Addressable Market)
 
-* **SAM (Serviceable Available Market):** €976M (Urban, tech-savvy women).
+**Definition:**  
+Women in Germany who feel unsafe in public spaces and therefore have potential interest in a safety device.
 
-* **SOM (Serviceable Obtainable Market):** €19.7M (Early adopters, e.g., shift workers/nurses).
+- Women living in Germany: **42.9 million**  
+- Women who feel unsafe in public spaces: **66%**
+
+**Calculation:**
+
+- TAM (users):  
+  `42.9 million × 66% = 28.314 million`
+
+- TAM (revenue):  
+  `28.314 million × 120.69 € = 3,417,216,660 €`
+
+---
+
+#### SAM (Serviceable Available Market)
+
+**Definition:**  
+Women from the TAM who also:
+
+1. Live in large cities (**70%**) → higher daily stress and stronger feelings of insecurity  
+2. Are open to trying new devices (**39.5%**)
+
+#### Calculation – Urban Population
+
+- Women in Germany: **42.9 million**  
+- Total population in large cities: **60 million**  
+- Percentage of women: **50%**
+
+Women living in large cities:  
+`60 million × 50% = 30 million`
+
+Percentage of women living in large cities:  
+`30 million / 42.9 million ≈ 70%`
+
+Women from the TAM living in large cities:  
+`28.314 million × 70% = 19.8188 million`
+
+#### SAM Calculation
+
+- SAM (users):  
+  `19.8188 million × 39.5% = 7,828,821`
+
+- SAM (revenue):  
+  `7,828,821 × 120.69 € = 944,860,406 €`
+
+---
+
+### SOM (Serviceable Obtainable Market)
+
+**Potential early adopter groups:**
+
+- Women working in shifts: **13%** in Germany  
+- Female students in Germany: **~1.5 million**  
+- Young employed women: **6.72 million**  
+- Women engaging in outdoor sports: **30.03 million**
+
+**Base:**  
+SAM = **7,828,821 users**
+
+Startups typically capture **2–5%** of their SAM in the first few years.
+
+#### SOM Calculation (2%)
+
+- SOM (revenue):  
+  `7,828,821 × 2% × 120.69 € = 18,897,208.10 €`
+
 
 ### 5.2 Product Positioning (Reference Framework)
 _(Author: Siu Fung Tsang)_
