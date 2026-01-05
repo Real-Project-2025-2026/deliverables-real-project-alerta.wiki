@@ -516,17 +516,15 @@ Setting up the service requires a one-time investment of €5,000-€10,000 for 
 Our financial planning uses a careful, conservative conversion rate of 5%. The numbers below show the difference between our "Gross Annual Run Rate" (the theoretical maximum) and the "Net Revenue Targets" we actually budgeted in our financial plan:
 
 **Year 3 Target (10,000 New Sales):**
-- Potential (Gross ARR): With 500 active subscribers (5% conversion), 
-  the model generates a Gross Annual Recurring Revenue of roughly €60,000.
-- Financial Plan (Net Budget): Our official budget plans for €50,370 (Net Revenue).
+- **Potential (Gross ARR)**: With 500 active subscribers (5% conversion), the model generates a Gross Annual Recurring Revenue of roughly €60,000.
+- **Financial Plan (Net Budget)**: Our official budget plans for €50,370 (Net Revenue).
 
 **Year 4 Outlook (15,000 New Sales / ~26,600 Cumulative Units):**
-- Churn Adjustment: We apply a conservative 15% annual churn rate, 
-  resulting in 425 retained subscribers from Year 3.
-- New Acquisitions: 900 new subscribers (6% conversion on 15,000 sales).
-- Total Active Subscribers: 1,325
-- Potential (Gross ARR): The subscription base generates roughly €159,000 gross.
-- Financial Plan (Net Budget): The financial plan budgets for €133,400 (Net Revenue).
+- **Churn Adjustment**: We apply a conservative 15% annual churn rate, resulting in 425 retained subscribers from Year 3.
+- **New Acquisitions**: 750 new subscribers (5% conversion on 15,000 sales).
+- **Total Active Subscribers**: 1,175
+- **Potential (Gross ARR)**: The subscription base generates roughly €141,000 gross.
+- **Financial Plan (Net Budget)**: The financial plan budgets for €118,300 (Net Revenue).
 
 This revenue stream is particularly valuable because it doesn't depend on manufacturing costs. It creates a reliable profit layer that stabilizes our cash flow and significantly increases the company's overall value.
 
@@ -960,20 +958,20 @@ Our financial planning prioritizes professional execution and high-quality produ
 The following table outlines the projected Earnings Before Interest, Taxes, Depreciation, and Amortization (EBITDA). It accounts for the net revenue (excluding VAT) from hardware sales and the cumulative premium subscription service, factoring in a realistic retention rate.
 
 | Position | Year 1 (2026) Development | Year 2 (2027) Market Entry | Year 3 (2028) Scale | Year 4 (2029) Growth |
-|----------|---------------------------|---------------------------|---------------------|---------------------|
+|----------|---------------------------|----------------------------|---------------------|----------------------|
 | Sales Volume (Units) | 0 | 1,600 | 10,000 | 15,000 |
-| Active Premium Subscribers | 0 | 0 | 500 | 1,325 |
+| Active Premium Subscribers | 0 | 0 | 500 | 1,175 |
 | Revenue (Hardware) | €0 | €200,336 | €1,252,100 | €1,878,150 |
-| Revenue (Subscription) | €0 | €0 | +€50,370 | +€133,400 |
-| **TOTAL REVENUE** | **€0** | **€200,336** | **€1,302,470** | **€2,011,550** |
+| Revenue (Subscription) | €0 | €0 | +€50,370 | +€118,300 |
+| **TOTAL REVENUE** | **€0** | **€200,336** | **€1,302,470** | **€1,996,450** |
 | COGS | €0 | -€132,800 | -€650,000 | -€975,000 |
 | Marketing & Sales (Var.) | -€2,000 | -€39,000 | -€299,250 | -€435,000 |
-| **Gross Profit** | **-€2,000** | **€28,536** | **€353,220** | **€601,550** |
+| **Gross Profit** | **-€2,000** | **€28,536** | **€353,220** | **€586,450** |
 | Personnel (HR Fix) | -€36,000 | -€144,000 | -€302,400 | -€400,000 |
 | Overhead/NRE | -€5,000 | -€10,000 | -€45,000 | -€60,000 |
-| **EBITDA** | **-€43,000** | **-€125,464** | **+€5,820** | **+€141,550** |
+| **EBITDA** | **-€43,000** | **-€125,464** | **+€5,820** | **+€126,450** |
 
-![alerta-ebitda-forecast](https://github.com/user-attachments/assets/85284e48-83af-4aa9-bcc1-78d0a6b828c6)
+![alerta-ebitda-forecast](https://github.com/user-attachments/assets/e24ce3f6-42e0-4178-b953-9b321c9fa66e)
 
 #### 9.5.1 Overhead Cost Structure
 
@@ -998,9 +996,11 @@ phase while ensuring compliance and professional operations.
 
 The forecast demonstrates the scalability of our business model based on conservative net revenue calculations. In Year 1 and Year 2, the cumulative operative losses amount to approximately €168,000. This deficit is primarily driven by the necessary personnel costs to secure key competencies and operational readiness after the expiration of the EXIST grant.
 
-Year 3 (2028) marks the strategic turning point. By scaling sales to 10,000 units and simultaneously shifting production to Asia, we significantly lower our Cost of Goods Sold (COGS). Additionally, we launch the premium subscription with an initial conversion rate of 5% (500 active subscribers). This efficiency enables us to reach operational break-even with a positive EBITDA of €5,820.
+Year 3 (2028) marks the strategic turning point. By scaling sales to 10,000 units and simultaneously shifting production to Asia, we significantly lower our Cost of Goods Sold (COGS). Additionally, we launch the premium subscription with a conservative conversion rate of 5% (500 active subscribers). This efficiency enables us to reach operational break-even with a positive EBITDA of €5,820.
 
-In Year 4 (2029), the recurring revenue model stabilizes the business. We account for a realistic annual churn rate of 15% on our existing user base, resulting in 425 retained users. Combined with 900 new subscribers from the current year's sales (6% conversion), our cumulative base grows to 1,325 active users. Driven by this high-margin revenue stream and 15,000 hardware sales, the EBITDA rises to over €140,000. This trajectory confirms that the unit economics of Alerta are robust enough to support long-term profitability even when factoring in customer churn.
+In Year 4 (2029), the recurring revenue model stabilizes the business. We account for a realistic annual churn rate of 15% on our existing user base, resulting in 425 retained users. Combined with 750 new subscribers from the current year's sales (5% conversion), our cumulative base grows to 1,175 active users. Driven by this high-margin revenue stream and 15,000 hardware sales, the EBITDA rises to €126,450.
+
+This trajectory confirms that the unit economics of Alerta are robust enough to support long-term profitability even when factoring in customer churn and conservative conversion assumptions.
 
 > **Note on Financial Projections:**
 > The financial figures presented in this report reflect updated assumptions based on further market research and validation conducted after the final presentation in December 2025. Key revisions include refined personnel cost allocation, updated COGS calculations based on manufacturer quotes, and adjusted subscription conversion assumptions.
