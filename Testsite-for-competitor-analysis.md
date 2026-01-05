@@ -1,7 +1,3 @@
-## 5. Market and Competitive Analysis
-_(Author: Team Alerta)_
-
-### 5.1 Market Size
 
 ### 5.2 Product Positioning (Reference Framework)
 _(Author: Siu Fung Tsang)_
