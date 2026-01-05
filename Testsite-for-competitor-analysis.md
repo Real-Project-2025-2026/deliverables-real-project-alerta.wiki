@@ -49,6 +49,7 @@ Invisawear provides safety jewelry such as rings and necklaces, operating via **
 
 ##### ***Keychain Alarms***
 
+Representative examples include **She’s Birdie**, **Hootie Personal Alarm**, **SafeSound Personal Alarm**, and **Defender Self Defense Alarm**.
 Keychain alarms produce loud acoustic signals (typically 120–140 dB) and are available at very low prices. They provide immediate local deterrence but do not offer location tracking or post-incident documentation. These products function as **price anchors**, but do not fulfill the same safety purpose as connected emergency devices.
 
 ---
@@ -62,6 +63,16 @@ Modern smartphones include built-in emergency features integrated at the operati
 ---
 
 ##### ***Care & Home Emergency Systems***
+
+Representative providers include:
+
+* Johanniter Hausnotruf  
+* Malteser Hausnotruf  
+* DRK Hausnotruf (German Red Cross)  
+* ASB Hausnotruf (Arbeiter-Samariter-Bund)  
+* Philips Lifeline (international)  
+* Tunstall (UK / international)
+
 
 These systems are primarily designed for seniors and medical use cases. They typically involve wearable buttons, monitoring services, and **mandatory subscriptions**, and often carry social stigma for younger users. Care and home emergency systems address a different target group and therefore do not compete directly with Alerta.
 
