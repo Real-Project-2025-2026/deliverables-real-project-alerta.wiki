@@ -426,21 +426,84 @@ After Kickstarter ends, we'll sell Alerta at the full €149 price through our w
 ### 6.3 Premium Service Model
 _(Author: Kaner Etem)_
 
-#### Concept: Optional Excellence, Not Mandatory Access
+#### 6.3.1 Concept: Optional Excellence, Not Mandatory Access
 
 Alerta stands out in the personal safety market with a clear difference: we're the only smart safety jewelry that works completely without requiring a subscription. Many competitors force users to pay monthly fees just to access basic safety features. We don't do that. Alerta provides full protection with just the one-time purchase.
 
 However, starting in Year 3 (2028), we'll offer an optional Premium Subscription for users who want an extra layer of security. This isn't about locking features away - it's about offering professional-grade protection for those who want it.
 
-#### The Service: 24/7 Professional Emergency Hotline
+#### 6.3.2 The Service: 24/7 Professional Emergency Hotline
 
 The main benefit of this premium tier is direct access to a VdS-certified professional emergency call center (NSL). When you trigger an alarm, it doesn't just notify your personal contacts - it also connects immediately to a control center staffed around the clock. This matters especially in situations where your friends or family might not be available, like during an emergency at 2:00 AM. Trained operators can evaluate your situation right away and contact police or rescue services if needed.
 
 We're partnering with [Stadtritter GmbH](https://stadtritter.de/notruf-und-serviceleitstelle/) to provide this service. They hold VdS 3138 certification, which is considered the highest security standard in Germany. [VdS (Vertrauen durch Sicherheit)](https://vds.de/ueber-vds) is Germany's leading independent security certification body. This certification means our partner meets strict requirements for technical backup systems, response times, and staff training.
 
-#### Pricing Strategy: The €9.99 Sweet Spot
+#### 6.3.3 Pricing Strategy: The €9.99 Sweet Spot
 
-After testing different price options, we chose €9.99 per month. This sits just below the €10 mark, which makes it feel more affordable psychologically - an easy decision for "peace of mind." It also gives us a significant advantage over competitors. For example, invisaWear in the US charges around €18.50 monthly. When you calculate the Total Cost of Ownership over three years, Alerta (device + optional subscription) costs far less than competitor products that force you into expensive hardware and mandatory monthly payments.
+To determine the optimal subscription price, we conducted a **Price Elasticity Analysis** with sensitivity modeling to account for market uncertainty. According to SaaS pricing research, companies that systematically apply price elasticity outperform peers by approximately 30% in revenue growth.
+
+#### Elasticity Sensitivity Analysis
+
+Given the absence of empirical elasticity data for optional emergency response subscriptions in the personal safety market, we model three elasticity scenarios based on established pricing literature:
+
+| Scenario | Elasticity | Theoretical Basis | Conversion at €9.99 |
+|----------|------------|-------------------|---------------------|
+| **Optimistic** | E = -1.0 | Uniformly elastic demand; minimal price sensitivity for valued optional features | 5.9% |
+| **Base Case** | E = -1.2 | Slightly elastic demand; moderate price sensitivity typical for "nice-to-have" services | 5.4% |
+| **Conservative** | E = -1.5 | Moderately elastic demand; higher price sensitivity due to competitive alternatives | 4.8% |
+
+**Theoretical Foundation:**
+
+Academic literature establishes that optional, non-essential products exhibit elastic demand (E > -1.0), with the degree of elasticity depending on substitute availability and perceived necessity (Lumen Learning, 2023; Economics Help, 2025). SaaS pricing research indicates that optional premium features typically fall within the -1.0 to -1.5 range (Paddle, 2024). Our scenarios bracket this established range to account for market uncertainty.
+
+**Financial Planning Approach:**
+
+Our EBITDA projections conservatively use **5% conversion rate**, corresponding to the conservative scenario (E = -1.5), to ensure robust financial planning and avoid over-promising to stakeholders.
+
+#### Scenario Comparison: Base Case (E = -1.2)
+
+Starting conversion rate at €7.99: **7.0%**
+
+Formula: **New Conversion Rate = 7.0% × (New Price / €7.99)^(-1.2)**
+
+**Price Scenario Analysis (Base: 15,000 Active Users in Year 2029)**
+
+| Price/Month | Conversion % | Subscribers | Annual Revenue | NSL+Stripe Costs | EBITDA Contribution | Δ vs. €7.99 |
+|-------------|--------------|-------------|----------------|------------------|---------------------|-------------|
+| **€7.99**   | 7.0%         | 1,050       | €100,674       | €44,478          | €56,196             | –           |
+| **€8.99**   | 6.1%         | 915         | €98,695        | €39,057          | €59,638             | +€3,442     |
+| **€9.99**   | 5.4%         | 810         | €97,110        | €34,886          | **€62,224**         | **+€6,028** |
+| **€10.99**  | 4.8%         | 720         | €94,953        | €31,273          | €63,680             | +€7,484     |
+| **€11.99**  | 4.3%         | 645         | €92,853        | €28,029          | €64,824             | +€8,628     |
+
+While €10.99 and €11.99 generate marginally higher EBITDA across all elasticity scenarios (+€1,456 and +€2,600 in base case), we selected **€9.99** for two strategic reasons:
+
+* **Psychological Pricing Barrier**: The €10.00 threshold represents a well-documented psychological barrier in subscription pricing. Research on "charm pricing" demonstrates that prices ending in .99 exploit left-digit bias, where consumers perceive €9.99 as significantly closer to €9.00 than to €10.00. Staying "under €10" creates a substantial advantage in perceived affordability and reduces purchase hesitation (CloudBlue, 2025).
+
+* **Conversion Volume Risk**: Higher prices reduce subscriber base across all elasticity scenarios. At €11.99, we would have 105-180 fewer subscribers than at €9.99 depending on actual market elasticity. In personal safety, where trust and community validation are paramount, maintaining a larger active user base provides strategic value beyond short-term EBITDA optimization.
+
+##### Model Limitations and Validation
+
+This analysis represents a **theoretical pricing model** based on established elasticity principles. The actual market elasticity remains an empirical question that should be validated through:
+- Post-launch A/B testing with different price points
+- Cohort analysis of conversion rates
+- Customer willingness-to-pay surveys
+
+Our conservative financial planning (5% conversion) provides a safety margin against model uncertainty.
+
+The €9.99 price point optimally balances profitability, psychological acceptability, and market competitiveness while maintaining robust financial projections under multiple elasticity scenarios. The "under €10" positioning provides a strategic advantage that justifies accepting marginally lower EBITDA compared to higher price points.
+
+---
+
+**References for Premium Pricing Strategy:**
+
+- Paddle (2024). "Price Elasticity Explained for SaaS." https://www.paddle.com/blog/price-elasticity-explained
+
+- Lumen Learning (2023). "Reading: Examples of Elastic and Inelastic Demand." https://courses.lumenlearning.com/suny-microeconomics/chapter/reading-examples-of-elastic-and-inelastic-demand/
+
+- Economics Help (2025). "Price Elasticity of Demand (PED)." https://www.economicshelp.org/microessays/equilibrium/price-elasticity-demand/
+
+- CloudBlue (2025). "The Art of Psychological Pricing and its Impact on Subscription Software Sales." https://www.cloudblue.com/blog/psychological-pricing/
 
 #### Unit Economics & Profitability
 
