@@ -1,3 +1,22 @@
+### 3.2 Technological Limitations of Competitors
+
+#### Smartphone Dependency
+
+A significant limitation of many existing safety solutions is their **structural dependence on smartphones**. App-based systems and Bluetooth-connected wearables require the phone to be powered on, within range, and operable at the moment of an emergency. In real-world threat situations, these conditions often do not hold: smartphones may be out of reach, discharged, damaged, or unusable due to stress-induced loss of fine motor control.
+
+Bluetooth-based devices introduce an additional point of failure, as the wearable itself does not communicate independently but merely acts as a remote trigger for the phone. If the Bluetooth connection is interrupted, unstable, or delayed, the emergency signal cannot be transmitted. This creates a systemic reliability risk precisely in scenarios where consistent functionality is most critical.
+
+These constraints demonstrate that smartphone-dependent safety solutions are built on assumptions that frequently break down under real emergency conditions.
+
+---
+
+#### Stigma and Rejection of Traditional Panic Devices
+
+Traditional panic buttons and medical alert systems are often rejected by the target demographic due to their **stigmatizing design and symbolic associations**. Devices characterized by large red buttons, plastic housings, or medical-style pendants are commonly perceived as indicators of frailty or illness. As a result, they conflict with the self-image of young, mobile, and socially active users.
+
+This stigma has direct implications for real-world safety. Even technically reliable devices fail to provide protection if users avoid wearing them consistently in everyday situations. A lack of aesthetic integration and social acceptability therefore creates a gap between theoretical safety and actual, continuous use.
+
+Together, smartphone dependency and design-related stigma explain why many existing safety solutions fail not due to technical intent, but due to a mismatch between technological assumptions, human behavior under stress, and long-term user acceptance.
 
 ### 5.2 Product Positioning (Reference Framework)
 _(Author: Siu Fung Tsang)_
