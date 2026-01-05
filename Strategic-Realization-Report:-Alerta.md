@@ -292,6 +292,19 @@ Just as the canary once protected miners by detecting invisible dangers early, A
 
 ### 4.4 Key Features & USP
 
+#### **Unique Selling Proposition (USP)**
+> **"The first smartphone-independent safety jewelry: Technology women actually want to wear, with zero phone dependency and no mandatory subscriptions."**
+
+Unlike competitors (such as SafeNow or traditional GPS trackers), Alerta's USP is **Absolute Independence**. By removing the smartphone from the critical path of an emergency, we eliminate the most common points of failure: dead phone batteries, Bluetooth disconnection, or the inability to unlock a phone during an attack.
+
+#### **Key Features**
+* **Smartphone-Independent (eSIM Integrated):** Utilizing **NB-IoT / LTE-M** technology and the **GSMA SGP.32 standard**, Alerta connects directly to cellular networks. It works even if your phone is stolen or out of battery.
+* **"Always Ready" Battery Life:** Optimized for ultra-low power consumption, the device offers **2–3 years of battery life** without requiring a single charge (using a CR2032 button cell), ensuring it is ready the moment it's needed.
+* **Blind-Press Activation:** A physical button designed for tactile recognition, allowing users to trigger an alarm discreetly from a pocket or bag without looking (eliminating the need to navigate a touchscreen).
+* **Fashion-Forward Design:** Styled as high-quality jewelry or a premium accessory to remove the "medical device stigma" associated with traditional panic buttons.
+* **Privacy by Design:** To ensure user trust, the device does **not** track location continuously. GPS coordinates are only transmitted the moment the emergency trigger is activated.
+* **Haptic Confirmation:** Following user validation, the device includes a vibration motor to provide immediate, silent feedback that the alert has been successfully sent.
+
 ## 4.6 Prototype Validation
 _(Author: Team Alerta)_
 
@@ -305,6 +318,8 @@ To make the testing realistic without physical hardware, we developed a "Virtual
 **The Virtual Hardware:** We created an interactive web interface (device.html) that functions exactly like the physical Alerta button. It mimics the device's logic, including the button press mechanics and LED status lights (e.g., switching from "Ready" to "Alarm Sent"). Test users could "press" the button on a touchscreen to simulate an emergency SMS.
 
 **The Companion App & Dashboard:** Simultaneously, we built a functional dashboard (dashboard.html) to act as the receiver. When a user triggers the alarm, this dashboard updates instantly to show the alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API. This feature allows the prototype to send a real SMS to a designated phone number, simulating the exact communication path of an actual emergency.
+
+**The App Interface**: We use React Native to create a an interactive app , is very simple and easy to use, the colors are relevant and attractive, and the interface is friendly for users. By using libraries, best practices, and common structures; interactive, functional, and intuitive inputs are created.
 
 ### 4.6.2 Prototype Testing Interviews
 _(Author: Team Alerta)_
