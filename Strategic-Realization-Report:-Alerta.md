@@ -457,7 +457,7 @@ The results strongly validated market demand. Participants rated their buying pr
 
 | Metric | Result | Interpretation |
 |--------|--------|----------------|
-| **Average Buying Probability (1-5 scale)** | 4.46 | High acceptance (target: ≥4.0) ✓ |
+| **Average Buying Probability (1-5 scale)** | 4.46 | High acceptance (target: ≥4.0) |
 | **Median Buying Probability** | 4.0 | Strong central tendency |
 | **Participants rating ≥4** | 11 of 13 (85%) | Overwhelming positive intent |
 | **Participants rating ≤2** | 0 of 13 (0%) | No fundamental rejection |
@@ -877,9 +877,9 @@ If demand is lower than projected, the campaign remains viable:
 
 | Scenario | Kickstarter Special Sold | Total Revenue | Target Achievement |
 |----------|-------------------------|---------------|-------------------|
-| **Best Case** | 600 (100%) | €156,800 | 100% ✅ |
-| **Likely Case** | 500 (83%) | €143,900 | 92% ✅ |
-| **Worst Case** | 400 (67%) | €131,000 | 83% ⚠️ |
+| **Best Case** | 600 (100%) | €156,800 | 100% |
+| **Likely Case** | 500 (83%) | €143,900 | 92% |
+| **Worst Case** | 400 (67%) | €131,000 | 83% |
 
 Even in the worst case, the campaign generates €131,000—sufficient to finance initial production with support from the Founder Equity Backup (€50,000 reserve).
 
