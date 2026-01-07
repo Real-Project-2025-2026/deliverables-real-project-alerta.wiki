@@ -320,7 +320,7 @@ In practice, Alerta will mainly target women **up to the age of 45**, focusing o
 
 
 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/aad335bf-159a-4a05-bd3a-45fdd2c4a980" />
+![alerta-persona](https://github.com/user-attachments/assets/aad335bf-159a-4a05-bd3a-45fdd2c4a980)
 
 #### Bio
 
@@ -355,6 +355,7 @@ Maja is a positive and overall happy person. She enjoys her job as a nurse and i
 
 
 ### 4.4 Key Features & USP
+_(Author: Benjamin Morales)_
 
 #### **Unique Selling Proposition (USP)**
 > **"The first smartphone-independent safety jewelry: Technology women actually want to wear, with zero phone dependency and no mandatory subscriptions."**
@@ -369,12 +370,12 @@ Unlike competitors (such as SafeNow or traditional GPS trackers), Alerta's USP i
 * **Privacy by Design:** To ensure user trust, the device does **not** track location continuously. GPS coordinates are only transmitted the moment the emergency trigger is activated.
 * **Haptic Confirmation:** Following user validation, the device includes a vibration motor to provide immediate, silent feedback that the alert has been successfully sent.
 
-## 4.6 Prototype Validation
+## 4.5 Prototype Validation
 _(Author: Team Alerta)_
 
 We didn't want to rely on guesses before investing in expensive manufacturing. To prove our concept actually works for our users, we followed a structured validation process based on the "Test Card" methodology. This allowed us to test the user experience (UX) in real-time and identify critical usability issues before the final hardware design.
 
-### 4.6.1 Prototype Development (App & Virtual)
+### 4.5.1 Prototype Development (App & Virtual)
 _(Authors: Kaner Etem, Benjamin Morales)_
 
 To make the testing realistic without physical hardware, we developed a "Virtual Prototype" consisting of two connected digital components:
@@ -385,7 +386,7 @@ To make the testing realistic without physical hardware, we developed a "Virtual
 
 **The App Interface**: We use React Native to create a an interactive app , is very simple and easy to use, the colors are relevant and attractive, and the interface is friendly for users. By using libraries, best practices, and common structures; interactive, functional, and intuitive inputs are created.
 
-### 4.6.2 Prototype Testing Interviews
+### 4.5.2 Prototype Testing Interviews
 _(Author: Team Alerta)_
 
 We conducted thorough testing sessions with 13 women from our primary target group.
@@ -1104,7 +1105,7 @@ In the first operational year, the personnel structure is fully financed by the 
 
 #### Year 2 (2027): The Professional Hybrid Model
 
-Following the expiration of the EXIST grant, the company faces a critical liquidity gap before hardware revenues fully ramp up. To bridge this period without seeking premature Venture Capital—which would dilute ownership at an unfavorable valuation—Alerta transitions to a "Professional Hybrid Model" financed by the KfW StartGeld loan.
+Following the expiration of the EXIST grant, the company faces a critical liquidity gap before hardware revenues fully ramp up. To bridge this period without seeking premature Venture Capital - which would dilute ownership at an unfavorable valuation - Alerta transitions to a "Professional Hybrid Model" financed by the KfW StartGeld loan.
 
 In this model, the team structure splits to prioritize technical stability:
 
@@ -1114,7 +1115,7 @@ In this model, the team structure splits to prioritize technical stability:
 
 ### 9.4 Risk Assessment and Mitigation
 
-To ensure the long-term stability of the venture, a comprehensive risk assessment has been conducted. This analysis identifies and evaluates critical threats across technical, financial, and operational domains. The following section categorizes these risks—ranging from hardware production challenges to financial obligations—and outlines precise mitigation strategies to minimize their impact and ensure business continuity.
+To ensure the long-term stability of the venture, a comprehensive risk assessment has been conducted. This analysis identifies and evaluates critical threats across technical, financial, and operational domains. The following section categorizes these risks - ranging from hardware production challenges to financial obligations - and outlines precise mitigation strategies to minimize their impact and ensure business continuity.
 
 #### 9.4.1 Core Risks: Hardware Business (Financing & Operations)
 
@@ -1242,3 +1243,18 @@ This trajectory confirms that the unit economics of Alerta are robust enough to 
 
 > **Note on Financial Projections:**
 > The financial figures presented in this report reflect updated assumptions based on further market research and validation conducted after the final presentation in December 2025. Key revisions include refined personnel cost allocation, updated COGS calculations based on manufacturer quotes, and adjusted subscription conversion assumptions.
+
+## 10 Mockups
+_(Author: Kaner Etem)_
+
+![Alerta Mockup Devices](https://github.com/user-attachments/assets/8e345d4f-a57c-41de-8865-4912eb4de7e4)
+![alerta-mockup-persona](https://github.com/user-attachments/assets/8e1778e9-ddcf-4f77-bf71-8c0f901ba29a)
+![Alerta Photo](https://github.com/user-attachments/assets/052642cb-95b9-4466-a983-adf1e0c73df5)
+![Alerta Mockup Handtasche](https://github.com/user-attachments/assets/7a83f762-c379-487e-88de-5d2daf6c2910)
+
+
+[![Video Thumbnail](https://img.shields.io/badge/▶-Video_ansehen-red)](https://github.com/user-attachments/assets/a6ba29b7-7233-47f4-bda8-c2dcd7f4a6f2)
+
+_The mockup images and video were created by Google Gemini 3 Pro (images by Nano Banana Pro and Video by Veo 3)_
+
+
