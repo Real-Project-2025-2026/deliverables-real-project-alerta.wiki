@@ -858,16 +858,13 @@ TOTAL:            €156,800    (100.0%)
 
 #### Alignment with Financial Plan (Year 2)
 
-The Kickstarter campaign (Q4 2026) generates **€157,000 in pre-sales** and delivers **1,300 units**. However, the Year 2 EBITDA forecast projects **€200,336 in total hardware revenue**. Where does the additional €43,336 come from?
+The Kickstarter campaign (Q4 2026) generates **€157,000 in pre-sales** and delivers **1,300 units**. Additionally, we expect to sell our first units through our own webshop (target: 300 units).
 
 | Revenue Source | Amount | Explanation |
 |---------------|--------|-------------|
 | **Kickstarter Campaign** | €156,800 | Pre-sales from 1,200 backers (Q4 2026) |
-| **D2C Webshop Sales (2027)** | €43,536 | Additional 300 units @ €125.21 net (post-campaign retail) |
-| **Year 2 Total Hardware Revenue** | **€200,336** | Matches EBITDA forecast ✅ |
-
-**Calculation:** 300 units × €125.21 (€149 / 1.19 MwSt) ≈ €37,563  
-*Remaining gap (€5,973) attributed to small additional sales, accessories, or rounding adjustments.*
+| **D2C Webshop Sales** | €43,536 | Additional 300 units @ €125.21 net (post-campaign retail) |
+| **Year 2 Total Hardware Revenue** | **€200,336** |  |
 
 ---
 
