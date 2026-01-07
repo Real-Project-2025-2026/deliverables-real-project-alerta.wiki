@@ -416,11 +416,11 @@ _(Authors: Kaner Etem, Benjamin Morales)_
 
 We created an interactive web-based prototype consisting of two connected digital components:
 
-**The Virtual Hardware:** An interactive web interface (device.html) that functioned exactly like the physical Alerta button, mimicking the device logic including button press mechanics and LED status indicators. Users could "press" the button on a touchscreen to simulate triggering an emergency SMS.
+**The Virtual Hardware (developed by Kaner Etem):** An interactive web interface (device.html) that functioned exactly like the physical Alerta button, mimicking the device logic including button press mechanics and LED status indicators. Users could "press" the button on a touchscreen to simulate triggering an emergency SMS.
 
-**The Companion Dashboard:** A functional dashboard (dashboard.html) that acted as the receiver, updating instantly to show alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API, allowing the prototype to send real SMS messages to designated phone numbers.
+**The Companion Dashboard (developed by Kaner Etem):** A functional dashboard (dashboard.html) that acted as the receiver, updating instantly to show alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API, allowing the prototype to send real SMS messages to designated phone numbers.
 
-**The App Interface:** We used React Native to create an interactive app that is simple and easy to use, with relevant and attractive colors and a user-friendly interface. By using libraries, best practices, and common structures, we created interactive, functional, and intuitive inputs.
+**The App Interface (developed by Benjamin Morales):** We used React Native to create an interactive app that is simple and easy to use, with relevant and attractive colors and a user-friendly interface. By using libraries, best practices, and common structures, we created interactive, functional, and intuitive inputs.
 
 For demonstration purposes, the virtual prototype is accessible at https://168.119.118.172.nip.io/dashboard.html.
 
