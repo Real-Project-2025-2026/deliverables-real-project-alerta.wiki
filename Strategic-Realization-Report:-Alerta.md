@@ -858,12 +858,12 @@ TOTAL:            €156,800    (100.0%)
 
 #### Important first sales in Year 2
 
-The Kickstarter campaign (Q4 2026) generates €157,000 in pre-sales and delivers 1,300 units. In addition, we will launch our direct webshop in late Q4 2026 to capture the holiday shopping season, targeting 300 units in initial sales.
+The Kickstarter campaign (Q4 2026) generates €157,000 in pre-sales and delivers 1,300 units. In addition, we will launch our direct webshop in late Q4 2026 to capture the holiday shopping season, targeting 300-400 units in initial sales.
 
 | Revenue Source | Amount | Explanation |
 |---------------|--------|-------------|
 | **Kickstarter Campaign** | €156,800 | Pre-sales from 1,200 backers (Q4 2026) |
-| **D2C Webshop Sales** | €43,536 | Additional 300 units @ €125.21 net (post-campaign retail) |
+| **D2C Webshop Sales** | €43,536 | Additional 350 units @ €125.21 net (post-campaign retail) |
 | **Year 2 Total Hardware Revenue** | **€200,336** |  |
 
 ---
