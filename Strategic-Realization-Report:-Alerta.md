@@ -79,12 +79,24 @@ This canvas summarizes our values, strengths, team strategies and risks.
 ## 3. Problem Validation and Market Research (The Why)
 
 ### 3.1 The Security Gap
+_(Author: Anna Graf)_
 
-* **Data:** 66% of women feel unsafe in public spaces at night (Source: BKA study).
+Safety in public spaces in Germany is an ongoing topic in public and media discourse, especially in large cities with high population density. Due to the wide range of leisure and cultural activities available—such as theaters, cinemas, bars, clubs, and restaurants—many people are present in urban areas at all times of the day. Public transportation is frequently used to travel to and from these destinations, which contributes positively to the overall quality of life in cities.
 
-* **Panic Paralysis:** In acute danger, unlocking a phone is often impossible; a "blind-press" physical button is required.
+Nevertheless, where many people gather, unpleasant or even dangerous encounters can occur. Situations involving intoxicated individuals, who may behave aggressively, are not uncommon. Women in particular are considered a vulnerable group when moving through urban spaces alone. Media reports frequently address assaults and experiences of sexual harassment in public places such as parks or subways. While sexual harassment may not always cause physical harm, it can lead to feelings of discomfort and insecurity.
+
+Research conducted by the German Federal Criminal Police Office (BKA) shows that approximately 66% of women feel unsafe in public spaces.[^1] Other studies indicate that the perceived feeling of insecurity increases from 47% among people aged 18 to 52% among those aged 64, before declining to 42% among individuals aged 65 and older.[^2]
+
+These findings led to the idea of Alerta, an electronic device designed to assist people—especially women—in dangerous situations. Unlike smartphones, which may be difficult to access quickly in an emergency, the Alerta keychain can be worn on a belt loop or held directly in the hand, ensuring immediate availability. In panic situations, individuals may experience a temporary paralysis, making it crucial to have a device that is easy to operate. The emergency button is haptically perceptible, allowing users to activate it without visual confirmation.
+
+For individuals traveling alone during the day or at night, Alerta can increase the perceived sense of safety by serving as a reliable backup to their smartphone.
+
+[^1]: https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/Publikationsreihen/Forschungsergebnisse/SKiD2020_Ergebnisse_V1.4.pdf?__blob=publicationFile&v=24
+
+[^2]: Frigelj, K. (2025, November 8). Deutschlandtrend: Fast die Hälfte der Deutschen fühlt sich im öffentlichen Raum unsicher. *DIE WELT*. https://www.welt.de/politik/deutschland/article690b7cc51d404fd31fc8aeb2/deutschlandtrend-fast-die-haelfte-der-deutschen-fuehlt-sich-im-oeffentlichen-raum-unsicher.html
 
 ### 3.2 Technological Limitations of Competitors
+_(Author: Siu Fung Tsang)_
 
 #### Smartphone Dependency
 
@@ -105,20 +117,160 @@ This stigma has direct implications for real-world safety. Even technically reli
 Together, smartphone dependency and design-related stigma explain why many existing safety solutions fail not due to technical intent, but due to a mismatch between technological assumptions, human behavior under stress, and long-term user acceptance.
 
 ### 3.3 Primary Research Findings (Two-Stage Process)
+_(Interviews done by: Team Alerta | Analysis by: Kaner Etem)_
 
-* **Round 1: Problem Validation (Interest Check):**
+To validate both the problem and our proposed solution, we conducted a structured two-phase interview study with participants from our target demographic in Munich. Round 1 (N=14) focused on problem validation through general safety interviews, while Round 2 (N=13) tested a functional virtual prototype with a partially overlapping sample of women from our core target group.
 
-  * **Goal:** Verified general interest and the existence of the security gap.
+---
 
-  * **Result:** Confirmed strong demand for a physical solution, but rejection of stigmatizing "medical-style" devices.
+#### 3.3.1 Round 1: Problem Validation (Interest Check)
 
-* **Round 2: Solution Validation (Virtual Prototype):**
+**Objective:** Verify general interest in personal safety solutions and confirm the existence of the security gap.
 
-  * **Method:** User testing with a realistic virtual prototype to gather specific feedback on design and haptics.
+**Method:** Semi-structured interviews (5-10 minutes) about safety perception, behavioral patterns, and general product interest.
 
-  * **Key Insight:** Design is the #1 purchase driver; users demand discretion and are willing to pay a premium for "jewelry-like" aesthetics.
+**Sample Composition (N=14):**
 
-  * **Tech Validation:** Confirmation of battery life (2-3 years) as a non-negotiable feature based on user feedback.
+| Demographic | Count | Percentage |
+|------------|-------|------------|
+| **Gender** | | |
+| Female | 9 | 64% |
+| Male | 5 | 36% |
+| **Age Range** | | |
+| 24-26 years | 4 | 29% |
+| 30-40 years | 6 | 43% |
+| 41-53 years | 3 | 21% |
+| 69 years | 1 | 7% |
+| **Primary Night Transport** | | |
+| Public Transport | 11 | 79% |
+| Car/Taxi | 3 | 21% |
+
+The results showed a clear gender-based safety perception gap that matches national statistics. Among female participants, 6 of 9 (66.67%) reported feeling unsafe at night, while all 5 male participants reported feeling safe. This female insecurity rate confirms the BKA national data showing 66% of women feel unsafe in public spaces at night. This means our target demographic experiences a real and widespread safety concern.
+
+**Gender-Based Safety Perception Gap:**
+
+| Group | Feel Unsafe | Feel Safe | Safety Rate |
+|-------|-------------|-----------|-------------|
+| Female participants | 6 of 9 | 3 of 9 | 33% feel safe |
+| Male participants | 0 of 5 | 5 of 5 | 100% feel safe |
+| **Overall** | **6 of 14** | **8 of 14** | **42.9% feel unsafe** |
+
+Importantly, these safety concerns led to real behavioral changes, not just abstract worries. Among the 6 women who felt unsafe, 83% actively avoided specific areas like Munich Hauptbahnhof, 67% refused to wear headphones to stay aware of their surroundings, and 50% avoided using public transport alone at night despite the inconvenience and higher costs. Environmental triggers included poor lighting (mentioned by 8 of 9 women), empty U-Bahn wagons, and dark side streets, while social factors focused on groups of drunk men and aggressive behavior in public spaces.
+
+The interviews also revealed an important design constraint: participants who showed interest in safety devices strongly rejected "medical-style" panic buttons because of their stigmatizing appearance. This finding directly influenced our decision to make jewelry-like aesthetics a must-have requirement, not just an optional feature.
+
+**Round 1 Conclusion:** The problem validation confirmed that 66.67% of female participants have real safety concerns that lead to restricted mobility. There is strong demand for a physical solution, but rejection of "medical-style" devices makes premium aesthetic design essential for market success.
+
+---
+
+#### 3.3.2 Round 2: Solution Validation (Virtual Prototype Testing)
+
+**Objective:** Collect specific feedback on design, usability, and willingness to pay using a realistic virtual prototype.
+
+**Method:** User testing with an interactive web-based prototype that simulated both the hardware device and companion app. Participants could trigger the emergency button and see real-time SMS transmission via the seven.io API.
+
+The virtual system consisted of an interactive hardware interface (device.html) and companion app dashboard (dashboard.html), accessible at https://168.119.118.172.nip.io/dashboard.html. This method allowed realistic user experience testing without expensive physical prototypes, while showing the complete emergency alert functionality through live SMS integration.
+
+**Sample Composition (N=13):**
+
+| Demographic | Count | Percentage |
+|------------|-------|------------|
+| **Gender** | | |
+| Female | 13 | 100% |
+| Male | 0 | 0% |
+| **Age Range** | | |
+| 20-30 years | 6 | 46% |
+| 31-45 years | 7 | 54% |
+
+The purchase intent results strongly validated market demand. Participants rated their buying probability at an average of 4.46 out of 5, with a median of 4.0. This clearly exceeded our success target of 4.0. Most importantly, 85% of participants rated their buying probability at 4 or higher, with zero participants showing fundamental rejection.
+
+**Purchase Intent Validation:**
+
+| Metric | Result | Interpretation |
+|--------|--------|----------------|
+| **Average Buying Probability (1-5 scale)** | 4.46 | High acceptance (target: ≥4.0) ✓ |
+| **Median Buying Probability** | 4.0 | Strong central tendency |
+| **Participants rating ≥4** | 11 of 13 (85%) | Overwhelming positive intent |
+| **Participants rating ≤2** | 0 of 13 (0%) | No fundamental rejection |
+
+However, the willingness-to-pay analysis showed significant price sensitivity. The median willingness to pay was €60, with an average of €68.46. Both numbers are much lower than our production-driven MSRP of €149. The range went from a minimum of €45 to a maximum of €150, with only one participant willing to meet or exceed the target price.
+
+**Willingness to Pay:**
+
+| Price Metric | Amount | Gap vs. Target MSRP (€149) |
+|-------------|--------|---------------------------|
+| **Average WTP** | €68.46 | -€80.54 (-54%) |
+| **Median WTP** | €60.00 | -€89.00 (-60%) |
+| **Minimum WTP** | €45.00 | -€104.00 (-70%) |
+| **Maximum WTP** | €150.00 | +€1.00 (+0.7%) |
+
+While this gap looks problematic at first, the maximum willingness-to-pay of €150 shows that high-need users do recognize the premium value. Our strategy addresses the median gap through strong value communication that emphasizes the "Killer Feature" of smartphone independence - something that competing app-based solutions simply cannot offer.
+
+The prototype testing provided critical usability insights that directly changed our final product specifications. Participants identified jewelry-like design and smartphone independence as equally important priorities, both ranking as #1 must-have features. Testing showed that our original 5-second button hold time felt much too long in simulated panic situations, so we reduced activation time to 3 seconds. Additionally, users said they would not look at an LED indicator during a real emergency, which led us to add haptic vibration feedback as a mandatory feature instead of optional.
+
+**Feature Priority Ranking:**
+
+| Feature | User Priority | Design Impact |
+|---------|--------------|---------------|
+| **Jewelry-like design** | #1 Critical | Eliminates stigma, ensures daily wear |
+| **Smartphone independence** | #1 Critical | Core USP, solves "Panic Paralysis" |
+| **2-3 year battery life** | #2 High | Non-negotiable reliability expectation |
+| **Haptic confirmation (vibration)** | #2 High | User insight: "I won't look for LED during attack" |
+| **No mandatory subscription** | #3 Medium-High | Strong subscription fatigue detected |
+| **Discreet LED indicator** | #4 Medium | Status awareness during normal use |
+
+Subscription model testing gave clear results: all 13 participants rejected any idea of mandatory ongoing fees, with 100% preferring a one-time hardware purchase. However, 38% said they would pay €5-10 monthly for an optional premium service if the basic functionality stayed subscription-free.
+
+**Subscription Acceptance:**
+
+| Subscription Model | Acceptance | Monthly WTP (if accepting) |
+|-------------------|-----------|---------------------------|
+| **Mandatory subscription** | 0 of 13 (0%) | N/A - Universal rejection |
+| **Optional premium service** | 5 of 13 (38%) | €5-10/month |
+| **Hardware-only (no subscription)** | 13 of 13 (100%) | Strong preference |
+
+The testing confirmed strong potential as a gift product, with 69% of participants seeing it as an ideal present for loved ones. Combined with 85% wanting premium packaging, this suggests a significant secondary buyer market among parents and partners who want to provide "peace of mind."
+
+**Design Requirements:**
+
+| Design Requirement | User Emphasis | Business Implication |
+|-------------------|--------------|---------------------|
+| **Must not look like medical device** | 13 of 13 (100%) | Premium jewelry aesthetic non-negotiable |
+| **Multiple design styles needed** | 9 of 13 (69%) | Develop 3-4 design lines (Minimalist, Nature, Playful, Premium) |
+| **High-quality materials expected** | 11 of 13 (85%) | Zinc die-cast with cloisonné/enamel finish required |
+| **Keychain form factor validated** | 12 of 13 (92%) | AirTag-sized medallion optimal |
+
+**Critical Usability Adjustments:**
+
+| Original Design | User Feedback | Final Specification |
+|----------------|---------------|-------------------|
+| 5-second button hold | "Too long in panic situation" | Reduced to 3-second activation |
+| LED-only confirmation | "Won't look at device during attack" | Added haptic vibration motor |
+| Continuous GPS tracking | Privacy concerns | GPS only activated on button press |
+| Generic "SOS" design | "Too obvious, stigmatizing" | Jewelry motifs (flower, heart, nature) |
+
+**Round 2 Conclusion:** Solution validated with 85% of participants rating buying probability ≥4, which exceeds our target. Critical feature gaps were identified and fixed (haptic feedback, 3-second activation). Design confirmed as the #1 purchase driver, with premium aesthetics being essential for market acceptance. Price gap acknowledged but can be addressed through the technological independence advantage. Subscription-free model validated as a strategic competitive advantage.
+
+---
+
+#### 3.3.3 Synthesis: Validated Product-Market Fit
+
+The two-stage validation process provides strong evidence for product-market fit across multiple areas. Round 1 confirmed problem severity with 66.67% female insecurity and showed behavioral impact through the 83% avoidance rate. Round 2 validated solution desirability with 85% buying intent exceeding our threshold, while identifying critical usability improvements and confirming design as the main purchase driver.
+
+**Combined Validation Results:**
+
+| Validation Dimension | Evidence | Status |
+|---------------------|----------|--------|
+| **Problem Severity** | 66.67% female insecurity rate (Round 1, N=14) | ✓ Confirmed |
+| **Behavioral Impact** | 83% exhibit avoidance behaviors (Round 1) | ✓ Confirmed |
+| **Solution Desirability** | 85% buying intent ≥4/5 (Round 2, N=13) | ✓ Validated |
+| **Price Acceptance** | Median WTP €60, Max €150, MSRP €149 | ⚠ Gap exists, addressable |
+| **Feature Criticality** | Design + Independence ranked #1 by 100% (Round 2) | ✓ Validated |
+| **Business Model Fit** | 100% reject mandatory subscription (Round 2) | ✓ Validated |
+
+The combined research directly led to our final product specifications. The device will use a keychain medallion form factor (35-42mm diameter) with 3-second button activation, haptic vibration plus discreet LED feedback, and NB-IoT/LTE-M connectivity via integrated eSIM. The CR2032 battery provides 2-3 year lifespan. Design execution includes 3-4 distinct style lines (Minimalist, Nature, Playful, Premium) to address personalization demands, while privacy protection limits GPS activation to emergency button presses only. The pricing strategy maintains the €149 MSRP without mandatory subscriptions.
+
+**Market Entry Confidence:** While the median price gap is our main market risk, the maximum willingness-to-pay of €150 shows that high-need users recognize the premium value. The confirmed "Killer Feature" of smartphone independence, combined with validated usability improvements (3-second activation, haptic feedback) and premium jewelry aesthetics, positions Alerta to convert safety-conscious women into paying customers at the €149 price point despite initial price resistance.
 
 ## 4. The Solution: Alerta (The What)
 
@@ -211,6 +363,7 @@ Alerta combines **reliable emergency technology, elegant design, and true indepe
 _(Author: Loni Müller)_
 
 **Design inspiration:**
+
 ![IMG_0083](https://github.com/user-attachments/assets/be4eb4cd-0ab3-4141-afe1-905727685400)
 
 The design of **Alerta** follows a clear principle:  
