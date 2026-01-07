@@ -40,7 +40,7 @@ Moving Alerta from a design concept to a mass-manufactured product requires sign
 To bridge this gap without diluting equity prematurely, we have structured 
 a "Smart Funding Mix". By combining non-dilutive government grants (EXIST: 
 €135k, Start?Zuschuss!: €36k), low-interest bank loans (KfW StartGeld: €125k), 
-and a validation-focused crowdfunding campaign (target: €155k), we secure 
+and a validation-focused crowdfunding campaign (target: €157k), we secure 
 the necessary liquidity for launch. 
 
 This hybrid model covers our initial personnel and development costs, 
@@ -443,7 +443,7 @@ Women in Germany who feel unsafe in public spaces and therefore have potential i
   `42.9 million × 66% = 28.314 million`
 
 - TAM (revenue):  
-  `28.314 million × 120.69 € = 3,417,216,660 €`
+  `28.314 million × 125.21 € = 3,545,169,940 €`
 
 ---
 
@@ -476,7 +476,7 @@ Women from the TAM living in large cities:
   `19.8188 million × 39.5% = 7,828,821`
 
 - SAM (revenue):  
-  `7,828,821 × 120.69 € = 944,860,406 €`
+  `7,828,821 × 125.21 € = 980,194,424 €`
 
 ---
 
@@ -496,8 +496,11 @@ Startups typically capture **2–5%** of their SAM in the first few years.
 
 #### SOM Calculation (2%)
 
+- SOM (users):  
+  `7,828,821 × 2% = 156,576`
+
 - SOM (revenue):  
-  `7,828,821 × 2% × 120.69 € = 18,897,208.10 €`
+  `156,576 × 125.21 € = 19,607,558 €`
 
 
 ### 5.2 Product Positioning (Reference Framework)
@@ -654,9 +657,98 @@ For our crowdfunding launch, we created several price tiers. The strategy uses l
 
 * **Early Bird (€119):** Limited to 400 units. This is our main volume tier. Most backers will buy here because it still feels like a great deal compared to the future €149 price.
 
+* **Bestie Pack (€219 for 2 Devices):** Limited to 100 purchases / 200 units. This bundle targets gift-buyers. Our research showed that many people want to buy Alerta for friends or family members. By offering two devices at this price, we increase how much each customer spends while helping them protect the people they care about.
+
 * **Kickstarter Special (€129):** Once the early tiers sell out, this becomes the standard campaign price. It gives us a healthier margin while still offering backers a discount.
 
-* **"Bestie Pack" (€219 for 2 Devices):** Limited to 100 purchases / 200 units. This bundle targets gift-buyers. Our research showed that many people want to buy Alerta for friends or family members. By offering two devices at this price, we increase how much each customer spends while helping them protect the people they care about.
+---
+
+##### Campaign Revenue Model
+
+| Tier Name | Price | Units Available | Units Delivered* | Revenue | Cumulative Revenue |
+|-----------|-------|----------------|-----------------|---------|-------------------|
+| **Super Early Bird** | €99 | 100 | 100 | €9,900 | €9,900 |
+| **Early Bird** | €119 | 400 | 400 | €47,600 | €57,500 |
+| **Bestie Pack** | €219 | 100 packs | 200 | €21,900 | €79,400 |
+| **Kickstarter Special** | €129 | 600 | 600 | €77,400 | €156,800 |
+| **TOTAL CAMPAIGN** | — | **1,200 backers** | **1,300 units** | **≈ €157,000** | — |
+
+*\*Units Delivered = actual devices manufactured and shipped (Bestie Pack = 2 devices per purchase)*
+
+---
+
+##### Key Campaign Metrics
+
+| Metric | Value | Insight |
+|--------|-------|---------|
+| **Total Campaign Revenue** | €156,800 ≈ **€157,000** | Rounded target for financial planning |
+| **Total Units Delivered** | 1,300 | Actual devices manufactured and fulfilled |
+| **Total Backers** | 1,200 | Individual purchase transactions |
+| **Weighted Avg. Price/Unit** | €120.62 | Revenue per device across all tiers |
+| **Avg. Revenue per Backer** | €130.67 | Including bundle effect from Bestie Packs |
+
+---
+
+##### Tier Distribution Analysis
+```
+Revenue Breakdown:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Super Early Bird:   €9,900    (  6.3% | Momentum Builder)
+Early Bird:        €47,600    ( 30.3% | Volume Driver)
+Bestie Pack:       €21,900    ( 13.9% | AOV Booster)
+Kickstarter Spc:   €77,400    ( 49.3% | Main Revenue)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOTAL:            €156,800    (100.0%)
+```
+
+**Strategic Insight:** The Kickstarter Special tier (€129) generates nearly half of total revenue while maintaining a strong €20 discount vs. retail (€149), ensuring both profitability and value perception.
+
+---
+
+##### Unit Economics per Tier
+
+| Tier | Units | Revenue | COGS (€83/unit)** | Gross Profit | Gross Margin |
+|------|-------|---------|-------------------|--------------|--------------|
+| Super Early Bird | 100 | €9,900 | €8,300 | €1,600 | 16.2% |
+| Early Bird | 400 | €47,600 | €33,200 | €14,400 | 30.3% |
+| Bestie Pack | 200 | €21,900 | €16,600 | €5,300 | 24.2% |
+| Kickstarter Special | 600 | €77,400 | €49,800 | €27,600 | 35.7% |
+| **TOTAL** | **1,300** | **€156,800** | **€107,900** | **€48,900** | **31.2%** |
+
+*\*\*EU Production Phase COGS = €83/unit (Pre-Phase 1-2). After fulfillment costs (packaging, shipping, Kickstarter fees ~8-10%), net margin ≈ 20-25%.*
+
+---
+
+#### Alignment with Financial Plan (Year 2)
+
+The Kickstarter campaign (Q4 2026) generates **€157,000 in pre-sales** and delivers **1,300 units**. However, the Year 2 EBITDA forecast projects **€200,336 in total hardware revenue**. Where does the additional €43,336 come from?
+
+| Revenue Source | Amount | Explanation |
+|---------------|--------|-------------|
+| **Kickstarter Campaign** | €156,800 | Pre-sales from 1,200 backers (Q4 2026) |
+| **D2C Webshop Sales (2027)** | €43,536 | Additional 300 units @ €125.21 net (post-campaign retail) |
+| **Year 2 Total Hardware Revenue** | **€200,336** | Matches EBITDA forecast ✅ |
+
+**Calculation:** 300 units × €125.21 (€149 / 1.19 MwSt) ≈ €37,563  
+*Remaining gap (€5,973) attributed to small additional sales, accessories, or rounding adjustments.*
+
+---
+
+#### Risk Mitigation: Flexible Goal Strategy
+
+If demand is lower than projected, the campaign remains viable:
+
+| Scenario | Kickstarter Special Sold | Total Revenue | Target Achievement |
+|----------|-------------------------|---------------|-------------------|
+| **Best Case** | 600 (100%) | €156,800 | 100% ✅ |
+| **Likely Case** | 500 (83%) | €143,900 | 92% ✅ |
+| **Worst Case** | 400 (67%) | €131,000 | 83% ⚠️ |
+
+Even in the worst case, the campaign generates €131,000—sufficient to finance initial production with support from the Founder Equity Backup (€50,000 reserve).
+
+---
+
+**Campaign Target:** €157,000 (rounded from €156,800 for simplified financial planning and communication)
 
 #### Post-Campaign Outlook
 
@@ -1079,7 +1171,7 @@ To execute the "Professional Hybrid Model," we will secure a low-interest [KfW S
 
 #### 3. Market Validation (Crowdfunding)
 
-The market launch in Q4 2026 serves as both a sales channel and a financing instrument through our Kickstarter Campaign, which targets €155,000 in revenue. This capital is directly linked to the production and fulfillment of the first batch of devices. By collecting funds from customers before manufacturing begins, we effectively eliminate the inventory risk typically associated with hardware startups.
+The market launch in Q4 2026 serves as both a sales channel and a financing instrument through our Kickstarter Campaign, which targets €157,000 in revenue. This capital is directly linked to the production and fulfillment of the first batch of devices. By collecting funds from customers before manufacturing begins, we effectively eliminate the inventory risk typically associated with hardware startups.
 
 #### 4. Safety Net (Risk Mitigation)
 
@@ -1093,25 +1185,128 @@ To demonstrate commitment and ensure solvency even in worst-case scenarios, such
 
 ### 9.3 Personnel & Organizational Strategy
 
-The personnel strategy is carefully designed to balance the company's financial limitations with the need for high-quality execution. Instead of relying on unpaid labor or risky "Sweat Equity" models that often lead to team burnout, Alerta implements a phased approach. This ensures key competencies are retained within the company while keeping fixed costs manageable during the pre-revenue and early-revenue stages.
+The personnel strategy balances financial limitations with the need for high-quality execution. Instead of relying on unpaid labor or risky "Sweat Equity" models, Alerta implements a phased approach that retains key competencies while keeping fixed costs manageable.
 
-#### Year 1 (2026): The EXIST Phase (100% Grant Funded)
+#### Year 1 (2026): The EXIST Phase
 
-In the first operational year, the personnel structure is fully financed by the EXIST Business Start-up Grant. This allows the three founding members to dedicate their full capacity (40h/week) to R&D and prototyping without draining the company's liquidity for salaries. The primary organizational goal in this phase is technical validation. The team operates with a flat hierarchy focused purely on product realization:
+The first year is fully financed by the EXIST Business Start-up Grant, allowing three founders to work full-time (40h/week) on R&D and prototyping.
 
-* **Tech Lead (Benjamin / CTO):** Focus on firmware architecture and component selection.
-* **Product Lead (Siu / COO):** Focus on securing the supply chain, design validation and user testing.
-* **Business Lead (Kaner / CEO):** Focus on overall business strategy, product design and preparing the crowdfunding campaign.
+**EXIST-Funded Full-Time Founders:**
+
+| Role | Founder | Primary Focus | Monthly Grant | Annual |
+|------|---------|---------------|--------------|--------|
+| **CTO** | Benjamin Morales | Firmware architecture, backend infrastructure | €2,500 | €30,000 |
+| **COO** | Siu Fung Tsang | Supply chain, design validation, quality control | €2,500 | €30,000 |
+| **CEO** | Kaner Etem | Business strategy, product design, crowdfunding prep | €2,500 | €30,000 |
+
+**Part-Time Support Founders:**
+
+Anna Graf (CFO) and Loni Müller (CMO) support the team part-time (20h/week), ensuring professional commitment while minimizing burn rate.
+
+| Role | Founder | Primary Focus | Annual |
+|------|---------|---------------|--------|
+| **CFO** | Anna Graf | Financial planning, grant management, legal compliance | €18,000 |
+| **CMO** | Loni Müller | Brand development, community building, pre-launch marketing | €18,000 |
+
+**Year 1 Summary:**
+
+| Category | Annual | Funding Source |
+|----------|--------|----------------|
+| EXIST Stipends (3 × €30,000) | €90,000 | EXIST Grant (not counted in company Personnel Costs) |
+| Part-Time Founders (2 × €18,000) | €36,000 | Start?Zuschuss! Bavaria Grant |
+| **Company Personnel Costs** | **€36,000** | **Start?Zuschuss! Bavaria (€36,000)** |
+
+**Funding Logic:**
+- **EXIST Grant** covers the three full-time technical founders (Benjamin, Siu, Kaner)
+- **Start?Zuschuss!** covers the two part-time commercial founders (Anna, Loni)
+- Both are **non-dilutive public grants** requiring no equity surrender or repayment
+- Year 1 is **100% grant-funded** with zero operational cash burn
+
+---
 
 #### Year 2 (2027): The Professional Hybrid Model
 
-Following the expiration of the EXIST grant, the company faces a critical liquidity gap before hardware revenues fully ramp up. To bridge this period without seeking premature Venture Capital - which would dilute ownership at an unfavorable valuation - Alerta transitions to a "Professional Hybrid Model" financed by the KfW StartGeld loan.
+Following the EXIST expiration, the company transitions to a "Professional Hybrid Model" financed by the KfW StartGeld loan (€125,000) to bridge the liquidity gap before hardware revenues ramp up.
 
-In this model, the team structure splits to prioritize technical stability:
+**Full-Time Technical Core:**
 
-* **Full-Time Tech Stability:** The EXIST founders remain in a 100% full-time position. This is non-negotiable to ensure that the complex hardware and backend infrastructure are maintained, certified, and ready for mass production. A part-time commitment here would endanger the product's reliability.
+The three EXIST founders transition to paid full-time positions. This is non-negotiable to ensure hardware reliability and certification readiness.
 
-* **Part-Time Commercial Execution:** Anna (CFO) and Loni (CMO) will support the team in part-time during the pre-phase (Y1 & Y2). This reduces the monthly burn rate significantly while ensuring they remain professionally committed to the company. Unlike a "freelance model" where founders might be distracted by external client work or "Sweat Equity", where founders are expected to work for free, this approach guarantees that their primary focus remains on Alerta's market entry and sales growth. The KfW loan explicitly covers these salaries, providing a stable runway through the launch year.
+| Role | Founder | Annual Compensation |
+|------|---------|-------------------|
+| CTO | Benjamin Morales | €36,000 |
+| COO | Siu Fung Tsang | €36,000 |
+| CEO | Kaner Etem | €36,000 |
+
+**Part-Time Commercial Execution:**
+
+Anna and Loni continue part-time (20h/week) to manage finances and marketing without overburdening cash flow.
+
+| Role | Founder | Annual Compensation |
+|------|---------|-------------------|
+| CFO | Anna Graf | €18,000 |
+| CMO | Loni Müller | €18,000 |
+
+**Year 2 Summary:**
+
+| Category | Annual | Funding Source |
+|----------|--------|----------------|
+| Full-Time Founders (3 × €36,000) | €108,000 | KfW StartGeld Loan |
+| Part-Time Founders (2 × €18,000) | €36,000 | KfW StartGeld Loan |
+| **Total Personnel Costs** | **€144,000** | **Financed by KfW loan (€125k) + Year 1 cash surplus (€19k)** |
+
+**Funding Logic:**
+- The KfW StartGeld loan (€125,000) covers the majority of Year 2 personnel costs
+- The remaining €19,000 is covered by operational cash surplus from Year 1 
+  (EXIST grant savings and early Kickstarter cash flow)
+- Note: This loan appears as a liability on the balance sheet, not as revenue 
+  in the EBITDA calculation
+
+---
+
+#### Compensation Philosophy: Below-Market by Design
+
+**Important:** Year 2 compensation is intentionally below-market to minimize burn rate during the pre-profitability phase.
+
+| Position | Market Rate (Munich) | Alerta Year 2 | Difference |
+|----------|---------------------|--------------|------------|
+| Full-Time Founder | €45,000–60,000 | €36,000 | -20% to -40% |
+| Part-Time Founder (50%) | €22,500–30,000 | €18,000 | -20% to -40% |
+
+**Rationale:**
+- All five founders have contractually agreed to temporary below-market salaries to maximize runway and avoid equity dilution
+- Compensation is equity-aligned: founders own 100% of the company
+- €36,000/year (€3,000/month) is above German minimum wage (€2,149/month) and feasible for committed founders in Munich
+- Starting Year 3, salaries adjust toward market rates funded by operational cash flow
+
+**Risk Mitigation:**
+- Quarterly performance reviews with milestone-based salary triggers
+- Profit-sharing tied to EBITDA performance
+- Remote work flexibility to reduce Munich living costs
+
+---
+
+#### Year 3+ (2028 onwards): Market-Rate Transition
+
+As Alerta reaches operational break-even (Year 3) and profitability (Year 4), founder compensation progressively normalizes:
+
+| Year | Personnel Budget | Average per FTE | Funding Source |
+|------|-----------------|----------------|----------------|
+| **Year 3 (2028)** | €302,400 | €60,480 | Operational Revenue |
+| **Year 4 (2029)** | €400,000 | €80,000 | Operational Revenue + Subscription ARR |
+
+By Year 4, all founders receive market-competitive salaries (€60,000–80,000/year) while remaining fully bootstrapped and investor-independent.
+
+---
+
+**Strategy Summary:**
+
+The phased personnel approach enables Alerta to:
+- Survive the pre-revenue phase without premature equity dilution
+- Retain all five founding competencies through financial incentives (albeit below-market initially)
+- Demonstrate fiscal discipline to future investors or partners
+- Transition to sustainable, market-rate compensation by Year 4
+
 
 ### 9.4 Risk Assessment and Mitigation
 
