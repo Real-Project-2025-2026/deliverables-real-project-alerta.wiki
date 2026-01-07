@@ -856,9 +856,9 @@ TOTAL:            €156,800    (100.0%)
 
 ---
 
-#### Alignment with Financial Plan (Year 2)
+#### Important first sales in Year 2
 
-The Kickstarter campaign (Q4 2026) generates **€157,000 in pre-sales** and delivers **1,300 units**. Additionally, we expect to sell our first units through our own webshop (target: 300 units).
+The Kickstarter campaign (Q4 2026) generates €157,000 in pre-sales and delivers 1,300 units. In addition, we will launch our direct webshop in late Q4 2026 to capture the holiday shopping season, targeting 300 units in initial sales.
 
 | Revenue Source | Amount | Explanation |
 |---------------|--------|-------------|
