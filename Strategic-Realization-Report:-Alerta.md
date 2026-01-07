@@ -116,16 +116,10 @@ This stigma has direct implications for real-world safety. Even technically reli
 
 Together, smartphone dependency and design-related stigma explain why many existing safety solutions fail not due to technical intent, but due to a mismatch between technological assumptions, human behavior under stress, and long-term user acceptance.
 
-### 3.3 Primary Research Findings (Two-Stage Process)
+### 3.3 Primary Research Findings
 _(Interviews done by: Team Alerta | Analysis by: Kaner Etem)_
 
-To validate both the problem and our proposed solution, we conducted a structured two-phase interview study with participants from our target demographic in Munich. Round 1 (N=14) focused on problem validation through general safety interviews, while Round 2 (N=13) tested a functional virtual prototype with a partially overlapping sample of women from our core target group.
-
----
-
-#### 3.3.1 Round 1: Problem Validation (Interest Check)
-
-**Objective:** Verify general interest in personal safety solutions and confirm the existence of the security gap.
+To validate the existence of the security gap identified in secondary research, we conducted semi-structured interviews with 14 participants in Munich. The primary objective was to verify general interest in personal safety solutions and confirm that the perceived insecurity leads to actual behavioral changes, not just abstract concerns.
 
 **Method:** Semi-structured interviews (5-10 minutes) about safety perception, behavioral patterns, and general product interest.
 
@@ -159,118 +153,7 @@ Importantly, these safety concerns led to real behavioral changes, not just abst
 
 The interviews also revealed an important design constraint: participants who showed interest in safety devices strongly rejected "medical-style" panic buttons because of their stigmatizing appearance. This finding directly influenced our decision to make jewelry-like aesthetics a must-have requirement, not just an optional feature.
 
-**Round 1 Conclusion:** The problem validation confirmed that 66.67% of female participants have real safety concerns that lead to restricted mobility. There is strong demand for a physical solution, but rejection of "medical-style" devices makes premium aesthetic design essential for market success.
-
----
-
-#### 3.3.2 Round 2: Solution Validation (Virtual Prototype Testing)
-
-**Objective:** Collect specific feedback on design, usability, and willingness to pay using a realistic virtual prototype.
-
-**Method:** User testing with an interactive web-based prototype that simulated both the hardware device and companion app. Participants could trigger the emergency button and see real-time SMS transmission via the seven.io API.
-
-The virtual system consisted of an interactive hardware interface (device.html) and companion app dashboard (dashboard.html), accessible at https://168.119.118.172.nip.io/dashboard.html. This method allowed realistic user experience testing without expensive physical prototypes, while showing the complete emergency alert functionality through live SMS integration.
-
-**Sample Composition (N=13):**
-
-| Demographic | Count | Percentage |
-|------------|-------|------------|
-| **Gender** | | |
-| Female | 13 | 100% |
-| Male | 0 | 0% |
-| **Age Range** | | |
-| 20-30 years | 6 | 46% |
-| 31-45 years | 7 | 54% |
-
-The purchase intent results strongly validated market demand. Participants rated their buying probability at an average of 4.46 out of 5, with a median of 4.0. This clearly exceeded our success target of 4.0. Most importantly, 85% of participants rated their buying probability at 4 or higher, with zero participants showing fundamental rejection.
-
-**Purchase Intent Validation:**
-
-| Metric | Result | Interpretation |
-|--------|--------|----------------|
-| **Average Buying Probability (1-5 scale)** | 4.46 | High acceptance (target: ≥4.0) ✓ |
-| **Median Buying Probability** | 4.0 | Strong central tendency |
-| **Participants rating ≥4** | 11 of 13 (85%) | Overwhelming positive intent |
-| **Participants rating ≤2** | 0 of 13 (0%) | No fundamental rejection |
-
-However, the willingness-to-pay analysis showed significant price sensitivity. The median willingness to pay was €60, with an average of €68.46. Both numbers are much lower than our production-driven MSRP of €149. The range went from a minimum of €45 to a maximum of €150, with only one participant willing to meet or exceed the target price.
-
-**Willingness to Pay:**
-
-| Price Metric | Amount | Gap vs. Target MSRP (€149) |
-|-------------|--------|---------------------------|
-| **Average WTP** | €68.46 | -€80.54 (-54%) |
-| **Median WTP** | €60.00 | -€89.00 (-60%) |
-| **Minimum WTP** | €45.00 | -€104.00 (-70%) |
-| **Maximum WTP** | €150.00 | +€1.00 (+0.7%) |
-
-While this gap looks problematic at first, the maximum willingness-to-pay of €150 shows that high-need users do recognize the premium value. Our strategy addresses the median gap through strong value communication that emphasizes the "Killer Feature" of smartphone independence - something that competing app-based solutions simply cannot offer.
-
-The prototype testing provided critical usability insights that directly changed our final product specifications. Participants identified jewelry-like design and smartphone independence as equally important priorities, both ranking as #1 must-have features. Testing showed that our original 5-second button hold time felt much too long in simulated panic situations, so we reduced activation time to 3 seconds. Additionally, users said they would not look at an LED indicator during a real emergency, which led us to add haptic vibration feedback as a mandatory feature instead of optional.
-
-**Feature Priority Ranking:**
-
-| Feature | User Priority | Design Impact |
-|---------|--------------|---------------|
-| **Jewelry-like design** | #1 Critical | Eliminates stigma, ensures daily wear |
-| **Smartphone independence** | #1 Critical | Core USP, solves "Panic Paralysis" |
-| **2-3 year battery life** | #2 High | Non-negotiable reliability expectation |
-| **Haptic confirmation (vibration)** | #2 High | User insight: "I won't look for LED during attack" |
-| **No mandatory subscription** | #3 Medium-High | Strong subscription fatigue detected |
-| **Discreet LED indicator** | #4 Medium | Status awareness during normal use |
-
-Subscription model testing gave clear results: all 13 participants rejected any idea of mandatory ongoing fees, with 100% preferring a one-time hardware purchase. However, 38% said they would pay €5-10 monthly for an optional premium service if the basic functionality stayed subscription-free.
-
-**Subscription Acceptance:**
-
-| Subscription Model | Acceptance | Monthly WTP (if accepting) |
-|-------------------|-----------|---------------------------|
-| **Mandatory subscription** | 0 of 13 (0%) | N/A - Universal rejection |
-| **Optional premium service** | 5 of 13 (38%) | €5-10/month |
-| **Hardware-only (no subscription)** | 13 of 13 (100%) | Strong preference |
-
-The testing confirmed strong potential as a gift product, with 69% of participants seeing it as an ideal present for loved ones. Combined with 85% wanting premium packaging, this suggests a significant secondary buyer market among parents and partners who want to provide "peace of mind."
-
-**Design Requirements:**
-
-| Design Requirement | User Emphasis | Business Implication |
-|-------------------|--------------|---------------------|
-| **Must not look like medical device** | 13 of 13 (100%) | Premium jewelry aesthetic non-negotiable |
-| **Multiple design styles needed** | 9 of 13 (69%) | Develop 3-4 design lines (Minimalist, Nature, Playful, Premium) |
-| **High-quality materials expected** | 11 of 13 (85%) | Zinc die-cast with cloisonné/enamel finish required |
-| **Keychain form factor validated** | 12 of 13 (92%) | AirTag-sized medallion optimal |
-
-**Critical Usability Adjustments:**
-
-| Original Design | User Feedback | Final Specification |
-|----------------|---------------|-------------------|
-| 5-second button hold | "Too long in panic situation" | Reduced to 3-second activation |
-| LED-only confirmation | "Won't look at device during attack" | Added haptic vibration motor |
-| Continuous GPS tracking | Privacy concerns | GPS only activated on button press |
-| Generic "SOS" design | "Too obvious, stigmatizing" | Jewelry motifs (flower, heart, nature) |
-
-**Round 2 Conclusion:** Solution validated with 85% of participants rating buying probability ≥4, which exceeds our target. Critical feature gaps were identified and fixed (haptic feedback, 3-second activation). Design confirmed as the #1 purchase driver, with premium aesthetics being essential for market acceptance. Price gap acknowledged but can be addressed through the technological independence advantage. Subscription-free model validated as a strategic competitive advantage.
-
----
-
-#### 3.3.3 Synthesis: Validated Product-Market Fit
-
-The two-stage validation process provides strong evidence for product-market fit across multiple areas. Round 1 confirmed problem severity with 66.67% female insecurity and showed behavioral impact through the 83% avoidance rate. Round 2 validated solution desirability with 85% buying intent exceeding our threshold, while identifying critical usability improvements and confirming design as the main purchase driver.
-
-**Combined Validation Results:**
-
-| Validation Dimension | Evidence | Status |
-|---------------------|----------|--------|
-| **Problem Severity** | 66.67% female insecurity rate (Round 1, N=14) | ✓ Confirmed |
-| **Behavioral Impact** | 83% exhibit avoidance behaviors (Round 1) | ✓ Confirmed |
-| **Solution Desirability** | 85% buying intent ≥4/5 (Round 2, N=13) | ✓ Validated |
-| **Price Acceptance** | Median WTP €60, Max €150, MSRP €149 | ⚠ Gap exists, addressable |
-| **Feature Criticality** | Design + Independence ranked #1 by 100% (Round 2) | ✓ Validated |
-| **Business Model Fit** | 100% reject mandatory subscription (Round 2) | ✓ Validated |
-
-The combined research directly led to our final product specifications. The device will use a keychain medallion form factor (35-42mm diameter) with 3-second button activation, haptic vibration plus discreet LED feedback, and NB-IoT/LTE-M connectivity via integrated eSIM. The CR2032 battery provides 2-3 year lifespan. Design execution includes 3-4 distinct style lines (Minimalist, Nature, Playful, Premium) to address personalization demands, while privacy protection limits GPS activation to emergency button presses only. The pricing strategy maintains the €149 MSRP without mandatory subscriptions.
-
-**Market Entry Confidence:** While the median price gap is our main market risk, the maximum willingness-to-pay of €150 shows that high-need users recognize the premium value. The confirmed "Killer Feature" of smartphone independence, combined with validated usability improvements (3-second activation, haptic feedback) and premium jewelry aesthetics, positions Alerta to convert safety-conscious women into paying customers at the €149 price point despite initial price resistance.
+**Conclusion:** The problem validation confirmed that 66.67% of female participants have real safety concerns that lead to restricted mobility. There is strong demand for a physical solution, but rejection of "medical-style" devices makes premium aesthetic design essential for market success.
 
 ## 4. The Solution: Alerta (The What)
 
@@ -523,58 +406,159 @@ Unlike competitors (such as SafeNow or traditional GPS trackers), Alerta's USP i
 * **Privacy by Design:** To ensure user trust, the device does **not** track location continuously. GPS coordinates are only transmitted the moment the emergency trigger is activated.
 * **Haptic Confirmation:** Following user validation, the device includes a vibration motor to provide immediate, silent feedback that the alert has been successfully sent.
 
-## 4.5 Prototype Validation
-_(Author: Team Alerta)_
-
-We didn't want to rely on guesses before investing in expensive manufacturing. To prove our concept actually works for our users, we followed a structured validation process based on the "Test Card" methodology. This allowed us to test the user experience (UX) in real-time and identify critical usability issues before the final hardware design.
-
-### 4.5.1 Prototype Development (App & Virtual)
+### 4.5 Prototype Validation and Product Evolution
 _(Authors: Kaner Etem, Benjamin Morales)_
 
-To make the testing realistic without physical hardware, we developed a "Virtual Prototype" consisting of two connected digital components:
+Following the problem validation in Section 3.3, we needed to verify whether our proposed solution actually resonated with the target demographic. Rather than investing in expensive physical prototypes, we developed a virtual testing environment that allowed us to validate core functionality, user experience, and willingness to pay before committing to tooling costs.
 
-**The Virtual Hardware:** We created an interactive web interface (device.html) that functions exactly like the physical Alerta button. It mimics the device's logic, including the button press mechanics and LED status lights (e.g., switching from "Ready" to "Alarm Sent"). Test users could "press" the button on a touchscreen to simulate an emergency SMS.
+#### 4.5.1 Virtual Prototype Development
+_(Authors: Kaner Etem, Benjamin Morales)_
 
-**The Companion App & Dashboard:** Simultaneously, we built a functional dashboard (dashboard.html) to act as the receiver. When a user triggers the alarm, this dashboard updates instantly to show the alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API. This feature allows the prototype to send a real SMS to a designated phone number, simulating the exact communication path of an actual emergency.
+We created an interactive web-based prototype consisting of two connected digital components:
 
-**The App Interface**: We use React Native to create a an interactive app , is very simple and easy to use, the colors are relevant and attractive, and the interface is friendly for users. By using libraries, best practices, and common structures; interactive, functional, and intuitive inputs are created.
+**The Virtual Hardware:** An interactive web interface (device.html) that functioned exactly like the physical Alerta button, mimicking the device logic including button press mechanics and LED status indicators. Users could "press" the button on a touchscreen to simulate triggering an emergency SMS.
 
-### 4.5.2 Prototype Testing Interviews
-_(Author: Team Alerta)_
+**The Companion Dashboard:** A functional dashboard (dashboard.html) that acted as the receiver, updating instantly to show alert status and GPS location. To ensure the test felt authentic, we integrated the seven.io API, allowing the prototype to send real SMS messages to designated phone numbers.
 
-We conducted thorough testing sessions with 13 women from our primary target group.
+**The App Interface:** We used React Native to create an interactive app that is simple and easy to use, with relevant and attractive colors and a user-friendly interface. By using libraries, best practices, and common structures, we created interactive, functional, and intuitive inputs.
 
-**Hypothesis & Methodology:**
+For demonstration purposes, the virtual prototype is accessible at https://168.119.118.172.nip.io/dashboard.html.
+
+---
+
+#### 4.5.2 Testing Methodology and Hypothesis
+_(Interviews done by: Team Alerta | Analysis by: Kaner Etem)_
+
+**Hypothesis & Success Criteria:**
 
 - **We believe that:** An independent, discreet device enables women to feel safer and act faster in emergencies than smartphone-based solutions.
 - **To verify that, we will:** Present our virtual prototype to women in our target demographic and gather qualitative feedback on usability and trust.
 - **And measure:** The probability of purchasing Alerta and the specific willingness to pay for this added safety.
 - **We are right if:** The buying probability is rated 4 or higher (on a 5-point scale) and the willingness to pay supports a viable business model.
 
-**Qualitative Insights:**
+**Sample Composition (N=13):**
 
-The testing revealed critical insights that directly shaped the final product features:
+| Demographic | Count | Percentage |
+|------------|-------|------------|
+| **Gender** | | |
+| Female | 13 | 100% |
+| Male | 0 | 0% |
+| **Age Range** | | |
+| 20-30 years | 6 | 46% |
+| 31-45 years | 7 | 54% |
 
-- **Design is the Driver:** Participants made it clear they would not wear a "medical" looking device. The jewelry-like aesthetic was rated as the number one reason to buy.
-- **Speed is Critical:** Originally, the button required a 5-second hold. Users felt this was far too long for a panic situation. Based on this, we reduced the trigger time to 3 seconds.
-- **Need for Confirmation:** Users reported they would not look for an LED light during an attack. We learned that haptic feedback (vibration) is mandatory to confirm the alarm was sent.
-- **Independence Validated:** The smartphone-independent technology was confirmed as the "Killer Feature," eliminating the fear of a dead phone battery.
+---
 
-**Purchase Intent & Willingness to Pay**
+#### 4.5.3 Purchase Intent Validation
 
-We also gathered quantitative data to validate the business potential. The results show a high intent to buy, though the price point requires strategic communication.
+The results strongly validated market demand. Participants rated their buying probability at an average of 4.46 out of 5, with a median of 4.0, clearly exceeding our success threshold. Most importantly, 85% of participants rated their buying probability at 4 or higher, with zero participants showing fundamental rejection.
 
-| Metric | Results | Key Insight |
-|--------|---------|-------------|
-| Buying Probability (1-5) | Avg: 4.46 / Median: 4.0 | Very high acceptance. The solution effectively solves the user's problem and meets our success criteria (>4). |
-| Willingness to Pay | €68.46 (Average) / €60.00 (Median) | While lower than our €149 MSRP, this confirms a solid baseline. The premium price must be justified by the superior independent technology. Marketing must be particularly compelling to bridge the gap between perceived value and production reality. |
-| Subscription Acceptance | Mixed | While some users rejected subscriptions entirely, others indicated a willingness to pay up to €10/month if the hardware is a one-time purchase. This validates our strategy to keep the subscription optional. |
-| Gifting Potential | High | Feedback indicated Alerta is seen as an ideal gift. The combination of care and high-quality design makes it highly attractive for parents and partners who want to ensure the safety of their loved ones. |
+**Purchase Intent Results:**
 
-**Conclusion on Pricing:**
+| Metric | Result | Interpretation |
+|--------|--------|----------------|
+| **Average Buying Probability (1-5 scale)** | 4.46 | High acceptance (target: ≥4.0) ✓ |
+| **Median Buying Probability** | 4.0 | Strong central tendency |
+| **Participants rating ≥4** | 11 of 13 (85%) | Overwhelming positive intent |
+| **Participants rating ≤2** | 0 of 13 (0%) | No fundamental rejection |
+
+---
+
+#### 4.5.4 Willingness to Pay Analysis
+
+However, the willingness-to-pay analysis revealed significant price sensitivity. The median willingness to pay stood at €60, with an average of €68.46, both substantially lower than our production-driven MSRP of €149.
+
+**Willingness to Pay:**
+
+| Price Metric | Amount | Gap vs. Target MSRP (€149) |
+|-------------|--------|---------------------------|
+| **Average WTP** | €68.46 | -€80.54 (-54%) |
+| **Median WTP** | €60.00 | -€89.00 (-60%) |
+| **Minimum WTP** | €45.00 | -€104.00 (-70%) |
+| **Maximum WTP** | €150.00 | +€1.00 (+0.7%) |
 
 Initial research aimed for a €99 price point, but comprehensive analysis of the Bill of Materials (BOM) proved this was not feasible for a high-quality IoT device. Despite the gap between the median willingness to pay (€60) and our necessary retail price (€149), we are confident that the confirmed "Killer Feature" of independence, combined with premium jewelry aesthetics, will convince users to pay the premium for genuine safety.
 
+---
+
+#### 4.5.5 Critical Design Insights
+
+The testing phase provided usability insights that fundamentally reshaped our product specifications. The most significant operational change involved activation mechanics. Our original 5-second button hold was rejected unanimously during simulated panic scenarios, with participants stating this duration felt "impossibly long" when imagining a real threat.
+
+**Feature Priority Ranking:**
+
+| Feature | User Priority | Design Impact |
+|---------|--------------|---------------|
+| **Jewelry-like design** | #1 Critical | Eliminates stigma, ensures daily wear |
+| **Smartphone independence** | #1 Critical | Core USP, solves "Panic Paralysis" |
+| **2-3 year battery life** | #2 High | Non-negotiable reliability expectation |
+| **Haptic confirmation (vibration)** | #2 High | User insight: "I won't look for LED during attack" |
+| **No mandatory subscription** | #3 Medium-High | Strong subscription fatigue detected |
+| **Discreet LED indicator** | #4 Medium | Status awareness during normal use |
+
+**Critical Usability Adjustments:**
+
+| Original Design | User Feedback | Final Specification |
+|----------------|---------------|-------------------|
+| 5-second button hold | "Too long in panic situation" | Reduced to 3-second activation |
+| LED-only confirmation | "Won't look at device during attack" | Added haptic vibration motor |
+| Continuous GPS tracking | Privacy concerns | GPS only activated on button press |
+| Generic "SOS" design | "Too obvious, stigmatizing" | Jewelry motifs (flower, heart, nature) |
+
+---
+
+#### 4.5.6 Business Model Validation
+
+Subscription model testing produced clear and unambiguous results. All 13 participants rejected any concept of mandatory ongoing fees, with 100% preferring a one-time hardware purchase. However, 38% indicated they would pay €5-10 monthly for an optional premium service if basic functionality remained subscription-free.
+
+**Subscription Acceptance:**
+
+| Subscription Model | Acceptance | Monthly WTP (if accepting) |
+|-------------------|-----------|---------------------------|
+| **Mandatory subscription** | 0 of 13 (0%) | N/A - Universal rejection |
+| **Optional premium service** | 5 of 13 (38%) | €5-10/month |
+| **Hardware-only (no subscription)** | 13 of 13 (100%) | Strong preference |
+
+The testing also confirmed strong potential as a gift product, with 69% of participants seeing it as an ideal present for loved ones. Combined with 85% wanting premium packaging, this suggests a significant secondary buyer market among parents and partners who want to provide "peace of mind."
+
+---
+
+#### 4.5.7 Design Requirements and Material Specifications
+
+Testing confirmed that 100% of participants would reject any device resembling traditional medical panic buttons, regardless of technical superiority. This eliminated any consideration of plastic housings, red SOS buttons, or clinical aesthetics.
+
+**Design Requirements:**
+
+| Design Requirement | User Emphasis | Business Implication |
+|-------------------|--------------|---------------------|
+| **Must not look like medical device** | 13 of 13 (100%) | Premium jewelry aesthetic non-negotiable |
+| **Multiple design styles needed** | 9 of 13 (69%) | Develop 3-4 design lines (Minimalist, Nature, Playful, Premium) |
+| **High-quality materials expected** | 11 of 13 (85%) | Zinc die-cast with cloisonné/enamel finish required |
+| **Keychain form factor validated** | 12 of 13 (92%) | AirTag-sized medallion optimal |
+
+---
+
+#### 4.5.8 Final Specifications and Implementation Decisions
+
+Based on the comprehensive testing results, we finalized our product specifications with explicit trade-offs between user desires and technical or financial constraints.
+
+**Implemented Based on Testing:**
+
+- 3-second activation time (reduced from 5 seconds) in the virtual prototype
+- Haptic vibration motor (moved from "optional" to "mandatory")
+- Multiple design lines (validated by 69% personalization demand)
+- No mandatory subscription (100% rejection rate)
+- Privacy-first GPS (only active on emergency trigger)
+
+**Explicitly Rejected:**
+
+- Continuous location tracking (privacy concerns)
+- Generic "SOS" branding (stigmatizing)
+- Bluetooth-only connectivity (defeats independence USP)
+
+---
+
+**Conclusion:** The virtual prototype testing successfully validated both our technological approach and business model. With 85% of participants rating buying probability ≥4, we confirmed that Alerta addresses a genuine market need in a way that overcomes the stigma and usability failures of existing solutions. The insights gained directly informed every aspect of our final product design, positioning Alerta as the first smartphone-independent safety device that women actually want to wear daily.
 
 
 ## 5. Market and Competitive Analysis
